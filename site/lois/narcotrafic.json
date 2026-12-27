@@ -1,0 +1,315 @@
+{
+ "id": "narcotrafic",
+ "nom_court": "Loi narcotrafic",
+ "titre_officiel": "loi n° 2025-532 du 13 juin 2025 visant à sortir la France du piège du narcotrafic",
+ "promulgation": "2025-06-13",
+ "surnom": null,
+ "gouvernement": "Premier ministre : François Bayrou ; ministres porteurs : Bruno Retailleau (Intérieur) et Gérald Darmanin (Justice)",
+ "origine": "Proposition de loi sénatoriale d'Étienne Blanc (Les Républicains) et Jérôme Durain (Parti socialiste), issue d'une commission d'enquête du Sénat",
+ "resume": "La loi réorganise la lutte contre le trafic de drogue et le crime organisé, avec un parquet national spécialisé (Pnaco) et des quartiers de détention à régime strict. Elle élargit aussi les pouvoirs d'enquête, de renseignement et de police administrative.",
+ "mesures": [
+  "« Dossier-coffre » : certaines informations sur les techniques spéciales d'enquête sont placées dans un procès-verbal séparé, hors de portée de la défense, sur autorisation d'un juge",
+  "Activation à distance d'appareils connectés (micro, caméra) pour les enquêtes sur la criminalité organisée",
+  "Quartiers de lutte contre la criminalité organisée en prison, avec un régime de détention strict d'un an renouvelable",
+  "Interdiction administrative de paraître sur les points de deal et expulsion locative facilitée des trafiquants",
+  "Fermeture administrative par le préfet de commerces ou lieux soupçonnés de blanchiment"
+ ],
+ "libertes": [
+  "droits de la défense",
+  "vie privée",
+  "aller et venir",
+  "dignité des personnes détenues",
+  "logement"
+ ],
+ "critiques": [
+  {
+   "qui": "Conseil constitutionnel",
+   "quoi": "Il censure en tout ou partie six articles, dont la surveillance algorithmique des URL et la possibilité de condamner sur la base du dossier-coffre.",
+   "url": "https://www.actu-juridique.fr/breves/constitutionnel/conformite-partielle-de-la-loi-narcotrafic-six-articles-censures-et-plusieurs-reserves-dinterpretation/"
+  },
+  {
+   "qui": "CNCDH",
+   "quoi": "Dans une déclaration adoptée à l'unanimité le 18 mars 2025, elle juge que le texte étend les pouvoirs de l'exécutif au détriment du juge et doute de la constitutionnalité du dossier-coffre.",
+   "url": "https://www.cncdh.fr/sites/default/files/2025-03/D%20-%202025%20-%203%20-%20D%C3%A9claration%20PPL%20narcotrafic%2C%20mars%202025.pdf"
+  },
+  {
+   "qui": "Conseil national des barreaux",
+   "quoi": "Il estime que le dossier-coffre soustrait des éléments au débat contradictoire et porte atteinte au droit à un procès équitable.",
+   "url": "https://cnb.avocat.fr/actualite/narcotrafic-les-avocats-ne-sont-ni-juges-ni-complices"
+  },
+  {
+   "qui": "La Quadrature du Net",
+   "quoi": "Elle demandait la censure de l'activation à distance des appareils par logiciel espion, du dossier-coffre et de l'extension des « boîtes noires » du renseignement.",
+   "url": "https://www.laquadrature.net/wp-content/uploads/sites/8/2025/06/Contribution-exterieure-LQDN-2025-885-DC.pdf"
+  }
+ ],
+ "defenseurs": [
+  {
+   "qui": "Bruno Retailleau, ministre de l'Intérieur",
+   "quoi": "Il juge le dossier-coffre essentiel et vital pour les enquêtes sur les réseaux de trafiquants.",
+   "url": "https://lcp.fr/actualites/lutte-contre-le-narcotrafic-la-proposition-de-loi-definitivement-adoptee-par-l-assemblee"
+  },
+  {
+   "qui": "Gérald Darmanin, ministre de la Justice",
+   "quoi": "Il voit dans la loi une grande avancée pour la sécurité et dans le parquet national la clé de voûte de la lutte contre le narcotrafic.",
+   "url": "https://lcp.fr/actualites/loi-narcotrafic-le-conseil-constitutionnel-valide-le-regime-carceral-d-isolement-mais"
+  }
+ ],
+ "conseil_constitutionnel": {
+  "decision": "n° 2025-885 DC du 12 juin 2025",
+  "resultat": "censure partielle",
+  "detail": "Censure totale ou partielle des articles 5 (accès direct du renseignement aux fichiers fiscaux), 15 (algorithmes sur les URL), 19 (peines pour port d'arme), 40 (condamnation fondée sur le dossier-coffre), 55 (procédures dérogatoires étendues à la corruption) et 56 (visioconférence imposée) ; réserves sur les fermetures administratives, l'activation à distance et les fouilles intégrales.",
+  "url": "https://www.actu-juridique.fr/breves/constitutionnel/conformite-partielle-de-la-loi-narcotrafic-six-articles-censures-et-plusieurs-reserves-dinterpretation/"
+ },
+ "aujourdhui": "En vigueur. Le parquet national anti-criminalité organisée fonctionne depuis le 5 janvier 2026. La loi RIPOST d'août 2026 a voulu durcir le régime des quartiers de lutte contre la criminalité organisée, mais l'interdiction des permissions de sortir y a été censurée.",
+ "senat": "Adopté à l'unanimité le 28 avril 2025 (texte de la commission mixte paritaire)",
+ "scrutins": [
+  {
+   "role": "principal",
+   "numero": 1194,
+   "legislature": 17,
+   "date": "2025-04-01",
+   "objet": "l'ensemble de la proposition de loi visant à sortir la France du piège du narcotrafic (première lecture)",
+   "lecture": "1re lecture",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/session-ordinaire-de-2024-2025/deuxieme-seance-du-mardi-01-avril-2025-annexe.pdf",
+   "votants": 550,
+   "pour": 436,
+   "contre": 75,
+   "abstention": 39,
+   "groupes": [
+    {
+     "nom": "La France insoumise - Nouveau Front Populaire",
+     "sigle": "LFI-NFP",
+     "membres": 71,
+     "pour": 0,
+     "contre": 67,
+     "abstention": 0
+    },
+    {
+     "nom": "Gauche Démocrate et Républicaine",
+     "sigle": "GDR",
+     "membres": 17,
+     "pour": 1,
+     "contre": 5,
+     "abstention": 8
+    },
+    {
+     "nom": "Écologiste et Social",
+     "sigle": "ECOS",
+     "membres": 38,
+     "pour": 1,
+     "contre": 3,
+     "abstention": 28
+    },
+    {
+     "nom": "Socialistes et apparentés",
+     "sigle": "SOC",
+     "membres": 66,
+     "pour": 63,
+     "contre": 0,
+     "abstention": 0
+    },
+    {
+     "nom": "Libertés, Indépendants, Outre-mer et Territoires",
+     "sigle": "LIOT",
+     "membres": 23,
+     "pour": 22,
+     "contre": 0,
+     "abstention": 1
+    },
+    {
+     "nom": "Ensemble pour la République",
+     "sigle": "EPR",
+     "membres": 94,
+     "pour": 88,
+     "contre": 0,
+     "abstention": 1
+    },
+    {
+     "nom": "Les Démocrates",
+     "sigle": "DEM",
+     "membres": 36,
+     "pour": 35,
+     "contre": 0,
+     "abstention": 0
+    },
+    {
+     "nom": "Horizons & Indépendants",
+     "sigle": "HOR",
+     "membres": 33,
+     "pour": 33,
+     "contre": 0,
+     "abstention": 0
+    },
+    {
+     "nom": "Droite Républicaine",
+     "sigle": "DR",
+     "membres": 47,
+     "pour": 45,
+     "contre": 0,
+     "abstention": 1
+    },
+    {
+     "nom": "Union des droites pour la République",
+     "sigle": "UDR",
+     "membres": 16,
+     "pour": 15,
+     "contre": 0,
+     "abstention": 0
+    },
+    {
+     "nom": "Rassemblement National",
+     "sigle": "RN",
+     "membres": 123,
+     "pour": 123,
+     "contre": 0,
+     "abstention": 0
+    },
+    {
+     "nom": "Non inscrits",
+     "sigle": "NI",
+     "membres": 11,
+     "pour": 10,
+     "contre": 0,
+     "abstention": 0
+    }
+   ],
+   "somme_ok": true,
+   "note": "Chiffres lus dans l'annexe officielle du compte rendu de séance, qui reproduit le scrutin n° 1194 ; la page du scrutin elle-même n'a pas été ouverte."
+  },
+  {
+   "role": "final",
+   "numero": 1473,
+   "legislature": 17,
+   "date": "2025-04-29",
+   "objet": "l'ensemble de la proposition de loi visant à sortir la France du piège du narcotrafic (texte de la commission mixte paritaire)",
+   "lecture": "CMP",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/1473",
+   "votants": 498,
+   "pour": 396,
+   "contre": 68,
+   "abstention": 34,
+   "groupes": [
+    {
+     "nom": "La France insoumise - Nouveau Front Populaire",
+     "sigle": "LFI-NFP",
+     "membres": 71,
+     "pour": 0,
+     "contre": 60,
+     "abstention": 0
+    },
+    {
+     "nom": "Gauche Démocrate et Républicaine",
+     "sigle": "GDR",
+     "membres": 17,
+     "pour": 1,
+     "contre": 4,
+     "abstention": 7
+    },
+    {
+     "nom": "Écologiste et Social",
+     "sigle": "ECOS",
+     "membres": 38,
+     "pour": 0,
+     "contre": 4,
+     "abstention": 25
+    },
+    {
+     "nom": "Socialistes et apparentés",
+     "sigle": "SOC",
+     "membres": 66,
+     "pour": 63,
+     "contre": 0,
+     "abstention": 1
+    },
+    {
+     "nom": "Libertés, Indépendants, Outre-mer et Territoires",
+     "sigle": "LIOT",
+     "membres": 23,
+     "pour": 22,
+     "contre": 0,
+     "abstention": 0
+    },
+    {
+     "nom": "Ensemble pour la République",
+     "sigle": "EPR",
+     "membres": 94,
+     "pour": 73,
+     "contre": 0,
+     "abstention": 0
+    },
+    {
+     "nom": "Les Démocrates",
+     "sigle": "DEM",
+     "membres": 36,
+     "pour": 36,
+     "contre": 0,
+     "abstention": 0
+    },
+    {
+     "nom": "Horizons & Indépendants",
+     "sigle": "HOR",
+     "membres": 33,
+     "pour": 33,
+     "contre": 0,
+     "abstention": 0
+    },
+    {
+     "nom": "Droite Républicaine",
+     "sigle": "DR",
+     "membres": 48,
+     "pour": 38,
+     "contre": 0,
+     "abstention": 1
+    },
+    {
+     "nom": "Union des droites pour la République",
+     "sigle": "UDR",
+     "membres": 16,
+     "pour": 13,
+     "contre": 0,
+     "abstention": 0
+    },
+    {
+     "nom": "Rassemblement National",
+     "sigle": "RN",
+     "membres": 123,
+     "pour": 109,
+     "contre": 0,
+     "abstention": 0
+    },
+    {
+     "nom": "Non inscrits",
+     "sigle": "NI",
+     "membres": 11,
+     "pour": 8,
+     "contre": 0,
+     "abstention": 0
+    }
+   ],
+   "somme_ok": true,
+   "note": ""
+  }
+ ],
+ "remarques_votes": "La gauche s'est divisée : les socialistes ont voté pour (63 voix aux deux scrutins), LFI contre, et la majorité des écologistes s'est abstenue.",
+ "sources": [
+  "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/session-ordinaire-de-2024-2025/deuxieme-seance-du-mardi-01-avril-2025-annexe.pdf",
+  "https://www.assemblee-nationale.fr/dyn/17/scrutins/1473",
+  "https://datan.fr/votes/legislature-17/vote_1473",
+  "https://www.vie-publique.fr/loi/297230-loi-du-13-juin-2025-visant-sortir-la-france-du-piege-du-narcotrafic",
+  "https://www.actu-juridique.fr/breves/constitutionnel/conformite-partielle-de-la-loi-narcotrafic-six-articles-censures-et-plusieurs-reserves-dinterpretation/",
+  "https://www.publicsenat.fr/actualites/parlementaire/narcotrafic-le-conseil-constitutionnel-censure-certaines-dispositions-relatives-au-renseignement-comme-dossier-coffre",
+  "https://lcp.fr/actualites/lutte-contre-le-narcotrafic-la-proposition-de-loi-definitivement-adoptee-par-l-assemblee",
+  "https://lcp.fr/actualites/loi-narcotrafic-le-conseil-constitutionnel-valide-le-regime-carceral-d-isolement-mais",
+  "https://www.cncdh.fr/sites/default/files/2025-03/D%20-%202025%20-%203%20-%20D%C3%A9claration%20PPL%20narcotrafic%2C%20mars%202025.pdf",
+  "https://cnb.avocat.fr/actualite/narcotrafic-les-avocats-ne-sont-ni-juges-ni-complices",
+  "https://www.laquadrature.net/wp-content/uploads/sites/8/2025/06/Contribution-exterieure-LQDN-2025-885-DC.pdf",
+  "https://www.info.gouv.fr/actualite/lutte-contre-le-narcotrafic-le-parquet-national-anti-criminalite-organisee-entre-en-fonction",
+  "https://www.leclubdesjuristes.com/en-bref/loi-narcotrafic-adoption-definitive-du-texte-par-les-deux-chambres-10516/"
+ ],
+ "incertitudes": [
+  "Le nom du Premier ministre (François Bayrou) ne figure pas dans les pages ouvertes : à confirmer.",
+  "Sénat : unanimité rapportée par Public Sénat, décompte des voix non trouvé.",
+  "L'état des décrets d'application n'a pas été vérifié."
+ ]
+}

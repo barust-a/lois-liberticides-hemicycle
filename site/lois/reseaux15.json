@@ -1,0 +1,196 @@
+{
+ "id": "reseaux15",
+ "nom_court": "Loi réseaux sociaux (moins de 15 ans)",
+ "titre_officiel": "loi n° 2026-813 du 24 août 2026 visant à protéger les mineurs des risques auxquels les expose l'utilisation des réseaux sociaux",
+ "promulgation": "2026-08-24",
+ "surnom": null,
+ "gouvernement": "Premier ministre : Sébastien Lecornu ; ministre déléguée au Numérique : Anne Le Hénanff",
+ "origine": "Proposition de loi de la députée Laure Miller (Ensemble pour la République), déposée le 18 novembre 2025",
+ "resume": "Le Parlement avait voté l'interdiction des réseaux sociaux aux moins de 15 ans, mais le Conseil constitutionnel l'a entièrement censurée. La loi promulguée étend surtout aux lycées l'interdiction du téléphone portable.",
+ "mesures": [
+  "CENSURÉ : interdiction d'accès aux réseaux sociaux pour les moins de 15 ans (article 1er)",
+  "CENSURÉ avec l'article 1er : vérification d'âge, qui aurait obligé tous les utilisateurs, y compris majeurs, à prouver leur âge",
+  "EN VIGUEUR : interdiction du téléphone portable au lycée pendant le temps scolaire, avec exceptions fixées par le règlement intérieur",
+  "EN VIGUEUR : volet sur les usages numériques dans les projets d'établissement et actions de sensibilisation"
+ ],
+ "libertes": [
+  "expression et communication",
+  "vie privée",
+  "anonymat en ligne"
+ ],
+ "critiques": [
+  {
+   "qui": "Conseil constitutionnel",
+   "quoi": "Il juge que l'interdiction porte à la liberté d'expression une atteinte ni adaptée, ni nécessaire, ni proportionnée, et que la vérification d'âge manque de garanties pour la vie privée.",
+   "url": "https://www.droit-technologie.org/wp-content/uploads/2026/08/Decision-Conseil-constitutionnel.pdf"
+  },
+  {
+   "qui": "Conseil d'État",
+   "quoi": "Dans son avis du 8 janvier 2026, il critiquait déjà une interdiction générale et absolue qui ne tient compte ni des services visés, ni de la maturité de l'enfant, ni du rôle des parents.",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/textes/l17b2107_avis-conseil-etat"
+  },
+  {
+   "qui": "Amnesty International",
+   "quoi": "L'ONG préfère obliger les plateformes à changer leurs algorithmes et fonctions addictives plutôt qu'interdire l'accès aux jeunes.",
+   "url": "https://www.amnesty.org/fr/latest/news/2026/07/france-protecting-children-online-starts-with-platform-design-not-bans/"
+  },
+  {
+   "qui": "La France insoumise (Louis Boyard)",
+   "quoi": "Il dénonce une vérification d'âge contournable et risquée pour les données personnelles.",
+   "url": "https://nosparlementaires.fr/actualites/reseaux-sociaux-interdits-15-ans-adoption-definitive"
+  }
+ ],
+ "defenseurs": [
+  {
+   "qui": "Emmanuel Macron",
+   "quoi": "Il a salué une avancée majeure pour la protection des enfants, puis demandé après la censure une nouvelle rédaction juridiquement solide.",
+   "url": "https://nosparlementaires.fr/actualites/reseaux-sociaux-interdits-15-ans-adoption-definitive"
+  },
+  {
+   "qui": "Anne Le Hénanff, ministre déléguée au Numérique",
+   "quoi": "Elle affirme que la France montre la voie en Europe.",
+   "url": "https://nosparlementaires.fr/actualites/reseaux-sociaux-interdits-15-ans-adoption-definitive"
+  }
+ ],
+ "conseil_constitutionnel": {
+  "decision": "n° 2026-911 DC du 14 août 2026",
+  "resultat": "censure partielle",
+  "detail": "L'article 1er, c'est-à-dire toute l'interdiction des réseaux sociaux aux moins de 15 ans, est contraire à la Constitution ; le Conseil ne s'est pas prononcé sur les autres articles, qu'il n'a donc ni censurés ni validés.",
+  "url": "https://www.droit-technologie.org/wp-content/uploads/2026/08/Decision-Conseil-constitutionnel.pdf"
+ },
+ "aujourdhui": "En vigueur sans sa mesure principale : aucune interdiction des réseaux sociaux aux moins de 15 ans ne s'applique au 27 décembre 2026. Un nouveau projet de loi, avec autorisation parentale possible entre 13 et 15 ans, a été présenté en Conseil des ministres le 17 décembre 2026.",
+ "senat": "Adopté le 21 juillet 2026 : 243 pour, 2 contre, 100 abstentions",
+ "scrutins": [
+  {
+   "role": "principal",
+   "numero": 8431,
+   "legislature": 17,
+   "date": "2026-07-21",
+   "objet": "l'ensemble de la proposition de loi visant à protéger les mineurs des risques auxquels les expose l'utilisation des réseaux sociaux (texte de la commission mixte paritaire)",
+   "lecture": "CMP",
+   "url": "https://questions.assemblee-nationale.fr/dyn/17/scrutins/8431",
+   "votants": 426,
+   "pour": 279,
+   "contre": 81,
+   "abstention": 66,
+   "groupes": [
+    {
+     "nom": "La France insoumise - Nouveau Front Populaire",
+     "sigle": "LFI-NFP",
+     "membres": 71,
+     "pour": 0,
+     "contre": 63,
+     "abstention": 0
+    },
+    {
+     "nom": "Gauche Démocrate et Républicaine",
+     "sigle": "GDR",
+     "membres": 17,
+     "pour": 6,
+     "contre": 3,
+     "abstention": 5
+    },
+    {
+     "nom": "Écologiste et Social",
+     "sigle": "ECOS",
+     "membres": 38,
+     "pour": 19,
+     "contre": 7,
+     "abstention": 7
+    },
+    {
+     "nom": "Socialistes et apparentés",
+     "sigle": "SOC",
+     "membres": 68,
+     "pour": 30,
+     "contre": 0,
+     "abstention": 28
+    },
+    {
+     "nom": "Libertés, Indépendants, Outre-mer et Territoires",
+     "sigle": "LIOT",
+     "membres": 23,
+     "pour": 22,
+     "contre": 0,
+     "abstention": 1
+    },
+    {
+     "nom": "Ensemble pour la République",
+     "sigle": "EPR",
+     "membres": 91,
+     "pour": 83,
+     "contre": 0,
+     "abstention": 0
+    },
+    {
+     "nom": "Les Démocrates",
+     "sigle": "DEM",
+     "membres": 37,
+     "pour": 32,
+     "contre": 1,
+     "abstention": 2
+    },
+    {
+     "nom": "Horizons & Indépendants",
+     "sigle": "HOR",
+     "membres": 35,
+     "pour": 33,
+     "contre": 0,
+     "abstention": 0
+    },
+    {
+     "nom": "Droite Républicaine",
+     "sigle": "DR",
+     "membres": 48,
+     "pour": 40,
+     "contre": 0,
+     "abstention": 3
+    },
+    {
+     "nom": "Union des droites pour la République",
+     "sigle": "UDR",
+     "membres": 17,
+     "pour": 8,
+     "contre": 5,
+     "abstention": 4
+    },
+    {
+     "nom": "Rassemblement National",
+     "sigle": "RN",
+     "membres": 122,
+     "pour": 0,
+     "contre": 2,
+     "abstention": 14
+    },
+    {
+     "nom": "Non inscrits",
+     "sigle": "NI",
+     "membres": 10,
+     "pour": 6,
+     "contre": 0,
+     "abstention": 2
+    }
+   ],
+   "somme_ok": true,
+   "note": "Ce scrutin est à la fois le principal et le final. La 1re lecture (26 janvier 2026, 130 pour, 21 contre) a réuni bien moins de votants."
+  }
+ ],
+ "remarques_votes": "Le RN est passé du vote pour en janvier (22 présents) à l'abstention en juillet, au nom de l'anonymat en ligne. Les socialistes se sont partagés entre 30 pour et 28 abstentions, avant de saisir le Conseil constitutionnel ; les députés menés par Mathilde Panot (LFI) l'ont saisi aussi.",
+ "sources": [
+  "https://questions.assemblee-nationale.fr/dyn/17/scrutins/8431",
+  "https://nosparlementaires.fr/actualites/reseaux-sociaux-interdits-15-ans-adoption-definitive",
+  "https://www.vie-publique.fr/loi/301799-proteger-les-mineurs-risques-des-reseaux-sociaux-loi-du-24-aout-2026",
+  "https://www.droit-technologie.org/wp-content/uploads/2026/08/Decision-Conseil-constitutionnel.pdf",
+  "https://lcp.fr/actualites/reseaux-sociaux-pourquoi-le-conseil-constitutionnel-a-censure-l-interdiction-pour-les",
+  "https://www.amnesty.org/fr/latest/news/2026/07/france-protecting-children-online-starts-with-platform-design-not-bans/",
+  "https://www.assemblee-nationale.fr/dyn/17/textes/l17b2107_avis-conseil-etat",
+  "https://www.vie-publique.fr/loi/305805-projet-de-loi-encadrant-lacces-des-mineurs-aux-reseaux-sociaux"
+ ],
+ "incertitudes": [
+  "Le vote porte sur un texte dont la mesure phare n'est jamais entrée en vigueur : à signaler clairement sur la page.",
+  "Le résultat du Sénat vient du site NosParlementaires, non vérifié sur senat.fr.",
+  "Le sort de l'interdiction de la publicité pour les réseaux sociaux visant les moins de 15 ans, citée par NosParlementaires, n'a pas été établi.",
+  "Aucun avis de la CNIL ou du Défenseur des droits sur cette loi n'a été ouvert.",
+  "Le scrutin de 1re lecture n'a pas été relevé par groupe."
+ ]
+}

@@ -1,0 +1,182 @@
+{
+ "id": "drones2022",
+ "nom_court": "Drones et sécurité intérieure",
+ "titre_officiel": "loi n° 2022-52 du 24 janvier 2022 relative à la responsabilité pénale et à la sécurité intérieure",
+ "promulgation": "2022-01-24",
+ "surnom": "« loi sur les drones policiers », formule de presse (L'Éclaireur Fnac)",
+ "gouvernement": "Jean Castex, Premier ministre ; Éric Dupond-Moretti, ministre de la Justice, avec Gérald Darmanin, ministre de l'Intérieur",
+ "origine": "projet de loi du gouvernement (majorité LREM)",
+ "resume": "La loi limite l'irresponsabilité pénale en cas de prise volontaire de stupéfiants ou d'alcool, après l'affaire Sarah Halimi. Elle donne aussi un cadre légal aux drones et caméras embarquées de la police et de la gendarmerie, et à la vidéosurveillance en garde à vue.",
+ "mesures": [
+  "Drones équipés de caméras autorisés pour la police et la gendarmerie, sur autorisation du préfet",
+  "Caméras embarquées dans les véhicules des forces de l'ordre et des douanes",
+  "Vidéosurveillance des cellules de garde à vue en cas de risque d'évasion ou de danger",
+  "Prise d'empreintes sous contrainte possible, avec accord du parquet, pour une personne qui refuse de donner son identité",
+  "Amende forfaitaire délictuelle étendue au vol à l'étalage"
+ ],
+ "libertes": [
+  "vie privée",
+  "manifestation",
+  "aller et venir",
+  "droits de la défense",
+  "données personnelles"
+ ],
+ "critiques": [
+  {
+   "qui": "Conseil constitutionnel",
+   "quoi": "Il a censuré l'usage de drones pendant quatre heures sans autorisation du préfet en cas d'urgence, ainsi que l'expérimentation des drones par les polices municipales.",
+   "url": "https://www.vie-publique.fr/loi/280828-projet-loi-de-responsabilite-penale-et-de-securite-interieure"
+  },
+  {
+   "qui": "Défenseure des droits",
+   "quoi": "Elle estime que le texte ne concilie pas de façon équilibrée ordre public et vie privée, et regrette l'absence de contrôle par une autorité indépendante.",
+   "url": "https://next.ink/brief-article/lencadrement-des-drones-ne-convainc-pas-la-defenseure-des-droits-et-le-syndicat-de-la-magistrature/"
+  },
+  {
+   "qui": "Amnesty International France",
+   "quoi": "Elle juge le cadre trop large et craint un effet dissuasif sur la liberté de manifester.",
+   "url": "https://www.amnesty.fr/communiques/france-surveillance-drones/"
+  },
+  {
+   "qui": "Syndicat de la magistrature",
+   "quoi": "Il dénonce une liste de finalités si étendue qu'elle couvre presque toutes les missions de police administrative.",
+   "url": "https://next.ink/brief-article/lencadrement-des-drones-ne-convainc-pas-la-defenseure-des-droits-et-le-syndicat-de-la-magistrature/"
+  }
+ ],
+ "defenseurs": [
+  {
+   "qui": "Gouvernement et rapporteurs LREM",
+   "quoi": "Ils font valoir que le texte donne enfin un cadre juridique aux drones, avec des garde-fous ajoutés après la censure de la loi « sécurité globale ».",
+   "url": "https://www.banquedesterritoires.fr/projet-de-loi-securite-interieure-ce-quil-faut-retenir-du-passage-lassemblee"
+  },
+  {
+   "qui": "Conseil d'État (décision du 30 décembre 2024)",
+   "quoi": "Saisi par des associations, il juge que la loi, son décret et les réserves du Conseil constitutionnel protègent suffisamment la vie privée.",
+   "url": "https://conseil-etat.fr/actualites/exploitation-des-images-enregistrees-par-drones-pour-le-maintien-de-l-ordre-le-cadre-juridique-actuel-apporte-des-garanties-suffisantes"
+  }
+ ],
+ "conseil_constitutionnel": {
+  "decision": "n° 2021-834 DC du 20 janvier 2022",
+  "resultat": "censure partielle",
+  "detail": "Censure de l'usage de drones en urgence sans autorisation préalable du préfet et de l'expérimentation par les polices municipales ; cinq réserves d'interprétation, notamment sur les drones et les caméras embarquées.",
+  "url": "https://www.vie-publique.fr/loi/280828-projet-loi-de-responsabilite-penale-et-de-securite-interieure"
+ },
+ "aujourdhui": "Toujours en vigueur et élargie. Le décret du 19 avril 2023 l'a mise en œuvre pour les drones, et le Conseil d'État l'a validé le 30 décembre 2024. La loi RIPOST, promulguée le 18 août 2026, assouplit la procédure d'urgence pour les drones et porte de 24 à 48 heures la durée maximale d'une décision de vidéosurveillance en garde à vue.",
+ "senat": "Texte de la CMP adopté définitivement le 16 décembre 2021 ; décompte des voix non trouvé",
+ "scrutins": [
+  {
+   "role": "principal",
+   "numero": 3969,
+   "legislature": 15,
+   "date": "2021-09-23",
+   "objet": "Ensemble du projet de loi relatif à la responsabilité pénale et à la sécurité intérieure (première lecture)",
+   "lecture": "1re lecture",
+   "url": "https://www.assemblee-nationale.fr/dyn/15/comptes-rendus/seance/3e-session-extraordinaire-de-2020-2021/seance-du-jeudi-23-septembre-2021-annexe.pdf",
+   "votants": 48,
+   "pour": 34,
+   "contre": 8,
+   "abstention": 6,
+   "groupes": [
+    {
+     "nom": "La France insoumise",
+     "sigle": "FI",
+     "membres": 17,
+     "pour": 0,
+     "contre": 4,
+     "abstention": 0
+    },
+    {
+     "nom": "Gauche démocrate et républicaine",
+     "sigle": "GDR",
+     "membres": 15,
+     "pour": 0,
+     "contre": 3,
+     "abstention": 0
+    },
+    {
+     "nom": "Socialistes et apparentés",
+     "sigle": "SOC",
+     "membres": 29,
+     "pour": 0,
+     "contre": 0,
+     "abstention": 2
+    },
+    {
+     "nom": "Libertés et Territoires",
+     "sigle": "LT",
+     "membres": 17,
+     "pour": 0,
+     "contre": 0,
+     "abstention": 3
+    },
+    {
+     "nom": "La République en Marche",
+     "sigle": "LREM",
+     "membres": 269,
+     "pour": 22,
+     "contre": 0,
+     "abstention": 0
+    },
+    {
+     "nom": "Mouvement démocrate (MoDem) et démocrates apparentés",
+     "sigle": "DEM",
+     "membres": 57,
+     "pour": 5,
+     "contre": 0,
+     "abstention": 0
+    },
+    {
+     "nom": "Agir ensemble",
+     "sigle": "AE",
+     "membres": 22,
+     "pour": 1,
+     "contre": 0,
+     "abstention": 0
+    },
+    {
+     "nom": "UDI et Indépendants",
+     "sigle": "UDI",
+     "membres": 19,
+     "pour": 0,
+     "contre": 0,
+     "abstention": 0
+    },
+    {
+     "nom": "Les Républicains",
+     "sigle": "LR",
+     "membres": 103,
+     "pour": 5,
+     "contre": 0,
+     "abstention": 1
+    },
+    {
+     "nom": "Non inscrits",
+     "sigle": "NI",
+     "membres": 22,
+     "pour": 1,
+     "contre": 1,
+     "abstention": 0
+    }
+   ],
+   "somme_ok": true,
+   "note": "Seulement 48 votants sur 577 sièges. Aucun député UDI n'a pris part au vote. LCP indique par erreur 5 voix contre ; l'annexe officielle et la Banque des territoires en donnent 8."
+  }
+ ],
+ "remarques_votes": "Pas de scrutin public sur la version définitive : l'Assemblée a adopté le texte de la CMP à main levée le 13 décembre 2021 (LCP ; l'annexe officielle de la séance ne recense aucun scrutin sur ce texte). Le seul vote nominatif sur l'ensemble n'a réuni que 48 députés.",
+ "sources": [
+  "https://www.vie-publique.fr/loi/280828-projet-loi-de-responsabilite-penale-et-de-securite-interieure",
+  "https://www.assemblee-nationale.fr/dyn/15/comptes-rendus/seance/3e-session-extraordinaire-de-2020-2021/seance-du-jeudi-23-septembre-2021-annexe.pdf",
+  "https://www.assemblee-nationale.fr/dyn/15/comptes-rendus/seance/session-ordinaire-de-2021-2022/premiere-seance-du-lundi-13-decembre-2021-annexe.pdf",
+  "https://lcp.fr/actualites/l-assemblee-nationale-a-adopte-le-projet-de-loi-sur-la-responsabilite-penale-et-la",
+  "https://lcp.fr/actualites/encadrement-de-l-irresponsabilite-penale-l-assemblee-a-definitivement-adopte-la-reforme",
+  "https://www.senat.fr/dossierleg/pjl20-849.html",
+  "https://www.amnesty.fr/communiques/france-surveillance-drones/",
+  "https://next.ink/brief-article/lencadrement-des-drones-ne-convainc-pas-la-defenseure-des-droits-et-le-syndicat-de-la-magistrature/",
+  "https://www.banquedesterritoires.fr/projet-de-loi-securite-interieure-ce-quil-faut-retenir-du-passage-lassemblee",
+  "https://conseil-etat.fr/actualites/exploitation-des-images-enregistrees-par-drones-pour-le-maintien-de-l-ordre-le-cadre-juridique-actuel-apporte-des-garanties-suffisantes",
+  "https://www.vie-publique.fr/loi/302565-projet-de-loi-ripost-ordre-public-securite-et-tranquillite"
+ ],
+ "incertitudes": [
+  "Résultat chiffré du vote du Sénat du 16 décembre 2021 non trouvé."
+ ]
+}

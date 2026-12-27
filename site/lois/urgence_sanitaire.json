@@ -1,0 +1,123 @@
+{
+ "id": "urgence_sanitaire",
+ "nom_court": "État d'urgence sanitaire",
+ "titre_officiel": "loi d'urgence du 23 mars 2020 pour faire face à l'épidémie de covid-19 ; vote à retenir : loi n° 2020-546 du 11 mai 2020 prorogeant l'état d'urgence sanitaire et complétant ses dispositions",
+ "promulgation": "2020-03-23",
+ "surnom": null,
+ "gouvernement": null,
+ "origine": "projet de loi",
+ "resume": null,
+ "mesures": [],
+ "libertes": [],
+ "critiques": [],
+ "defenseurs": [],
+ "conseil_constitutionnel": {
+  "decision": "n° 2020-800 DC du 11 mai 2020 (loi de prorogation du 11 mai 2020, pas celle du 23 mars)",
+  "resultat": "censure partielle",
+  "detail": "Loi de prorogation déclarée partiellement conforme (dossier du Sénat) ; dispositions censurées non relevées.",
+  "url": "https://www.senat.fr/dossierleg/pjl19-414.html"
+ },
+ "aujourdhui": null,
+ "senat": null,
+ "scrutins": [
+  {
+   "role": "principal",
+   "numero": 2740,
+   "legislature": 15,
+   "date": "2020-05-08",
+   "objet": "Ensemble du projet de loi prorogeant l'état d'urgence sanitaire (première lecture)",
+   "lecture": "1re lecture",
+   "url": "https://datan.fr/votes/legislature-15/vote_2740",
+   "votants": 572,
+   "pour": 367,
+   "contre": 176,
+   "abstention": 29,
+   "groupes": [
+    {
+     "nom": "La France insoumise",
+     "sigle": "LFI",
+     "membres": 17,
+     "pour": 0,
+     "contre": 17,
+     "abstention": 0
+    },
+    {
+     "nom": "Gauche démocrate et républicaine",
+     "sigle": "GDR",
+     "membres": 16,
+     "pour": 0,
+     "contre": 14,
+     "abstention": 2
+    },
+    {
+     "nom": "Socialistes et apparentés",
+     "sigle": "SOC",
+     "membres": 30,
+     "pour": 0,
+     "contre": 30,
+     "abstention": 0
+    },
+    {
+     "nom": "Libertés et Territoires",
+     "sigle": "LT",
+     "membres": 20,
+     "pour": 1,
+     "contre": 8,
+     "abstention": 10
+    },
+    {
+     "nom": "La République en Marche",
+     "sigle": "LaREM",
+     "membres": 296,
+     "pour": 295,
+     "contre": 0,
+     "abstention": 0
+    },
+    {
+     "nom": "Mouvement Démocrate et apparentés",
+     "sigle": "MoDem",
+     "membres": 46,
+     "pour": 46,
+     "contre": 0,
+     "abstention": 0
+    },
+    {
+     "nom": "UDI, Agir et Indépendants",
+     "sigle": "UAI",
+     "membres": 27,
+     "pour": 21,
+     "contre": 0,
+     "abstention": 6
+    },
+    {
+     "nom": "Les Républicains",
+     "sigle": "LR",
+     "membres": 104,
+     "pour": 0,
+     "contre": 96,
+     "abstention": 7
+    },
+    {
+     "nom": "Députés non inscrits",
+     "sigle": "NI",
+     "membres": 22,
+     "pour": 4,
+     "contre": 11,
+     "abstention": 4
+    }
+   ],
+   "note": "NI obtenus par différence avec le total ; effectifs du 13 mai 2020"
+  }
+ ],
+ "remarques_votes": "La loi du 23 mars 2020 a été adoptée à main levée le 22 mars, sans décompte. LFI et GDR ont annoncé voter contre ; UDI-Agir et Libertés et Territoires, pour.",
+ "sources": [
+  "https://www.assemblee-nationale.fr/dyn/15/comptes-rendus/seance/session-ordinaire-de-2019-2020/seance-du-dimanche-22-mars-2020.pdf",
+  "https://www.senat.fr/dossierleg/pjl19-414.html",
+  "https://datan.fr/votes/legislature-15/2020/05"
+ ],
+ "incertitudes": [
+  "AUCUN CHIFFRE DE VOTE : les scrutins sur la prorogation du 11 mai 2020 existent (n° 2740, 1re lecture, 8 mai 2020 ; n° 2741, CMP, 9 mai 2020 ; tous deux adoptés), mais leurs pages n'ont pas pu être lues. À lire : https://www.assemblee-nationale.fr/dyn/15/scrutins/2740 et https://www.assemblee-nationale.fr/dyn/15/scrutins/2741",
+  "Quota WebFetch de la session épuisé : résumé, mesures, critiques, défenseurs, gouvernement, saisine du Conseil constitutionnel sur la loi du 23 mars, état actuel et votes du Sénat non vérifiés, laissés vides.",
+  "À ouvrir : CNCDH https://www.cncdh.fr/sites/default/files/2021-04/A%20-%202020%20-%203%20-%20Etat%20d%27urgence%20sanitaire%20et%20Etat%20de%20droit%20avril%202020.pdf ; https://www.vie-publique.fr/en-bref/274251-etat-durgence-sanitaire-droits-libertes-cncdh-defenseur-des-droits ; https://www.vie-publique.fr/loi/274230-loi-prolongation-etat-durgence-sanitaire"
+ ]
+}

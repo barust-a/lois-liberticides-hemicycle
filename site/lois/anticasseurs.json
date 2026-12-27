@@ -1,0 +1,138 @@
+{
+ "id": "anticasseurs",
+ "nom_court": "Loi « anticasseurs »",
+ "titre_officiel": "loi n° 2019-290 du 10 avril 2019 visant à renforcer et garantir le maintien de l'ordre public lors des manifestations",
+ "promulgation": "2019-04-10",
+ "surnom": "loi « anticasseurs » (presse)",
+ "gouvernement": null,
+ "origine": "proposition de loi d'origine sénatoriale (dossier Sénat ppl17-575) ; auteur et parti non vérifiés",
+ "resume": null,
+ "mesures": [
+  "Interdiction administrative de manifester : censurée, jamais entrée en vigueur (titre de résultat de recherche, page non ouverte)"
+ ],
+ "libertes": [
+  "manifestation"
+ ],
+ "critiques": [
+  {
+   "qui": "Conseil constitutionnel",
+   "quoi": "A censuré l'interdiction administrative de manifester, faute de garanties suffisantes (titre de résultat de recherche, page non ouverte)",
+   "url": "https://blog.landot-avocats.net/2019/04/04/le-conseil-constitutionnel-censure-faute-de-garanties-suffisantes-linterdiction-administrative-de-manifester-decision-n-2019-780-dc-du-4-avril-2019/"
+  },
+  {
+   "qui": "Experts de l'ONU",
+   "quoi": "Dénoncent des restrictions graves aux droits des manifestants « gilets jaunes » (titre sur le contexte, lien avec la loi non lu) (titre de résultat de recherche, page non ouverte)",
+   "url": "https://news.un.org/fr/story/2019/02/1036341"
+  }
+ ],
+ "defenseurs": [],
+ "conseil_constitutionnel": {
+  "decision": "n° 2019-780 DC du 4 avril 2019",
+  "resultat": "censure partielle",
+  "detail": "Article 3 censuré (interdiction administrative de manifester).",
+  "url": "https://cnb.avocat.fr/actualite/le-conseil-constitutionnel-censure-larticle-3-de-la-loi-anti-casseurs"
+ },
+ "aujourdhui": null,
+ "senat": "Adoption conforme le 12 mars 2019 (titre de résultat de recherche, page non ouverte) ; chiffres non vérifiés.",
+ "scrutins": [
+  {
+   "role": "principal",
+   "numero": 1662,
+   "legislature": 15,
+   "date": "2019-02-05",
+   "objet": "l'ensemble de la proposition de loi visant à prévenir les violences lors des manifestations et à sanctionner leurs auteurs (première lecture)",
+   "lecture": "1re lecture",
+   "url": "https://www.assemblee-nationale.fr/dyn/15/comptes-rendus/seance/session-ordinaire-de-2018-2019/premiere-seance-du-mardi-05-fevrier-2019-annexe.pdf",
+   "votants": 553,
+   "pour": 387,
+   "contre": 92,
+   "abstention": 74,
+   "groupes": [
+    {
+     "nom": "La France insoumise",
+     "sigle": "LFI",
+     "membres": 17,
+     "pour": 0,
+     "contre": 17,
+     "abstention": 0
+    },
+    {
+     "nom": "Gauche démocrate et républicaine",
+     "sigle": "GDR",
+     "membres": 16,
+     "pour": 0,
+     "contre": 16,
+     "abstention": 0
+    },
+    {
+     "nom": "Socialistes et apparentés",
+     "sigle": "SOC",
+     "membres": 29,
+     "pour": 0,
+     "contre": 29,
+     "abstention": 0
+    },
+    {
+     "nom": "Libertés et territoires",
+     "sigle": "LT",
+     "membres": 16,
+     "pour": 0,
+     "contre": 13,
+     "abstention": 2
+    },
+    {
+     "nom": "La République en Marche",
+     "sigle": "LREM",
+     "membres": 307,
+     "pour": 241,
+     "contre": 0,
+     "abstention": 50
+    },
+    {
+     "nom": "Mouvement démocrate et apparentés",
+     "sigle": "MODEM",
+     "membres": 46,
+     "pour": 37,
+     "contre": 1,
+     "abstention": 4
+    },
+    {
+     "nom": "UDI, Agir et indépendants",
+     "sigle": "UAI",
+     "membres": 29,
+     "pour": 12,
+     "contre": 3,
+     "abstention": 13
+    },
+    {
+     "nom": "Les Républicains",
+     "sigle": "LR",
+     "membres": 104,
+     "pour": 97,
+     "contre": 2,
+     "abstention": 4
+    },
+    {
+     "nom": "Députés non inscrits",
+     "sigle": "NI",
+     "membres": 13,
+     "pour": 0,
+     "contre": 11,
+     "abstention": 1
+    }
+   ],
+   "somme_ok": true,
+   "note": ""
+  }
+ ],
+ "remarques_votes": "50 députés LREM se sont abstenus ; LCP parle d'une abstention record dans ce groupe.",
+ "sources": [
+  "https://www.assemblee-nationale.fr/dyn/15/comptes-rendus/seance/session-ordinaire-de-2018-2019/premiere-seance-du-mardi-05-fevrier-2019-annexe.pdf"
+ ],
+ "incertitudes": [
+  "Collecte incomplète : quota WebFetch de la session épuisé (100/h, partagé entre agents). Les champs null ou [] n'ont pas pu être sourcés.",
+  "Pas de scrutin final distinct : le Sénat ayant voté le texte conforme, le vote du 5 février 2019 serait le dernier de l'Assemblée (déduction).",
+  "Observations de la CNCDH (21 mars 2019) et recommandations de la Commissaire aux droits de l'homme du Conseil de l'Europe repérées, contenu non lu.",
+  "De mémoire, à vérifier avant publication : auteur Bruno Retailleau (LR) ; Premier ministre Édouard Philippe, ministre Christophe Castaner ; fouilles sur réquisition du procureur, délit de dissimulation du visage."
+ ]
+}

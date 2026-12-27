@@ -1,0 +1,277 @@
+{
+ "id": "passe_vaccinal",
+ "nom_court": "Passe vaccinal",
+ "titre_officiel": "loi n° 2022-46 du 22 janvier 2022 renforçant les outils de gestion de la crise sanitaire et modifiant le code de la santé publique",
+ "promulgation": "2022-01-22",
+ "surnom": "« obligation vaccinale déguisée », expression de la Défenseure des droits à propos du passe",
+ "gouvernement": "Jean Castex, Premier ministre ; Olivier Véran, ministre des Solidarités et de la Santé",
+ "origine": "projet de loi du gouvernement (majorité LREM)",
+ "resume": "La loi remplace le passe sanitaire par un passe vaccinal pour les 16 ans et plus : un test négatif ne suffit plus pour accéder aux restaurants, aux loisirs ou aux transports interrégionaux. Elle durcit les sanctions contre la fraude et autorise les exploitants à vérifier l'identité en cas de doute.",
+ "mesures": [
+  "Vaccination ou rétablissement exigés dès 16 ans pour les bars, restaurants, loisirs, foires et transports interrégionaux",
+  "Exploitants autorisés à demander un document officiel avec photo en cas de doute sérieux",
+  "Détention d'un faux passe punie de trois ans de prison et 45 000 € d'amende",
+  "Amende administrative pour les employeurs qui ne respectent pas les règles sanitaires (500 € par salarié, plafond de 50 000 €)",
+  "Passe exigible à l'entrée des réunions politiques, voté mais censuré par le Conseil constitutionnel"
+ ],
+ "libertes": [
+  "aller et venir",
+  "vie privée",
+  "données de santé",
+  "réunion et expression politiques",
+  "non-discrimination",
+  "consentement aux soins"
+ ],
+ "critiques": [
+  {
+   "qui": "Conseil constitutionnel",
+   "quoi": "Il a censuré la possibilité d'exiger un passe à l'entrée des réunions politiques, faute de garanties suffisantes.",
+   "url": "https://www.actu-juridique.fr/libertes-publiques-ddh/le-passe-vaccinal-devant-le-conseil-constitutionnel/"
+  },
+  {
+   "qui": "Défenseure des droits",
+   "quoi": "Dans son avis n° 22-01 du 4 janvier 2022, elle y voit une obligation vaccinale déguisée et juge inadapté de confier les contrôles à des acteurs non formés.",
+   "url": "https://www.legisocial.fr/actualites-sociales/5028-defenseure-droits-alerte-pass-vaccinal.html"
+  },
+  {
+   "qui": "Conseil national des barreaux",
+   "quoi": "Il dénonce un contrôle d'identité délégué à des exploitants privés et l'accès des préfets à des données de santé.",
+   "url": "https://www.cnb.avocat.fr/fr/actualites/projet-de-resolution-sur-le-projet-de-loi-renforcant-les-outils-de-gestion-de-la-crise-sanitaire"
+  },
+  {
+   "qui": "Ligue des droits de l'Homme (LDH)",
+   "quoi": "Elle juge que le passe exclurait une partie des citoyens de la vie quotidienne et restreindrait gravement leurs droits fondamentaux.",
+   "url": "https://www.ldh-france.org/wp-content/uploads/2021/12/CP-LDH-Passe-vaccinal-une-mauvaise-solution-2.pdf"
+  }
+ ],
+ "defenseurs": [
+  {
+   "qui": "Olivier Véran, ministre de la Santé",
+   "quoi": "Il défend un outil destiné à pousser vers la vaccination les quelque cinq millions d'adultes non vaccinés.",
+   "url": "https://lcp.fr/actualites/le-passe-vaccinal-definitivement-adopte-par-l-assemblee-nationale-98563"
+  }
+ ],
+ "conseil_constitutionnel": {
+  "decision": "n° 2022-835 DC du 21 janvier 2022",
+  "resultat": "censure partielle",
+  "detail": "Censure du passe à l'entrée des réunions politiques ; réserves sur les vérifications d'identité sans discrimination et sur l'exclusion d'un double justificatif (vaccin et test) dans les transports interrégionaux.",
+  "url": "https://www.vie-publique.fr/loi/283068-projet-de-loi-pass-vaccinal-passe-vaccinal"
+ },
+ "aujourdhui": "Le passe vaccinal n'est plus appliqué : suspendu le 14 mars 2022, il a perdu sa base légale au 1er août 2022 avec la loi du 30 juillet 2022, qui met fin aux régimes d'exception. Le rétablir exigerait une nouvelle loi.",
+ "senat": "Adopté avec modifications en nouvelle lecture le 15 janvier 2022 : 187 pour, 66 contre, 88 abstentions (en première lecture, le 12 janvier : 249 pour, 63 contre)",
+ "scrutins": [
+  {
+   "role": "principal",
+   "numero": 4279,
+   "legislature": 15,
+   "date": "2022-01-05",
+   "objet": "Ensemble du projet de loi renforçant les outils de gestion de la crise sanitaire et modifiant le code de la santé publique (première lecture)",
+   "lecture": "1re lecture",
+   "url": "https://www.assemblee-nationale.fr/dyn/15/scrutins/4279",
+   "votants": 334,
+   "pour": 214,
+   "contre": 93,
+   "abstention": 27,
+   "groupes": [
+    {
+     "nom": "La France insoumise",
+     "sigle": "FI",
+     "membres": 17,
+     "pour": 0,
+     "contre": 15,
+     "abstention": 0
+    },
+    {
+     "nom": "Gauche démocrate et républicaine",
+     "sigle": "GDR",
+     "membres": 15,
+     "pour": 0,
+     "contre": 9,
+     "abstention": 1
+    },
+    {
+     "nom": "Socialistes et apparentés",
+     "sigle": "SOC",
+     "membres": 29,
+     "pour": 7,
+     "contre": 10,
+     "abstention": 3
+    },
+    {
+     "nom": "Libertés et Territoires",
+     "sigle": "LT",
+     "membres": 18,
+     "pour": 1,
+     "contre": 7,
+     "abstention": 1
+    },
+    {
+     "nom": "La République en Marche",
+     "sigle": "LREM",
+     "membres": 268,
+     "pour": 134,
+     "contre": 3,
+     "abstention": 0
+    },
+    {
+     "nom": "Mouvement démocrate (MoDem) et démocrates apparentés",
+     "sigle": "DEM",
+     "membres": 57,
+     "pour": 32,
+     "contre": 0,
+     "abstention": 0
+    },
+    {
+     "nom": "Agir ensemble",
+     "sigle": "AE",
+     "membres": 22,
+     "pour": 8,
+     "contre": 0,
+     "abstention": 0
+    },
+    {
+     "nom": "UDI et Indépendants",
+     "sigle": "UDI",
+     "membres": 19,
+     "pour": 3,
+     "contre": 8,
+     "abstention": 0
+    },
+    {
+     "nom": "Les Républicains",
+     "sigle": "LR",
+     "membres": 103,
+     "pour": 28,
+     "contre": 24,
+     "abstention": 22
+    },
+    {
+     "nom": "Non inscrits",
+     "sigle": "NI",
+     "membres": 22,
+     "pour": 1,
+     "contre": 17,
+     "abstention": 0
+    }
+   ],
+   "somme_ok": true,
+   "note": "Date officielle de la séance : 5 janvier 2022 ; le vote a eu lieu vers 5 h 30 du matin, le 6 janvier. Chiffres officiels concordants avec Datan."
+  },
+  {
+   "role": "final",
+   "numero": 4321,
+   "legislature": 15,
+   "date": "2022-01-16",
+   "objet": "Ensemble du projet de loi renforçant les outils de gestion de la crise sanitaire et modifiant le code de la santé publique (lecture définitive)",
+   "lecture": "lecture définitive",
+   "url": "https://www.assemblee-nationale.fr/dyn/15/comptes-rendus/seance/session-ordinaire-de-2021-2022/seance-du-dimanche-16-janvier-2022-annexe.pdf",
+   "votants": 280,
+   "pour": 215,
+   "contre": 58,
+   "abstention": 7,
+   "groupes": [
+    {
+     "nom": "La France insoumise",
+     "sigle": "FI",
+     "membres": 17,
+     "pour": 0,
+     "contre": 12,
+     "abstention": 0
+    },
+    {
+     "nom": "Gauche démocrate et républicaine",
+     "sigle": "GDR",
+     "membres": 15,
+     "pour": 0,
+     "contre": 7,
+     "abstention": 0
+    },
+    {
+     "nom": "Socialistes et apparentés",
+     "sigle": "SOC",
+     "membres": 29,
+     "pour": 3,
+     "contre": 11,
+     "abstention": 2
+    },
+    {
+     "nom": "Libertés et Territoires",
+     "sigle": "LT",
+     "membres": 18,
+     "pour": 1,
+     "contre": 3,
+     "abstention": 0
+    },
+    {
+     "nom": "La République en Marche",
+     "sigle": "LREM",
+     "membres": 268,
+     "pour": 149,
+     "contre": 3,
+     "abstention": 0
+    },
+    {
+     "nom": "Mouvement démocrate (MoDem) et démocrates apparentés",
+     "sigle": "DEM",
+     "membres": 57,
+     "pour": 28,
+     "contre": 0,
+     "abstention": 1
+    },
+    {
+     "nom": "Agir ensemble",
+     "sigle": "AE",
+     "membres": 22,
+     "pour": 11,
+     "contre": 0,
+     "abstention": 0
+    },
+    {
+     "nom": "UDI et Indépendants",
+     "sigle": "UDI",
+     "membres": 19,
+     "pour": 1,
+     "contre": 4,
+     "abstention": 0
+    },
+    {
+     "nom": "Les Républicains",
+     "sigle": "LR",
+     "membres": 102,
+     "pour": 22,
+     "contre": 5,
+     "abstention": 4
+    },
+    {
+     "nom": "Non inscrits",
+     "sigle": "NI",
+     "membres": 23,
+     "pour": 0,
+     "contre": 13,
+     "abstention": 0
+    }
+   ],
+   "somme_ok": true,
+   "note": "Source : annexe officielle du compte rendu de séance."
+  }
+ ],
+ "remarques_votes": "LR s'est coupé en trois en première lecture (28 pour, 24 contre, 22 abstentions), avant de voter surtout pour au vote définitif (22 pour, 5 contre, 4 abstentions). Les socialistes étaient eux aussi partagés (7 pour, 10 contre, 3 abstentions en première lecture).",
+ "sources": [
+  "https://www.vie-publique.fr/loi/283068-projet-de-loi-pass-vaccinal-passe-vaccinal",
+  "https://www.assemblee-nationale.fr/dyn/15/scrutins/4279",
+  "https://datan.fr/votes/legislature-15/vote_4279",
+  "https://www.assemblee-nationale.fr/dyn/15/comptes-rendus/seance/session-ordinaire-de-2021-2022/seance-du-dimanche-16-janvier-2022-annexe.pdf",
+  "https://lcp.fr/actualites/le-passe-vaccinal-definitivement-adopte-par-l-assemblee-nationale-98563",
+  "https://lcp.fr/actualites/l-assemblee-nationale-adopte-le-projet-de-loi-instaurant-le-passe-vaccinal-96042",
+  "https://www.actu-juridique.fr/libertes-publiques-ddh/le-passe-vaccinal-devant-le-conseil-constitutionnel/",
+  "https://www.legisocial.fr/actualites-sociales/5028-defenseure-droits-alerte-pass-vaccinal.html",
+  "https://www.cnb.avocat.fr/fr/actualites/projet-de-resolution-sur-le-projet-de-loi-renforcant-les-outils-de-gestion-de-la-crise-sanitaire",
+  "https://www.ldh-france.org/wp-content/uploads/2021/12/CP-LDH-Passe-vaccinal-une-mauvaise-solution-2.pdf",
+  "https://www.publicsenat.fr/actualites/politique/le-senat-adopte-a-nouveau-le-passe-vaccinal-avec-deux-amendements",
+  "https://www.vie-publique.fr/loi/285591-projet-de-loi-2022-passe-sanitaire-aux-frontieres-covid-19",
+  "https://www.vie-publique.fr/en-bref/283412-covid-19-suspension-du-passe-vaccinal-partir-du-14-mars-2022"
+ ],
+ "incertitudes": [
+  "La portée exacte de la réserve sur les transports interrégionaux est décrite différemment par Vie-publique et Actu-Juridique ; la version de Vie-publique est retenue."
+ ]
+}

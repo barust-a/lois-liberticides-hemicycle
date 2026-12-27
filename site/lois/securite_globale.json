@@ -1,0 +1,227 @@
+{
+ "id": "securite_globale",
+ "nom_court": "Loi sécurité globale",
+ "titre_officiel": "loi du 25 mai 2021 pour une sécurité globale préservant les libertés",
+ "promulgation": "2021-05-25",
+ "surnom": null,
+ "gouvernement": null,
+ "origine": "proposition de loi",
+ "resume": null,
+ "mesures": [],
+ "libertes": [],
+ "critiques": [],
+ "defenseurs": [],
+ "conseil_constitutionnel": {
+  "decision": "n° 2021-817 DC du 20 mai 2021",
+  "resultat": "censure partielle",
+  "detail": "Sept articles censurés selon le titre d'Amnesty, dont l'ex-article 24 (LCP) et l'expérimentation sur les polices municipales (Banque des territoires). Établi sur titres de recherche, pages non ouvertes.",
+  "url": "https://www.amnesty.fr/actualites/loi-securite-globale-le-conseil-constitutionnel-censure-sept-articles/"
+ },
+ "aujourdhui": null,
+ "senat": null,
+ "scrutins": [
+  {
+   "role": "principal",
+   "numero": 3254,
+   "legislature": 15,
+   "date": "2020-11-24",
+   "objet": "l'ensemble de la proposition de loi relative à la sécurité globale (première lecture)",
+   "lecture": "1re lecture",
+   "url": "https://www.assemblee-nationale.fr/dyn/15/scrutins/3254",
+   "votants": 558,
+   "pour": 388,
+   "contre": 104,
+   "abstention": 66,
+   "groupes": [
+    {
+     "nom": "La France insoumise",
+     "sigle": "LFI",
+     "membres": 17,
+     "pour": 0,
+     "contre": 17,
+     "abstention": 0
+    },
+    {
+     "nom": "Gauche démocrate et républicaine",
+     "sigle": "GDR",
+     "membres": 16,
+     "pour": 0,
+     "contre": 16,
+     "abstention": 0
+    },
+    {
+     "nom": "Socialistes et apparentés",
+     "sigle": "SOC",
+     "membres": 29,
+     "pour": 0,
+     "contre": 29,
+     "abstention": 0
+    },
+    {
+     "nom": "Libertés et Territoires",
+     "sigle": "LT",
+     "membres": 18,
+     "pour": 0,
+     "contre": 14,
+     "abstention": 3
+    },
+    {
+     "nom": "La République en Marche",
+     "sigle": "LaREM",
+     "membres": 271,
+     "pour": 220,
+     "contre": 10,
+     "abstention": 30
+    },
+    {
+     "nom": "Mouvement Démocrate (MoDem) et Démocrates apparentés",
+     "sigle": "MoDem",
+     "membres": 56,
+     "pour": 33,
+     "contre": 5,
+     "abstention": 18
+    },
+    {
+     "nom": "Agir ensemble",
+     "sigle": "AGIR",
+     "membres": 20,
+     "pour": 18,
+     "contre": 0,
+     "abstention": 0
+    },
+    {
+     "nom": "UDI et Indépendants",
+     "sigle": "UDI-I",
+     "membres": 18,
+     "pour": 10,
+     "contre": 0,
+     "abstention": 8
+    },
+    {
+     "nom": "Les Républicains",
+     "sigle": "LR",
+     "membres": 105,
+     "pour": 99,
+     "contre": 0,
+     "abstention": 4
+    },
+    {
+     "nom": "Députés non inscrits",
+     "sigle": "NI",
+     "membres": 25,
+     "pour": 8,
+     "contre": 13,
+     "abstention": 3
+    }
+   ],
+   "somme_ok": true,
+   "note": "Page officielle relue."
+  },
+  {
+   "role": "final",
+   "numero": 3658,
+   "legislature": 15,
+   "date": "2021-04-15",
+   "objet": "l'ensemble de la proposition de loi pour une sécurité globale préservant les libertés (texte de la commission mixte paritaire)",
+   "lecture": "CMP",
+   "url": "https://datan.fr/votes/legislature-15/vote_3658",
+   "votants": 112,
+   "pour": 75,
+   "contre": 33,
+   "abstention": 4,
+   "groupes": [
+    {
+     "nom": "La France insoumise",
+     "sigle": "LFI",
+     "membres": 17,
+     "pour": 0,
+     "contre": 16,
+     "abstention": 0
+    },
+    {
+     "nom": "Gauche démocrate et républicaine",
+     "sigle": "GDR",
+     "membres": 16,
+     "pour": 0,
+     "contre": 2,
+     "abstention": 0
+    },
+    {
+     "nom": "Socialistes et apparentés",
+     "sigle": "SOC",
+     "membres": 29,
+     "pour": 0,
+     "contre": 6,
+     "abstention": 0
+    },
+    {
+     "nom": "Libertés et Territoires",
+     "sigle": "LT",
+     "membres": 18,
+     "pour": 0,
+     "contre": 1,
+     "abstention": 0
+    },
+    {
+     "nom": "La République en Marche",
+     "sigle": "LaREM",
+     "membres": 269,
+     "pour": 54,
+     "contre": 6,
+     "abstention": 3
+    },
+    {
+     "nom": "Mouvement Démocrate (MoDem) et Démocrates apparentés",
+     "sigle": "MoDem",
+     "membres": 58,
+     "pour": 8,
+     "contre": 1,
+     "abstention": 0
+    },
+    {
+     "nom": "Agir ensemble",
+     "sigle": "AGIR",
+     "membres": 21,
+     "pour": 4,
+     "contre": 0,
+     "abstention": 1
+    },
+    {
+     "nom": "UDI et Indépendants",
+     "sigle": "UDI-I",
+     "membres": 18,
+     "pour": 1,
+     "contre": 0,
+     "abstention": 0
+    },
+    {
+     "nom": "Les Républicains",
+     "sigle": "LR",
+     "membres": 104,
+     "pour": 7,
+     "contre": 0,
+     "abstention": 0
+    },
+    {
+     "nom": "Députés non inscrits",
+     "sigle": "NI",
+     "membres": 23,
+     "pour": 1,
+     "contre": 1,
+     "abstention": 0
+    }
+   ],
+   "somme_ok": true,
+   "note": "Détail lu sur datan.fr (page officielle non lue, quota atteint) ; effectifs des groupes non relevés (null)."
+  }
+ ],
+ "remarques_votes": "En 1re lecture, la majorité s'est divisée : 10 contre et 30 abstentions à LaREM, 5 contre et 18 abstentions au MoDem (scrutin n° 3254).",
+ "sources": [
+  "https://www.assemblee-nationale.fr/dyn/15/scrutins/3254",
+  "https://datan.fr/votes/legislature-15/vote_3658"
+ ],
+ "incertitudes": [
+  "Quota WebFetch de la session épuisé : numéro de loi (2021-646, de mémoire), résumé, mesures, critiques, défenseurs, gouvernement, auteurs, état actuel et vote du Sénat non vérifiés, laissés vides.",
+  "À ouvrir : avis CNCDH https://www.cncdh.fr/sites/default/files/2021-04/A%20-%202020%20-%2016%20-%20PPL%20S%C3%A9curit%C3%A9%20globale%2C%20nov%202020.pdf ; lettre du Conseil de l'Europe https://rm.coe.int/lettre-au-senat-francais-concernant-la-proposition-de-loi-relative-a-l/1680a0bad2 ; Défenseure des droits https://eno.ombudsman.europa.eu/home/news/archives-2020/maincontent/enonews-1120.html ; Sénat https://www.publicsenat.fr/actualites/non-classe/securite-globale-le-senat-vote-definitivement-le-texte-la-gauche-denonce-ses"
+ ]
+}

@@ -1,0 +1,62 @@
+# Lois liberticides et controversées sous Macron
+
+Site qui montre, loi par loi, le vote de l'Assemblée nationale siège par siège, les critiques, les réponses des défenseurs et les sources.
+
+## Où sont les choses
+
+| Quoi | Où |
+| --- | --- |
+| Dépôt public | https://github.com/barust-a/lois-liberticides-hemicycle ; `barust-a/lois-liberticides` est l'ancien, privé, à ne plus modifier |
+| Site en ligne | https://loisliberticideshemicycle.balubalu.fr (projet Netlify `lois-liberticides`) |
+| Maquette (canevas Claude Design) | https://claude.ai/artifact/V2S7dKCdQRwyo2SGcYfgN2, copie dans `maquette/` |
+| Page d'origine, liberticides seules | https://claude.ai/artifact/KM4q8v8RC3L4Nsrd9rCrHx, copie dans `archive/` |
+| Données des 20 lois liberticides, et dirigeants des partis | `donnees/lois-liberticides.json` |
+| Données des 20 lois controversées | `donnees/lois-controversees.json` |
+| Code source du site en ligne | `site/` : `python3 site/build.py` construit la page |
+| Page à publier | `site/public/index.html`, seul fichier du dossier `site/public/` |
+
+La maquette sur le canevas fait foi : `maquette/` en est une copie du 27 décembre 2026. La relire sur le canevas avant de la modifier.
+
+## Les deux listes
+
+- **Liberticides** : 20 lois classées, notées sur 20 (cinq critères de 0 à 4, poids réglables).
+- **Controversées** : 20 lois sans note ni classement. Règle affichée sur le site : une loi du top 20 liberticide n'y figure pas.
+
+La maquette contient les 40 lois.
+
+## Modifier une loi ou un vote
+
+Les fichiers de `donnees/` et `site/public/index.html` sont générés : ne pas les modifier à la main. Changer la source dans `site/`, puis lancer `python3 site/build.py`.
+
+- `edito.py` : textes et notes des liberticides ; il l'emporte sur `lois/<id>.json`, qui contient les votes et les faits.
+- `controverses.py` : textes des controversées ; leurs votes sont dans `votes_controverses.txt`, une ligne par scrutin.
+- `_partis.json` : dirigeants des partis et présidents de groupe ; `rn15.json` : votes des députés RN non inscrits (15e législature).
+- `template.html` : mise en page et code de la page.
+
+`build.py` s'arrête si la somme des groupes ne correspond pas au total officiel d'un scrutin. Il ne reporte rien dans `maquette/`.
+
+## Décisions de design déjà prises
+
+- Nuances pastel de bleu, blanc et rouge, formes arrondies, texte foncé lisible.
+- Votes : contre en rose, pour en bleu, abstention en blanc (gris dans les barres), absents en gris clair. La page d'origine utilisait l'inverse pour « pour » et « contre ».
+- Deux gros boutons sous l'en-tête choisissent la liste. Ils changent la liste, la fiche, le tableau et la méthode. Jamais les 40 lois mélangées dans une même liste.
+- La frise du haut est un simple coup d'œil, pas une zone d'information : liberticides en rose au-dessus des années, controversées en bleu en dessous, par année de promulgation.
+- Les filtres s'annoncent comme des filtres : « Filtrer par liberté menacée », puis « Trier la liste par ».
+- Pas de réglage des poids du classement : le site doit rester simple.
+- Pas de bouton « Classement » : c'est l'ordre par défaut, un deuxième clic sur « Date » ou « Contestées » y revient.
+- Les colonnes du tableau des groupes ont un titre explicite et une courte explication.
+
+## Règles de contenu
+
+- « Liberticide » est un jugement : chaque fiche dit qui critique et ce que répondent les défenseurs.
+- Garder un lien de source pour chaque vote, critique, réponse et décision.
+- Ne jamais modifier un chiffre de vote sans relire le scrutin officiel. Pour chaque scrutin, la somme des groupes doit égaler le total.
+
+## Licence
+
+Code sous MIT (`LICENSE`), textes et données sous CC BY 4.0 (détail dans `README.md`). Ne rien ajouter au dépôt qui soit privé ou sous une licence incompatible.
+
+## À faire
+
+1. Reporter la maquette sur le site en ligne.
+2. Vérifier l'état d'urgence sanitaire (scrutin n° 2740) : les groupes totalisent 578 députés au lieu de 577 au maximum.

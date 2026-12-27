@@ -1,0 +1,1558 @@
+{
+ "partis": [
+  {
+   "cle": "LFI",
+   "noms": [
+    {
+     "nom": "La France insoumise",
+     "de": "2016-02-10",
+     "a": null
+    }
+   ],
+   "dirigeants": [
+    {
+     "nom": "Manuel Bompard",
+     "titre": "responsable de fait avant la création du titre (directeur de campagne ; donné comme prédécesseur de Quatennens)",
+     "de": "2017-05-01",
+     "a": "2019-06-21",
+     "url": "https://en.wikipedia.org/wiki/Adrien_Quatennens"
+    },
+    {
+     "nom": "Adrien Quatennens",
+     "titre": "coordinateur",
+     "de": "2019-06-22",
+     "a": "2022-09-18",
+     "url": "https://en.wikipedia.org/wiki/Adrien_Quatennens"
+    },
+    {
+     "nom": "Poste vacant",
+     "titre": "aucun coordinateur en titre identifié",
+     "de": "2022-09-19",
+     "a": "2022-12-09",
+     "url": "https://en.wikipedia.org/wiki/Manuel_Bompard"
+    },
+    {
+     "nom": "Manuel Bompard",
+     "titre": "coordinateur national",
+     "de": "2022-12-10",
+     "a": null,
+     "url": "https://en.wikipedia.org/wiki/Manuel_Bompard"
+    }
+   ],
+   "note": "Coordinateur officiel dans « dirigeants » ; Jean-Luc Mélenchon, fondateur, est le chef de file de fait sur toute la période (champ « chef_de_file »).",
+   "chef_de_file": [
+    {
+     "nom": "Jean-Luc Mélenchon",
+     "titre": "fondateur et chef de file de fait, sans fonction exécutive officielle",
+     "de": "2016-02-10",
+     "a": null,
+     "url": "https://en.wikipedia.org/wiki/La_France_Insoumise"
+    }
+   ]
+  },
+  {
+   "cle": "PS",
+   "noms": [
+    {
+     "nom": "Parti socialiste",
+     "de": "1969-07-13",
+     "a": null
+    }
+   ],
+   "dirigeants": [
+    {
+     "nom": "Jean-Christophe Cambadélis",
+     "titre": "premier secrétaire",
+     "de": "2014-04-15",
+     "a": "2017-09-29",
+     "url": "https://en.wikipedia.org/wiki/First_Secretary_of_the_Socialist_Party"
+    },
+    {
+     "nom": "Rachid Temal",
+     "titre": "premier secrétaire par intérim (coordinateur de la direction collégiale)",
+     "de": "2017-09-30",
+     "a": "2018-04-06",
+     "url": "https://en.wikipedia.org/wiki/First_Secretary_of_the_Socialist_Party"
+    },
+    {
+     "nom": "Olivier Faure",
+     "titre": "premier secrétaire",
+     "de": "2018-04-07",
+     "a": null,
+     "url": "https://en.wikipedia.org/wiki/First_Secretary_of_the_Socialist_Party"
+    }
+   ],
+   "note": "Une direction collégiale assiste Cambadélis dès juillet 2017 puis lui succède ; Rachid Temal la coordonne. En juillet 2026, Olivier Faure a exclu de démissionner malgré la rupture avec Boris Vallaud."
+  },
+  {
+   "cle": "EELV",
+   "noms": [
+    {
+     "nom": "Europe Écologie Les Verts",
+     "de": "2010-11-13",
+     "a": "2023-10-13"
+    },
+    {
+     "nom": "Les Écologistes",
+     "de": "2023-10-14",
+     "a": null
+    }
+   ],
+   "dirigeants": [
+    {
+     "nom": "David Cormand",
+     "titre": "secrétaire national",
+     "de": "2016-06-11",
+     "a": "2019-11-29",
+     "url": "https://wikimonde.com/article/Les_%C3%89cologistes"
+    },
+    {
+     "nom": "Julien Bayou",
+     "titre": "secrétaire national",
+     "de": "2019-11-30",
+     "a": "2022-09-26",
+     "url": "https://en.wikipedia.org/wiki/Julien_Bayou"
+    },
+    {
+     "nom": "Léa Balage El Mariky et Jérémie Crépel",
+     "titre": "direction collégiale par intérim (secrétaires nationaux adjoints)",
+     "de": "2022-09-27",
+     "a": "2022-12-09",
+     "url": "https://www.france24.com/fr/info-en-continu/20220927-une-direction-coll%C3%A9giale-temporaire-chez-eelv-pour-remplacer-bayou"
+    },
+    {
+     "nom": "Marine Tondelier",
+     "titre": "secrétaire nationale",
+     "de": "2022-12-10",
+     "a": null,
+     "url": "https://wikimonde.com/article/Les_%C3%89cologistes"
+    }
+   ],
+   "note": "Intérim collégial à deux. Le nom Les Écologistes est lancé le 14 octobre 2023 ; la modification des statuts était prévue en février 2024."
+  },
+  {
+   "cle": "PCF",
+   "noms": [
+    {
+     "nom": "Parti communiste français",
+     "de": "1920-12-30",
+     "a": null
+    }
+   ],
+   "dirigeants": [
+    {
+     "nom": "Pierre Laurent",
+     "titre": "secrétaire national",
+     "de": "2010-06-20",
+     "a": "2018-11-24",
+     "url": "https://www.publicsenat.fr/actualites/politique/le-depute-fabien-roussel-va-succeder-a-pierre-laurent-a-la-tete-du-pcf-135676"
+    },
+    {
+     "nom": "Fabien Roussel",
+     "titre": "secrétaire national",
+     "de": "2018-11-25",
+     "a": null,
+     "url": "https://en.wikipedia.org/wiki/Fabien_Roussel"
+    }
+   ],
+   "note": "Roussel réélu début juillet 2026 (https://www.cnews.fr/france/2026-07-05/reelu-la-tete-du-parti-communiste-fabien-roussel-fait-un-pas-de-plus-vers-la)."
+  },
+  {
+   "cle": "G.s",
+   "noms": [
+    {
+     "nom": "Mouvement du 1er Juillet",
+     "de": "2017-07-01",
+     "a": "2017-12-01"
+    },
+    {
+     "nom": "Génération.s",
+     "de": "2017-12-02",
+     "a": null
+    }
+   ],
+   "dirigeants": [
+    {
+     "nom": "Benoît Hamon",
+     "titre": "fondateur et dirigeant de fait",
+     "de": "2017-07-01",
+     "a": "2017-12-01",
+     "url": "https://en.wikipedia.org/wiki/G%C3%A9n%C3%A9ration.s"
+    },
+    {
+     "nom": "Claire Monod et Guillaume Balas",
+     "titre": "coordinateurs nationaux",
+     "de": "2017-12-02",
+     "a": "2020-11-26",
+     "url": "https://wikimonde.com/article/G%C3%A9n%C3%A9ration.s"
+    },
+    {
+     "nom": "Sophie Taillé-Polian et Benjamin Lucas",
+     "titre": "coordinateurs nationaux",
+     "de": "2020-11-27",
+     "a": "2022-11-19",
+     "url": "https://wikimonde.com/article/G%C3%A9n%C3%A9ration.s"
+    },
+    {
+     "nom": "Léa Filoche et Arash Saeidi",
+     "titre": "coordinateurs nationaux",
+     "de": "2022-11-20",
+     "a": "2024-02-21",
+     "url": "https://wikimonde.com/article/G%C3%A9n%C3%A9ration.s"
+    },
+    {
+     "nom": "Hella Kribi-Romdhane et Ali Rabeh",
+     "titre": "coordinateurs nationaux",
+     "de": "2024-02-22",
+     "a": "2025-08-28",
+     "url": "https://wikimonde.com/article/G%C3%A9n%C3%A9ration.s"
+    },
+    {
+     "nom": "Hella Kribi-Romdhane et Benjamin Lucas-Lundy",
+     "titre": "coordinateurs nationaux",
+     "de": "2025-08-29",
+     "a": null,
+     "url": "https://wikimonde.com/article/G%C3%A9n%C3%A9ration.s"
+    }
+   ],
+   "note": "Le parti n'existe pas avant le 1er juillet 2017. Direction toujours exercée par un binôme paritaire. Une coordination provisoire de 30 personnes, dont Hamon, fonctionne de décembre 2017 à la convention des 30 juin-1er juillet 2018, qui élit Monod et Balas. Hamon reste la figure principale jusqu'à son retrait (annonce du 9 septembre 2021)."
+  },
+  {
+   "cle": "PP",
+   "noms": [
+    {
+     "nom": "Place publique",
+     "de": "2018-11-06",
+     "a": null
+    }
+   ],
+   "dirigeants": [
+    {
+     "nom": "Jo Spiegel et Émilie Agnoux",
+     "titre": "coprésidents",
+     "de": "2018-11-06",
+     "a": "2022-12-15",
+     "url": "https://wikimonde.com/article/Place_publique_(parti_politique)"
+    },
+    {
+     "nom": "Raphaël Glucksmann et Aurore Lalucq",
+     "titre": "coprésidents",
+     "de": "2022-12-16",
+     "a": null,
+     "url": "https://wikimonde.com/article/Rapha%C3%ABl_Glucksmann"
+    }
+   ],
+   "note": "Mouvement déclaré le 10 août 2018, lancé publiquement le 6 novembre 2018. Glucksmann, cofondateur, en est la figure principale dès l'origine (tête de liste européenne en 2019 et 2024). Coprésidents reconduits au congrès de mars 2025."
+  },
+  {
+   "cle": "LREM",
+   "noms": [
+    {
+     "nom": "En marche !",
+     "de": "2016-04-06",
+     "a": "2017-05-07"
+    },
+    {
+     "nom": "La République en marche",
+     "de": "2017-05-08",
+     "a": "2022-09-16"
+    },
+    {
+     "nom": "Renaissance",
+     "de": "2022-09-17",
+     "a": null
+    }
+   ],
+   "dirigeants": [
+    {
+     "nom": "Emmanuel Macron",
+     "titre": "président fondateur",
+     "de": "2016-04-06",
+     "a": "2017-05-07",
+     "url": "https://wikimonde.com/article/Renaissance_(parti)"
+    },
+    {
+     "nom": "Catherine Barbaroux",
+     "titre": "présidente par intérim",
+     "de": "2017-05-08",
+     "a": "2017-08-16",
+     "url": "https://wikimonde.com/article/Renaissance_(parti)"
+    },
+    {
+     "nom": "Arnaud Leroy, Bariza Khiari et Astrid Panosyan",
+     "titre": "direction collégiale par intérim",
+     "de": "2017-08-17",
+     "a": "2017-11-17",
+     "url": "https://wikimonde.com/article/Renaissance_(parti)"
+    },
+    {
+     "nom": "Christophe Castaner",
+     "titre": "délégué général",
+     "de": "2017-11-18",
+     "a": "2018-10-20",
+     "url": "https://wikimonde.com/article/Renaissance_(parti)"
+    },
+    {
+     "nom": "Philippe Grangeon",
+     "titre": "délégué général par intérim",
+     "de": "2018-10-21",
+     "a": "2018-11-30",
+     "url": "https://wikimonde.com/article/Renaissance_(parti)"
+    },
+    {
+     "nom": "Stanislas Guerini",
+     "titre": "délégué général",
+     "de": "2018-12-01",
+     "a": "2022-09-16",
+     "url": "https://wikimonde.com/article/Renaissance_(parti)"
+    },
+    {
+     "nom": "Stéphane Séjourné",
+     "titre": "secrétaire général",
+     "de": "2022-09-17",
+     "a": "2024-12-07",
+     "url": "https://wikimonde.com/article/Renaissance_(parti)"
+    },
+    {
+     "nom": "Gabriel Attal",
+     "titre": "secrétaire général",
+     "de": "2024-12-08",
+     "a": null,
+     "url": "https://en.wikipedia.org/wiki/Gabriel_Attal"
+    }
+   ],
+   "note": "Emmanuel Macron est président d'honneur de Renaissance depuis le 17 septembre 2022. Le secrétaire général dirige le parti."
+  },
+  {
+   "cle": "MODEM",
+   "noms": [
+    {
+     "nom": "Mouvement démocrate",
+     "de": "2007-12-01",
+     "a": null
+    }
+   ],
+   "dirigeants": [
+    {
+     "nom": "François Bayrou",
+     "titre": "président",
+     "de": "2007-12-01",
+     "a": null,
+     "url": "https://www.mouvementdemocrate.fr/system/files/documents/Trombi-De%CC%81pute%CC%81s_Dec26.pdf"
+    }
+   ],
+   "note": "Le trombinoscope du MoDem de décembre 2026 le présente toujours à la présidence."
+  },
+  {
+   "cle": "HORIZONS",
+   "noms": [
+    {
+     "nom": "Horizons",
+     "de": "2021-10-09",
+     "a": null
+    }
+   ],
+   "dirigeants": [
+    {
+     "nom": "Édouard Philippe",
+     "titre": "président",
+     "de": "2021-10-09",
+     "a": null,
+     "url": "https://www.universalis.fr/evenement/9-octobre-2021-lancement-du-parti-de-l-ancien-premier-ministre-edouard-philippe/"
+    }
+   ],
+   "note": "Le parti n'existe pas avant le 9 octobre 2021."
+  },
+  {
+   "cle": "AGIR",
+   "noms": [
+    {
+     "nom": "Agir, la droite constructive",
+     "de": "2017-11-26",
+     "a": "2022-09-16"
+    }
+   ],
+   "dirigeants": [
+    {
+     "nom": "Franck Riester",
+     "titre": "président",
+     "de": "2017-11-26",
+     "a": "2022-09-16",
+     "url": "https://en.wikipedia.org/wiki/Agir_(France)"
+    }
+   ],
+   "note": "Parti fondé le 26 novembre 2017, fusionné dans Renaissance le 17 septembre 2022."
+  },
+  {
+   "cle": "UDI",
+   "noms": [
+    {
+     "nom": "Union des démocrates et indépendants",
+     "de": "2012-10-21",
+     "a": null
+    }
+   ],
+   "dirigeants": [
+    {
+     "nom": "Jean-Christophe Lagarde",
+     "titre": "président",
+     "de": "2014-11-13",
+     "a": "2022-10-19",
+     "url": "https://fr.wikipedia.org/wiki/Union_des_d%C3%A9mocrates_et_ind%C3%A9pendants"
+    },
+    {
+     "nom": "Hervé Marseille",
+     "titre": "président par intérim",
+     "de": "2022-10-20",
+     "a": "2022-12-09",
+     "url": "https://wikimonde.com/article/Herv%C3%A9_Marseille"
+    },
+    {
+     "nom": "Hervé Marseille",
+     "titre": "président",
+     "de": "2022-12-10",
+     "a": null,
+     "url": "https://wikimonde.com/article/Herv%C3%A9_Marseille"
+    }
+   ],
+   "note": "Marseille réélu le 6 décembre 2025 avec 94,85 %."
+  },
+  {
+   "cle": "PR",
+   "noms": [
+    {
+     "nom": "Parti radical (valoisien)",
+     "de": "1901-06-23",
+     "a": "2017-12-08"
+    },
+    {
+     "nom": "Mouvement radical, social et libéral",
+     "de": "2017-12-09",
+     "a": "2021-09-11"
+    },
+    {
+     "nom": "Parti radical",
+     "de": "2021-09-12",
+     "a": null
+    }
+   ],
+   "dirigeants": [
+    {
+     "nom": "Laurent Hénart",
+     "titre": "président",
+     "de": "2014-06-22",
+     "a": "2017-12-08",
+     "url": "https://parti-radical.fr/histoire-du-parti/"
+    },
+    {
+     "nom": "Laurent Hénart et Sylvia Pinel",
+     "titre": "coprésidents",
+     "de": "2017-12-09",
+     "a": "2019-01-31",
+     "url": "https://parti-radical.fr/histoire-du-parti/"
+    },
+    {
+     "nom": "Laurent Hénart",
+     "titre": "président",
+     "de": "2019-02-01",
+     "a": "2025-10-18",
+     "url": "https://www.europe1.fr/politique/mouvement-radical-laurent-henart-confirme-le-rapprochement-avec-lrem-acte-3870899"
+    },
+    {
+     "nom": "Nathalie Delattre",
+     "titre": "présidente",
+     "de": "2025-10-19",
+     "a": null,
+     "url": "https://parti-radical.fr/histoire-du-parti/"
+    }
+   ],
+   "note": "Réunification avec le PRG le 9 décembre 2017 ; Sylvia Pinel et d'autres repartent en février 2019 pour relancer le PRG."
+  },
+  {
+   "cle": "LR",
+   "noms": [
+    {
+     "nom": "Les Républicains",
+     "de": "2015-05-30",
+     "a": null
+    }
+   ],
+   "dirigeants": [
+    {
+     "nom": "Bernard Accoyer",
+     "titre": "secrétaire général, présidence du parti vacante",
+     "de": "2016-11-29",
+     "a": "2017-12-09",
+     "url": "https://en.wikipedia.org/wiki/The_Republicans_(France)"
+    },
+    {
+     "nom": "Laurent Wauquiez",
+     "titre": "président",
+     "de": "2017-12-10",
+     "a": "2019-06-01",
+     "url": "https://en.wikipedia.org/wiki/The_Republicans_(France)"
+    },
+    {
+     "nom": "Jean Leonetti",
+     "titre": "président par intérim",
+     "de": "2019-06-02",
+     "a": "2019-10-12",
+     "url": "https://en.wikipedia.org/wiki/The_Republicans_(France)"
+    },
+    {
+     "nom": "Christian Jacob",
+     "titre": "président",
+     "de": "2019-10-13",
+     "a": "2022-06-29",
+     "url": "https://en.wikipedia.org/wiki/The_Republicans_(France)"
+    },
+    {
+     "nom": "Annie Genevard",
+     "titre": "présidente par intérim",
+     "de": "2022-06-30",
+     "a": "2022-12-10",
+     "url": "https://en.wikipedia.org/wiki/The_Republicans_(France)"
+    },
+    {
+     "nom": "Éric Ciotti",
+     "titre": "président",
+     "de": "2022-12-11",
+     "a": "2024-09-21",
+     "url": "https://en.wikipedia.org/wiki/The_Republicans_(France)"
+    },
+    {
+     "nom": "Annie Genevard, François-Xavier Bellamy, Michèle Tabarot et Daniel Fasquelle",
+     "titre": "direction collégiale par intérim",
+     "de": "2024-09-22",
+     "a": "2025-05-17",
+     "url": "https://en.wikipedia.org/wiki/The_Republicans_(France)"
+    },
+    {
+     "nom": "Bruno Retailleau",
+     "titre": "président",
+     "de": "2025-05-18",
+     "a": null,
+     "url": "https://en.wikipedia.org/wiki/The_Republicans_(France)"
+    }
+   ],
+   "note": "De juin à septembre 2024, la présidence d'Éric Ciotti est contestée : le bureau politique l'exclut après son alliance avec le RN, la justice le rétablit dans ses fonctions, et une direction de fait mène le parti. Retailleau, désigné candidat à la présidentielle en avril 2026, reste président du parti."
+  },
+  {
+   "cle": "UDR",
+   "noms": [
+    {
+     "nom": "À droite ! (Les Amis d'Éric Ciotti)",
+     "de": "2012-09-03",
+     "a": "2024-08-30"
+    },
+    {
+     "nom": "Union des droites pour la République",
+     "de": "2024-08-31",
+     "a": null
+    }
+   ],
+   "dirigeants": [
+    {
+     "nom": "Éric Ciotti",
+     "titre": "président",
+     "de": "2012-09-03",
+     "a": null,
+     "url": "https://en.wikipedia.org/wiki/Union_of_the_Right_for_the_Republic"
+    }
+   ],
+   "note": "Simple association interne à LR jusqu'en juin 2024 ; ne la montrer comme parti qu'à partir de l'été 2024. Ciotti est maire de Nice depuis mars 2026."
+  },
+  {
+   "cle": "RN",
+   "noms": [
+    {
+     "nom": "Front national",
+     "de": "1972-10-05",
+     "a": "2018-05-31"
+    },
+    {
+     "nom": "Rassemblement national",
+     "de": "2018-06-01",
+     "a": null
+    }
+   ],
+   "dirigeants": [
+    {
+     "nom": "Steeve Briois",
+     "titre": "président par intérim",
+     "de": "2017-04-28",
+     "a": "2017-05-14",
+     "url": "https://www.politis.fr/articles/2017/04/propos-negationnistes-le-president-par-interim-du-fn-remplace-36818/"
+    },
+    {
+     "nom": "Marine Le Pen",
+     "titre": "présidente",
+     "de": "2017-05-15",
+     "a": "2021-09-12",
+     "url": "https://www.publicsenat.fr/actualites/politique/marine-le-pen-redevient-presidente-du-fn-a-la-place-de-steeve-briois-60629"
+    },
+    {
+     "nom": "Jordan Bardella",
+     "titre": "président par intérim",
+     "de": "2021-09-13",
+     "a": "2022-11-04",
+     "url": "https://en.wikipedia.org/wiki/National_Rally"
+    },
+    {
+     "nom": "Jordan Bardella",
+     "titre": "président",
+     "de": "2022-11-05",
+     "a": null,
+     "url": "https://en.wikipedia.org/wiki/National_Rally"
+    }
+   ],
+   "note": "Marine Le Pen préside le parti depuis janvier 2011 ; elle se met en retrait pendant ses campagnes présidentielles et garde le titre jusqu'au 5 novembre 2022. Bardella réélu au congrès des 24-25 octobre 2026 (98,98 %)."
+  },
+  {
+   "cle": "DLF",
+   "noms": [
+    {
+     "nom": "Debout la France",
+     "de": "2014-10-01",
+     "a": null
+    }
+   ],
+   "dirigeants": [
+    {
+     "nom": "Nicolas Dupont-Aignan",
+     "titre": "président",
+     "de": "2008-11-23",
+     "a": null,
+     "url": "https://en.wikipedia.org/wiki/Nicolas_Dupont-Aignan"
+    }
+   ],
+   "note": "Nommé Debout la République jusqu'en octobre 2014."
+  },
+  {
+   "cle": "REC",
+   "noms": [
+    {
+     "nom": "Reconquête",
+     "de": "2021-12-05",
+     "a": null
+    }
+   ],
+   "dirigeants": [
+    {
+     "nom": "Éric Zemmour",
+     "titre": "président",
+     "de": "2021-12-05",
+     "a": null,
+     "url": "https://en.wikipedia.org/wiki/Reconqu%C3%AAte"
+    }
+   ],
+   "note": "Le parti n'existe pas avant le 5 décembre 2021."
+  }
+ ],
+ "groupes": [
+  {
+   "legislature": 15,
+   "nom": "La France insoumise",
+   "sigle": "FI",
+   "autres_noms": [
+    "LFI"
+   ],
+   "de": "2017-06-27",
+   "a": "2022-06-21",
+   "partis": [
+    "LFI"
+   ],
+   "presidents": [
+    {
+     "nom": "Jean-Luc Mélenchon",
+     "de": "2017-06-27",
+     "a": "2021-10-11",
+     "url": "https://github.com/implicitdef/auto_archive_deputes_data"
+    },
+    {
+     "nom": "Mathilde Panot",
+     "de": "2021-10-12",
+     "a": "2022-06-21",
+     "url": "https://github.com/implicitdef/auto_archive_deputes_data"
+    }
+   ]
+  },
+  {
+   "legislature": 15,
+   "nom": "Gauche démocrate et républicaine",
+   "sigle": "GDR",
+   "autres_noms": [],
+   "de": "2017-06-27",
+   "a": "2022-06-21",
+   "partis": [
+    "PCF"
+   ],
+   "presidents": [
+    {
+     "nom": "André Chassaigne",
+     "de": "2017-06-27",
+     "a": "2022-06-21",
+     "url": "https://github.com/implicitdef/auto_archive_deputes_data"
+    }
+   ]
+  },
+  {
+   "legislature": 15,
+   "nom": "Nouvelle Gauche",
+   "sigle": "NG",
+   "autres_noms": [],
+   "de": "2017-06-27",
+   "a": "2018-09-11",
+   "partis": [
+    "PS"
+   ],
+   "presidents": [
+    {
+     "nom": "Olivier Faure",
+     "de": "2017-06-27",
+     "a": "2018-04-11",
+     "url": "https://github.com/implicitdef/auto_archive_deputes_data"
+    },
+    {
+     "nom": "Valérie Rabault",
+     "de": "2018-04-12",
+     "a": "2018-09-11",
+     "url": "https://github.com/implicitdef/auto_archive_deputes_data"
+    }
+   ],
+   "note": "Devient « Socialistes et apparentés » le 12 septembre 2018."
+  },
+  {
+   "legislature": 15,
+   "nom": "Socialistes et apparentés",
+   "sigle": "SOC",
+   "autres_noms": [
+    "Nouvelle Gauche"
+   ],
+   "de": "2018-09-12",
+   "a": "2022-06-21",
+   "partis": [
+    "PS"
+   ],
+   "presidents": [
+    {
+     "nom": "Valérie Rabault",
+     "de": "2018-09-12",
+     "a": "2022-06-21",
+     "url": "https://github.com/implicitdef/auto_archive_deputes_data"
+    }
+   ]
+  },
+  {
+   "legislature": 15,
+   "nom": "Écologie Démocratie Solidarité",
+   "sigle": "EDS",
+   "autres_noms": [],
+   "de": "2020-05-20",
+   "a": "2020-10-16",
+   "partis": [],
+   "presidents": [
+    {
+     "nom": "Matthieu Orphelin",
+     "de": "2020-05-20",
+     "a": "2020-10-16",
+     "url": "https://github.com/implicitdef/auto_archive_deputes_data"
+    }
+   ],
+   "note": "Coprésidence avec Paula Forteza ; seul Orphelin est enregistré officiellement. Surtout des ex-LREM, sans parti unique."
+  },
+  {
+   "legislature": 15,
+   "nom": "Libertés et Territoires",
+   "sigle": "LT",
+   "autres_noms": [],
+   "de": "2018-10-18",
+   "a": "2022-06-21",
+   "partis": [],
+   "presidents": [
+    {
+     "nom": "Philippe Vigier",
+     "de": "2018-10-18",
+     "a": "2020-09-08",
+     "url": "https://github.com/implicitdef/auto_archive_deputes_data"
+    },
+    {
+     "nom": "Bertrand Pancher",
+     "de": "2020-09-15",
+     "a": "2022-06-21",
+     "url": "https://github.com/implicitdef/auto_archive_deputes_data"
+    }
+   ],
+   "note": "Trou officiel du 9 au 14 septembre 2020 entre deux présidents. Coprésidence de Sylvia Pinel aux côtés de Pancher. Groupe composite : radicaux, régionalistes corses, centristes, divers gauche."
+  },
+  {
+   "legislature": 15,
+   "nom": "La République en marche",
+   "sigle": "LAREM",
+   "autres_noms": [
+    "LREM"
+   ],
+   "de": "2017-06-27",
+   "a": "2022-06-21",
+   "partis": [
+    "LREM"
+   ],
+   "presidents": [
+    {
+     "nom": "Richard Ferrand",
+     "de": "2017-06-27",
+     "a": "2018-09-17",
+     "url": "https://github.com/implicitdef/auto_archive_deputes_data"
+    },
+    {
+     "nom": "Gilles Le Gendre",
+     "de": "2018-09-18",
+     "a": "2020-09-09",
+     "url": "https://github.com/implicitdef/auto_archive_deputes_data"
+    },
+    {
+     "nom": "Christophe Castaner",
+     "de": "2020-09-10",
+     "a": "2022-06-21",
+     "url": "https://github.com/implicitdef/auto_archive_deputes_data"
+    }
+   ]
+  },
+  {
+   "legislature": 15,
+   "nom": "Mouvement démocrate et apparentés",
+   "sigle": "MODEM",
+   "autres_noms": [],
+   "de": "2017-06-27",
+   "a": "2020-09-23",
+   "partis": [
+    "MODEM"
+   ],
+   "presidents": [
+    {
+     "nom": "Marc Fesneau",
+     "de": "2017-06-27",
+     "a": "2018-10-16",
+     "url": "https://github.com/implicitdef/auto_archive_deputes_data"
+    },
+    {
+     "nom": "Patrick Mignola",
+     "de": "2018-10-17",
+     "a": "2020-09-23",
+     "url": "https://github.com/implicitdef/auto_archive_deputes_data"
+    }
+   ]
+  },
+  {
+   "legislature": 15,
+   "nom": "Mouvement démocrate (MoDem) et démocrates apparentés",
+   "sigle": "DEM",
+   "autres_noms": [
+    "Mouvement démocrate et apparentés"
+   ],
+   "de": "2020-09-24",
+   "a": "2022-06-21",
+   "partis": [
+    "MODEM"
+   ],
+   "presidents": [
+    {
+     "nom": "Patrick Mignola",
+     "de": "2020-09-24",
+     "a": "2022-06-21",
+     "url": "https://github.com/implicitdef/auto_archive_deputes_data"
+    }
+   ]
+  },
+  {
+   "legislature": 15,
+   "nom": "Agir ensemble",
+   "sigle": "AGIR-E",
+   "autres_noms": [],
+   "de": "2020-05-27",
+   "a": "2022-06-21",
+   "partis": [
+    "AGIR"
+   ],
+   "presidents": [
+    {
+     "nom": "Olivier Becht",
+     "de": "2020-05-27",
+     "a": "2022-06-21",
+     "url": "https://github.com/implicitdef/auto_archive_deputes_data"
+    }
+   ],
+   "note": "Neuf élus Agir et des ex-LREM ou radicaux."
+  },
+  {
+   "legislature": 15,
+   "nom": "Les Constructifs : républicains, UDI, indépendants",
+   "sigle": "LC",
+   "autres_noms": [],
+   "de": "2017-06-27",
+   "a": "2017-11-28",
+   "partis": [
+    "UDI",
+    "AGIR"
+   ],
+   "presidents": [
+    {
+     "nom": "Franck Riester",
+     "de": "2017-06-27",
+     "a": "2017-11-28",
+     "url": "https://github.com/implicitdef/auto_archive_deputes_data"
+    }
+   ],
+   "note": "Agir n'est fondé que le 26 novembre 2017 ; ses élus viennent alors de LR."
+  },
+  {
+   "legislature": 15,
+   "nom": "UDI, Agir et indépendants",
+   "sigle": "UDI-AGIR",
+   "autres_noms": [
+    "UAI",
+    "Les Constructifs"
+   ],
+   "de": "2017-11-29",
+   "a": "2019-06-10",
+   "partis": [
+    "UDI",
+    "AGIR"
+   ],
+   "presidents": [
+    {
+     "nom": "Franck Riester",
+     "de": "2017-11-29",
+     "a": "2018-10-16",
+     "url": "https://github.com/implicitdef/auto_archive_deputes_data"
+    },
+    {
+     "nom": "Jean-Christophe Lagarde",
+     "de": "2018-10-17",
+     "a": "2019-06-10",
+     "url": "https://github.com/implicitdef/auto_archive_deputes_data"
+    }
+   ]
+  },
+  {
+   "legislature": 15,
+   "nom": "UDI et indépendants",
+   "sigle": "UDI-I",
+   "autres_noms": [],
+   "de": "2019-06-11",
+   "a": "2019-09-27",
+   "partis": [
+    "UDI",
+    "AGIR"
+   ],
+   "presidents": [
+    {
+     "nom": "Jean-Christophe Lagarde",
+     "de": "2019-06-11",
+     "a": "2019-09-27",
+     "url": "https://github.com/implicitdef/auto_archive_deputes_data"
+    }
+   ]
+  },
+  {
+   "legislature": 15,
+   "nom": "UDI, Agir et indépendants",
+   "sigle": "UDI-A-I",
+   "autres_noms": [
+    "UAI"
+   ],
+   "de": "2019-09-28",
+   "a": "2020-05-25",
+   "partis": [
+    "UDI",
+    "AGIR"
+   ],
+   "presidents": [
+    {
+     "nom": "Jean-Christophe Lagarde",
+     "de": "2019-09-28",
+     "a": "2020-05-25",
+     "url": "https://github.com/implicitdef/auto_archive_deputes_data"
+    }
+   ]
+  },
+  {
+   "legislature": 15,
+   "nom": "UDI et indépendants",
+   "sigle": "UDI_I",
+   "autres_noms": [],
+   "de": "2020-05-26",
+   "a": "2022-06-21",
+   "partis": [
+    "UDI"
+   ],
+   "presidents": [
+    {
+     "nom": "Jean-Christophe Lagarde",
+     "de": "2020-05-26",
+     "a": "2022-06-21",
+     "url": "https://github.com/implicitdef/auto_archive_deputes_data"
+    }
+   ],
+   "note": "Après le départ des élus Agir vers Agir ensemble."
+  },
+  {
+   "legislature": 15,
+   "nom": "Les Républicains",
+   "sigle": "LR",
+   "autres_noms": [],
+   "de": "2017-06-27",
+   "a": "2022-06-21",
+   "partis": [
+    "LR"
+   ],
+   "presidents": [
+    {
+     "nom": "Christian Jacob",
+     "de": "2017-06-27",
+     "a": "2019-11-06",
+     "url": "https://github.com/implicitdef/auto_archive_deputes_data"
+    },
+    {
+     "nom": "Damien Abad",
+     "de": "2019-11-07",
+     "a": "2022-05-20",
+     "url": "https://github.com/implicitdef/auto_archive_deputes_data"
+    }
+   ],
+   "note": "Aucun président enregistré du 21 mai au 21 juin 2022, après le départ de Damien Abad (annonce du 19 mai)."
+  },
+  {
+   "legislature": 16,
+   "nom": "La France insoumise - Nouvelle Union populaire écologique et sociale",
+   "sigle": "LFI-NUPES",
+   "autres_noms": [],
+   "de": "2022-06-28",
+   "a": "2024-06-09",
+   "partis": [
+    "LFI"
+   ],
+   "presidents": [
+    {
+     "nom": "Mathilde Panot",
+     "de": "2022-06-28",
+     "a": "2024-06-09",
+     "url": "https://github.com/implicitdef/auto_archive_deputes_data"
+    }
+   ]
+  },
+  {
+   "legislature": 16,
+   "nom": "Gauche démocrate et républicaine - NUPES",
+   "sigle": "GDR-NUPES",
+   "autres_noms": [],
+   "de": "2022-06-28",
+   "a": "2024-06-09",
+   "partis": [
+    "PCF"
+   ],
+   "presidents": [
+    {
+     "nom": "André Chassaigne",
+     "de": "2022-06-28",
+     "a": "2024-06-09",
+     "url": "https://github.com/implicitdef/auto_archive_deputes_data"
+    }
+   ]
+  },
+  {
+   "legislature": 16,
+   "nom": "Écologiste - NUPES",
+   "sigle": "ECOLO",
+   "autres_noms": [],
+   "de": "2022-06-28",
+   "a": "2024-06-09",
+   "partis": [
+    "EELV",
+    "G.s"
+   ],
+   "presidents": [
+    {
+     "nom": "Julien Bayou",
+     "de": "2022-06-28",
+     "a": "2022-09-29",
+     "url": "https://github.com/implicitdef/auto_archive_deputes_data"
+    },
+    {
+     "nom": "Cyrielle Chatelain",
+     "de": "2022-09-30",
+     "a": "2024-06-09",
+     "url": "https://github.com/implicitdef/auto_archive_deputes_data"
+    }
+   ],
+   "note": "Bayou et Chatelain coprésident dès juin 2022 ; Bayou quitte la coprésidence le 21 septembre 2022, enregistrement officiel au 29. Chatelain seule ensuite."
+  },
+  {
+   "legislature": 16,
+   "nom": "Socialistes et apparentés (membre de l'intergroupe NUPES)",
+   "sigle": "SOC",
+   "autres_noms": [],
+   "de": "2022-06-28",
+   "a": "2023-10-18",
+   "partis": [
+    "PS"
+   ],
+   "presidents": [
+    {
+     "nom": "Boris Vallaud",
+     "de": "2022-06-28",
+     "a": "2023-10-18",
+     "url": "https://github.com/implicitdef/auto_archive_deputes_data"
+    }
+   ]
+  },
+  {
+   "legislature": 16,
+   "nom": "Socialistes et apparentés",
+   "sigle": "SOC-A",
+   "autres_noms": [
+    "Socialistes et apparentés (NUPES)"
+   ],
+   "de": "2023-10-19",
+   "a": "2024-06-09",
+   "partis": [
+    "PS"
+   ],
+   "presidents": [
+    {
+     "nom": "Boris Vallaud",
+     "de": "2023-10-19",
+     "a": "2024-06-09",
+     "url": "https://github.com/implicitdef/auto_archive_deputes_data"
+    }
+   ],
+   "note": "Même groupe, sans la mention NUPES."
+  },
+  {
+   "legislature": 16,
+   "nom": "Libertés, indépendants, outre-mer et territoires",
+   "sigle": "LIOT",
+   "autres_noms": [],
+   "de": "2022-06-28",
+   "a": "2024-06-09",
+   "partis": [],
+   "presidents": [
+    {
+     "nom": "Bertrand Pancher",
+     "de": "2022-06-28",
+     "a": "2024-06-09",
+     "url": "https://github.com/implicitdef/auto_archive_deputes_data"
+    }
+   ],
+   "note": "Coprésidence avec Christophe Naegelen selon Wikipédia ; seul Pancher est enregistré. Sans parti unique."
+  },
+  {
+   "legislature": 16,
+   "nom": "Renaissance",
+   "sigle": "RE",
+   "autres_noms": [],
+   "de": "2022-06-28",
+   "a": "2024-06-09",
+   "partis": [
+    "LREM"
+   ],
+   "presidents": [
+    {
+     "nom": "Aurore Bergé",
+     "de": "2022-06-28",
+     "a": "2023-07-25",
+     "url": "https://github.com/implicitdef/auto_archive_deputes_data"
+    },
+    {
+     "nom": "Sylvain Maillard",
+     "de": "2023-07-26",
+     "a": "2024-06-09",
+     "url": "https://github.com/implicitdef/auto_archive_deputes_data"
+    }
+   ]
+  },
+  {
+   "legislature": 16,
+   "nom": "Démocrate (MoDem et indépendants)",
+   "sigle": "DEM",
+   "autres_noms": [],
+   "de": "2022-06-28",
+   "a": "2024-06-09",
+   "partis": [
+    "MODEM"
+   ],
+   "presidents": [
+    {
+     "nom": "Jean-Paul Mattei",
+     "de": "2022-06-28",
+     "a": "2024-06-09",
+     "url": "https://github.com/implicitdef/auto_archive_deputes_data"
+    }
+   ]
+  },
+  {
+   "legislature": 16,
+   "nom": "Horizons et apparentés",
+   "sigle": "HOR",
+   "autres_noms": [],
+   "de": "2022-06-28",
+   "a": "2024-06-09",
+   "partis": [
+    "HORIZONS"
+   ],
+   "presidents": [
+    {
+     "nom": "Laurent Marcangeli",
+     "de": "2022-06-28",
+     "a": "2024-06-09",
+     "url": "https://github.com/implicitdef/auto_archive_deputes_data"
+    }
+   ]
+  },
+  {
+   "legislature": 16,
+   "nom": "Les Républicains",
+   "sigle": "LR",
+   "autres_noms": [],
+   "de": "2022-06-28",
+   "a": "2024-06-09",
+   "partis": [
+    "LR"
+   ],
+   "presidents": [
+    {
+     "nom": "Olivier Marleix",
+     "de": "2022-06-28",
+     "a": "2024-06-09",
+     "url": "https://github.com/implicitdef/auto_archive_deputes_data"
+    }
+   ]
+  },
+  {
+   "legislature": 16,
+   "nom": "Rassemblement national",
+   "sigle": "RN",
+   "autres_noms": [],
+   "de": "2022-06-28",
+   "a": "2024-06-09",
+   "partis": [
+    "RN"
+   ],
+   "presidents": [
+    {
+     "nom": "Marine Le Pen",
+     "de": "2022-06-28",
+     "a": "2024-06-09",
+     "url": "https://github.com/implicitdef/auto_archive_deputes_data"
+    }
+   ]
+  },
+  {
+   "legislature": 17,
+   "nom": "La France insoumise - Nouveau Front populaire",
+   "sigle": "LFI-NFP",
+   "autres_noms": [],
+   "de": "2024-07-18",
+   "a": null,
+   "partis": [
+    "LFI"
+   ],
+   "presidents": [
+    {
+     "nom": "Mathilde Panot",
+     "de": "2024-07-18",
+     "a": null,
+     "url": "https://github.com/implicitdef/auto_archive_deputes_data"
+    }
+   ]
+  },
+  {
+   "legislature": 17,
+   "nom": "Gauche démocrate et républicaine",
+   "sigle": "GDR",
+   "autres_noms": [],
+   "de": "2024-07-18",
+   "a": null,
+   "partis": [
+    "PCF"
+   ],
+   "presidents": [
+    {
+     "nom": "André Chassaigne",
+     "de": "2024-07-18",
+     "a": "2025-03-31",
+     "url": "https://github.com/implicitdef/auto_archive_deputes_data"
+    },
+    {
+     "nom": "Stéphane Peu",
+     "de": "2025-04-01",
+     "a": null,
+     "url": "https://github.com/implicitdef/auto_archive_deputes_data"
+    }
+   ],
+   "note": "Émeline K/Bidi est présentée comme coprésidente en 2024 (Outremers360)."
+  },
+  {
+   "legislature": 17,
+   "nom": "Écologiste et social",
+   "sigle": "ECOS",
+   "autres_noms": [],
+   "de": "2024-07-18",
+   "a": null,
+   "partis": [
+    "EELV",
+    "G.s"
+   ],
+   "presidents": [
+    {
+     "nom": "Cyrielle Chatelain",
+     "de": "2024-07-18",
+     "a": null,
+     "url": "https://github.com/implicitdef/auto_archive_deputes_data"
+    }
+   ]
+  },
+  {
+   "legislature": 17,
+   "nom": "Socialistes et apparentés",
+   "sigle": "SOC",
+   "autres_noms": [],
+   "de": "2024-07-18",
+   "a": null,
+   "partis": [
+    "PS",
+    "PP"
+   ],
+   "presidents": [
+    {
+     "nom": "Boris Vallaud",
+     "de": "2024-07-18",
+     "a": null,
+     "url": "https://github.com/implicitdef/auto_archive_deputes_data"
+    }
+   ]
+  },
+  {
+   "legislature": 17,
+   "nom": "Libertés, indépendants, outre-mer et territoires",
+   "sigle": "LIOT",
+   "autres_noms": [],
+   "de": "2024-07-18",
+   "a": null,
+   "partis": [],
+   "presidents": [
+    {
+     "nom": "Stéphane Lenormand",
+     "de": "2024-07-18",
+     "a": "2025-02-28",
+     "url": "https://github.com/implicitdef/auto_archive_deputes_data"
+    },
+    {
+     "nom": "Laurent Panifous",
+     "de": "2025-03-01",
+     "a": "2025-10-28",
+     "url": "https://github.com/implicitdef/auto_archive_deputes_data"
+    },
+    {
+     "nom": "Christophe Naegelen",
+     "de": "2025-10-29",
+     "a": null,
+     "url": "https://github.com/implicitdef/auto_archive_deputes_data"
+    }
+   ],
+   "note": "Panifous entre au gouvernement le 13 octobre 2025 mais reste président enregistré jusqu'à l'arrivée de Naegelen. Sans parti unique."
+  },
+  {
+   "legislature": 17,
+   "nom": "Ensemble pour la République",
+   "sigle": "EPR",
+   "autres_noms": [],
+   "de": "2024-07-18",
+   "a": null,
+   "partis": [
+    "LREM"
+   ],
+   "presidents": [
+    {
+     "nom": "Gabriel Attal",
+     "de": "2024-07-18",
+     "a": null,
+     "url": "https://github.com/implicitdef/auto_archive_deputes_data"
+    }
+   ]
+  },
+  {
+   "legislature": 17,
+   "nom": "Les Démocrates",
+   "sigle": "DEM",
+   "autres_noms": [],
+   "de": "2024-07-18",
+   "a": null,
+   "partis": [
+    "MODEM"
+   ],
+   "presidents": [
+    {
+     "nom": "Marc Fesneau",
+     "de": "2024-07-18",
+     "a": null,
+     "url": "https://github.com/implicitdef/auto_archive_deputes_data"
+    }
+   ]
+  },
+  {
+   "legislature": 17,
+   "nom": "Horizons & Indépendants",
+   "sigle": "HOR",
+   "autres_noms": [],
+   "de": "2024-07-18",
+   "a": null,
+   "partis": [
+    "HORIZONS"
+   ],
+   "presidents": [
+    {
+     "nom": "Laurent Marcangeli",
+     "de": "2024-07-18",
+     "a": "2025-01-23",
+     "url": "https://www.assemblee-nationale.fr/dyn/deputes/PA605782/fonctions?archive=oui"
+    },
+    {
+     "nom": "Paul Christophe",
+     "de": "2025-01-25",
+     "a": "2026-03-30",
+     "url": "https://github.com/implicitdef/auto_archive_deputes_data"
+    },
+    {
+     "nom": "Laurent Marcangeli",
+     "de": "2026-03-31",
+     "a": null,
+     "url": "https://www2.assemblee-nationale.fr/17/les-groupes-politiques/modifications-a-la-composition-des-groupes/2026"
+    }
+   ],
+   "note": "Trou officiel d'un jour (24 janvier 2025). Marcangeli est ministre dès le 24 décembre 2024 ; Christophe est élu par le groupe le 21 janvier 2025."
+  },
+  {
+   "legislature": 17,
+   "nom": "Droite républicaine",
+   "sigle": "DR",
+   "autres_noms": [],
+   "de": "2024-07-18",
+   "a": null,
+   "partis": [
+    "LR"
+   ],
+   "presidents": [
+    {
+     "nom": "Laurent Wauquiez",
+     "de": "2024-07-18",
+     "a": null,
+     "url": "https://github.com/implicitdef/auto_archive_deputes_data"
+    }
+   ]
+  },
+  {
+   "legislature": 17,
+   "nom": "À droite",
+   "sigle": "AD",
+   "autres_noms": [],
+   "de": "2024-07-18",
+   "a": "2024-09-11",
+   "partis": [
+    "UDR"
+   ],
+   "presidents": [
+    {
+     "nom": "Éric Ciotti",
+     "de": "2024-07-18",
+     "a": "2024-09-11",
+     "url": "https://www.assemblee-nationale.fr/dyn/deputes/PA330240/fonctions?archive=oui"
+    }
+   ]
+  },
+  {
+   "legislature": 17,
+   "nom": "UDR",
+   "sigle": "UDR",
+   "autres_noms": [
+    "À droite"
+   ],
+   "de": "2024-09-12",
+   "a": "2025-09-04",
+   "partis": [
+    "UDR"
+   ],
+   "presidents": [
+    {
+     "nom": "Éric Ciotti",
+     "de": "2024-09-12",
+     "a": "2025-09-04",
+     "url": "https://www.assemblee-nationale.fr/dyn/deputes/PA330240/fonctions?archive=oui"
+    }
+   ]
+  },
+  {
+   "legislature": 17,
+   "nom": "Union des droites pour la République",
+   "sigle": "UDDPLR",
+   "autres_noms": [
+    "UDR",
+    "À droite"
+   ],
+   "de": "2025-09-05",
+   "a": null,
+   "partis": [
+    "UDR"
+   ],
+   "presidents": [
+    {
+     "nom": "Éric Ciotti",
+     "de": "2025-09-05",
+     "a": null,
+     "url": "https://github.com/implicitdef/auto_archive_deputes_data"
+    }
+   ],
+   "note": "Élu maire de Nice le 22 mars 2026, Ciotti devait quitter l'Assemblée le 8 décembre 2026 ; un recours au Conseil d'État suspend l'échéance (https://www.nicepremium.fr/actualites/politique-eric-ciotti-conserve-son-siege-de-depute-le-recours-concernant-pierre-ippolito-repousse-lecheance/)."
+  },
+  {
+   "legislature": 17,
+   "nom": "Rassemblement national",
+   "sigle": "RN",
+   "autres_noms": [],
+   "de": "2024-07-18",
+   "a": null,
+   "partis": [
+    "RN"
+   ],
+   "presidents": [
+    {
+     "nom": "Marine Le Pen",
+     "de": "2024-07-18",
+     "a": "2026-10-26",
+     "url": "https://www2.assemblee-nationale.fr/17/les-groupes-politiques/modifications-a-la-composition-des-groupes/2026"
+    },
+    {
+     "nom": "Sébastien Chenu",
+     "de": "2026-10-27",
+     "a": null,
+     "url": "https://www2.assemblee-nationale.fr/17/les-groupes-politiques/modifications-a-la-composition-des-groupes/2026"
+    }
+   ]
+  }
+ ],
+ "incertitudes": [
+  "Convention : dates de début et de fin incluses ; la fin d'un mandat est la veille du suivant.",
+  "Groupes : dates issues d'une copie publique des données ouvertes de l'Assemblée arrêtée au 6 février 2026, complétée par la page officielle des modifications de groupes consultée au 22 décembre 2026. Les 16e et 17e législatures enregistrent les présidents le lendemain de la création du groupe (29 juin 2022, 19 juillet 2024) ; leur début a été aligné sur celui du groupe.",
+  "Présidents de groupe en poste au 23 décembre 2026 : aucune modification officielle autre que Horizons (31 mars 2026) et RN (27 octobre 2026) n'apparaît sur la page 2026.",
+  "Groupe LR, 21 mai-21 juin 2022 : président par intérim non trouvé.",
+  "LFI : aucun coordinateur en titre identifié avant le 22 juin 2019 ni du 19 septembre au 9 décembre 2022. Le corps de la page Wikipédia de Bompard dit « 2023 », son infobox le 10 décembre 2022.",
+  "Parti radical : départ de Sylvia Pinel connu au mois près (février 2019), mis au 1er. Retour au nom Parti radical daté du 12 septembre 2021 par Wikipédia en anglais seulement.",
+  "Place publique : direction 2018-2022 mal datée. Jo Spiegel coprésident « 2018 à 2022 » ; date d'entrée d'Émilie Agnoux inconnue.",
+  "Génération.s : Monod et Balas sont datés du 2 décembre 2017 par le tableau, mais élus à la convention des 30 juin-1er juillet 2018.",
+  "Agir : Franck Riester est donné comme président sans date ; début et fin alignés sur l'existence du parti.",
+  "LREM : bascule Castaner-Grangeon au 21 octobre 2018 selon une seule source (Wikimonde, copie de Wikipédia).",
+  "Debout la France : changement de nom connu au mois près (octobre 2014), mis au 1er.",
+  "Non vérifiés en ligne, sans effet sur 2017-2026 : débuts de Pierre Laurent (2010), Bayrou (2007) et Lagarde (2014), et dates de fondation du PS, d'EELV, du PCF, de l'UDI, du Parti radical et du FN.",
+  "Contesté : présidence LR d'Éric Ciotti du 12 juin au 21 septembre 2024."
+ ]
+}

@@ -1,0 +1,194 @@
+{
+ "id": "antisquat",
+ "nom_court": "Loi anti-squat",
+ "titre_officiel": "loi n° 2023-668 du 27 juillet 2023 visant à protéger les logements contre l'occupation illicite",
+ "promulgation": "2023-07-27",
+ "surnom": "« loi anti-squat », nom courant employé par la presse comme par les opposants",
+ "gouvernement": "Élisabeth Borne, Première ministre ; Olivier Klein, puis Patrice Vergriete, ministres chargés du Logement",
+ "origine": "proposition de loi de Guillaume Kasbarian et Aurore Bergé (Renaissance)",
+ "resume": "La loi alourdit les sanctions contre l'occupation illicite de logements et accélère les procédures d'expulsion. Elle raccourcit aussi des délais applicables aux locataires en impayé de loyer.",
+ "mesures": [
+  "Peine pour violation de domicile triplée, jusqu'à 3 ans de prison et 45 000 € d'amende",
+  "Nouveau délit d'occupation frauduleuse d'un local d'habitation ou à usage économique",
+  "Délit visant le locataire qui se maintient dans le logement après un jugement d'expulsion définitif",
+  "Délais raccourcis dans la procédure pour loyers impayés",
+  "Sanction de la propagande ou de la publicité facilitant le squat"
+ ],
+ "libertes": [
+  "droit au logement",
+  "droits sociaux",
+  "inviolabilité du domicile",
+  "expression"
+ ],
+ "critiques": [
+  {
+   "qui": "Défenseure des droits (Claire Hédon)",
+   "quoi": "Elle juge les mesures « ni nécessaires ni proportionnées ».",
+   "url": "https://mediascitoyens-diois.info/2022/12/des-mesures-ni-necessaires-ni-proportionnees-la-defenseure-des-droits-claire-hedon-critique-la-loi-anti-squat-avec-une-france-qui-compte-quatre-millions-de-mal-loges/"
+  },
+  {
+   "qui": "Experts de l'ONU",
+   "quoi": "Ils ont écrit à la France pour exprimer leur inquiétude sur le texte.",
+   "url": "https://www.srpoverty.org/2023/04/04/le-monde-anti-squatting-bill-un-experts-write-to-france-to-express-their-concerns/"
+  },
+  {
+   "qui": "Conseil constitutionnel",
+   "quoi": "Il a validé la loi à l'exception d'un article.",
+   "url": "https://www.banquedesterritoires.fr/le-conseil-constitutionnel-valide-la-loi-anti-squat-lexception-dun-article"
+  },
+  {
+   "qui": "Associations de défense du logement",
+   "quoi": "Elles se sont dites inquiètes de la proposition de loi.",
+   "url": "https://www.ouest-france.fr/societe/logement/pourquoi-la-proposition-de-loi-dite-anti-squat-inquiete-les-associations-36ab72f2-966a-11ed-a0e2-3c14145668d8"
+  }
+ ],
+ "defenseurs": [
+  {
+   "qui": "Guillaume Kasbarian, rapporteur",
+   "quoi": "Il explique vouloir s'attaquer aux impayés de loyer très longs.",
+   "url": "https://www.franceinfo.fr/politique/parlement-francais/assemblee-nationale/loi-anti-squat-nous-essayons-de-nous-attaquer-aux-impayes-tres-longs-explique-le-rapporteur-du-texte_5507922.html"
+  }
+ ],
+ "conseil_constitutionnel": {
+  "decision": "n° 2023-853 DC du 26 juillet 2023",
+  "resultat": "censure partielle",
+  "detail": "Un article est censuré : l'article 7, qui exonérait le propriétaire d'un bien squatté de sa responsabilité en cas de défaut d'entretien.",
+  "url": "https://www.conseil-constitutionnel.fr/actualites/communique/decision-n-2023-853-dc-du-26-juillet-2023-communique-de-presse"
+ },
+ "aujourdhui": "Aucune abrogation repérée ; le gouvernement a transmis au Parlement son rapport sur l'application de la loi le 31 mars 2025. D'éventuelles modifications en 2026 n'ont pas pu être vérifiées.",
+ "senat": "Adoptée sans modification en 2e lecture le 14 juin 2023 (décompte non trouvé)",
+ "scrutins": [
+  {
+   "role": "principal",
+   "numero": 1361,
+   "legislature": 16,
+   "date": "2023-04-04",
+   "objet": "Ensemble de la proposition de loi visant à protéger les logements contre l'occupation illicite (deuxième lecture)",
+   "lecture": "2e lecture",
+   "url": "https://www.assemblee-nationale.fr/dyn/16/comptes-rendus/seance/session-ordinaire-de-2022-2023/premiere-seance-du-mardi-04-avril-2023-annexe.pdf",
+   "votants": 540,
+   "pour": 385,
+   "contre": 147,
+   "abstention": 8,
+   "groupes": [
+    {
+     "nom": "La France insoumise - NUPES",
+     "sigle": "LFI",
+     "membres": 74,
+     "pour": 0,
+     "contre": 74,
+     "abstention": 0
+    },
+    {
+     "nom": "Gauche démocrate et républicaine - NUPES",
+     "sigle": "GDR",
+     "membres": 22,
+     "pour": 1,
+     "contre": 20,
+     "abstention": 0
+    },
+    {
+     "nom": "Écologiste - NUPES",
+     "sigle": "ECO",
+     "membres": 22,
+     "pour": 0,
+     "contre": 22,
+     "abstention": 0
+    },
+    {
+     "nom": "Socialistes et apparentés",
+     "sigle": "SOC",
+     "membres": 31,
+     "pour": 0,
+     "contre": 29,
+     "abstention": 0
+    },
+    {
+     "nom": "Libertés, Indépendants, Outre-mer et Territoires",
+     "sigle": "LIOT",
+     "membres": 20,
+     "pour": 12,
+     "contre": 0,
+     "abstention": 5
+    },
+    {
+     "nom": "Démocrate (MoDem et Indépendants)",
+     "sigle": "DEM",
+     "membres": 51,
+     "pour": 38,
+     "contre": 1,
+     "abstention": 2
+    },
+    {
+     "nom": "Renaissance",
+     "sigle": "RE",
+     "membres": 170,
+     "pour": 159,
+     "contre": 0,
+     "abstention": 1
+    },
+    {
+     "nom": "Horizons et apparentés",
+     "sigle": "HOR",
+     "membres": 29,
+     "pour": 29,
+     "contre": 0,
+     "abstention": 0
+    },
+    {
+     "nom": "Les Républicains",
+     "sigle": "LR",
+     "membres": 61,
+     "pour": 58,
+     "contre": 0,
+     "abstention": 0
+    },
+    {
+     "nom": "Rassemblement National",
+     "sigle": "RN",
+     "membres": 88,
+     "pour": 84,
+     "contre": 0,
+     "abstention": 0
+    },
+    {
+     "nom": "Députés non inscrits",
+     "sigle": "NI",
+     "membres": 6,
+     "pour": 4,
+     "contre": 1,
+     "abstention": 0
+    }
+   ],
+   "somme_ok": true,
+   "note": "Dernier vote de l'Assemblée : le Sénat a adopté ce texte sans modification le 14 juin 2023, donc ce scrutin vaut aussi vote final. La 1re lecture (scrutin n° 663, 2 décembre 2022) n'avait réuni que 53 votants : 40 pour, 13 contre. Page officielle du scrutin : https://www.assemblee-nationale.fr/dyn/16/scrutins/1361 (non ouverte ; chiffres lus dans l'annexe officielle du compte rendu)."
+  }
+ ],
+ "remarques_votes": "Vote très clivé : majorité, LR et RN pour, LFI, écologistes et socialistes contre ; un député GDR a voté pour et un député MoDem contre.",
+ "sources": [
+  "https://www.assemblee-nationale.fr/dyn/16/comptes-rendus/seance/session-ordinaire-de-2022-2023/premiere-seance-du-mardi-04-avril-2023-annexe.pdf",
+  "https://datan.fr/votes/legislature-16/vote_663",
+  "https://www.vie-publique.fr/dossierlegislatif/JORFDOLE000046682522"
+ ],
+ "a_verifier": [
+  "gouvernement",
+  "origine (Aurore Bergé)",
+  "resume",
+  "mesures",
+  "conseil_constitutionnel.detail",
+  "aujourdhui"
+ ],
+ "incertitudes": [
+  "Rédigé de mémoire, sans page ouverte à l'appui (budget WebFetch épuisé) : ministres, résumé, mesures et contenu de l'article censuré (à confirmer sur https://www.vie-publique.fr/loi/287344-proposition-loi-anti-squat-occupation-illicite-des-logements-expulsion et le communiqué du Conseil constitutionnel).",
+  "Critiques et défense : titres de résultats de recherche, articles non ouverts.",
+  "Des amendements au texte n° 2926 de la 17e législature portent sur le squat : son issue n'a pas été vérifiée."
+ ],
+ "sources_titres_seulement": [
+  "https://mediascitoyens-diois.info/2022/12/des-mesures-ni-necessaires-ni-proportionnees-la-defenseure-des-droits-claire-hedon-critique-la-loi-anti-squat-avec-une-france-qui-compte-quatre-millions-de-mal-loges/",
+  "https://www.banquedesterritoires.fr/le-conseil-constitutionnel-valide-la-loi-anti-squat-lexception-dun-article",
+  "https://www.conseil-constitutionnel.fr/actualites/communique/decision-n-2023-853-dc-du-26-juillet-2023-communique-de-presse",
+  "https://www.franceinfo.fr/politique/parlement-francais/assemblee-nationale/loi-anti-squat-nous-essayons-de-nous-attaquer-aux-impayes-tres-longs-explique-le-rapporteur-du-texte_5507922.html",
+  "https://www.ouest-france.fr/societe/logement/pourquoi-la-proposition-de-loi-dite-anti-squat-inquiete-les-associations-36ab72f2-966a-11ed-a0e2-3c14145668d8",
+  "https://www.srpoverty.org/2023/04/04/le-monde-anti-squatting-bill-un-experts-write-to-france-to-express-their-concerns/"
+ ]
+}

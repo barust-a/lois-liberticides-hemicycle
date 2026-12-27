@@ -1,0 +1,132 @@
+{
+ "id": "silt",
+ "nom_court": "Loi SILT",
+ "titre_officiel": "loi du 30 octobre 2017 renforçant la sécurité intérieure et la lutte contre le terrorisme",
+ "promulgation": "2017-10-30",
+ "surnom": null,
+ "gouvernement": null,
+ "origine": "projet de loi (gouvernement)",
+ "resume": null,
+ "mesures": [],
+ "libertes": [],
+ "critiques": [
+  {
+   "qui": "Experts de l'ONU",
+   "quoi": "S'inquiètent d'atteintes aux libertés dans la future loi antiterroriste (titre de résultat de recherche, page non ouverte)",
+   "url": "https://www.europe1.fr/societe/loi-antiterroriste-en-france-inquietudes-dexperts-de-lonu-sur-des-atteintes-aux-libertes-des-francais-3447809"
+  },
+  {
+   "qui": "Christine Lazerges",
+   "quoi": "Y voit une grave régression de l'État de droit (entretien Mediapart, juillet 2017) (titre de résultat de recherche, page non ouverte)",
+   "url": "http://www.chouard.org/2017/07/06/christine-lazerges-le-projet-de-loi-antiterroriste-est-une-grave-regression-de-letat-de-droit-par-jerome-hourdeaux-mediapart/"
+  },
+  {
+   "qui": "Rapport de l'ONU",
+   "quoi": "La législation antiterroriste française stigmatiserait la communauté musulmane (titre visant « la loi antiterroriste » : vérifier qu'il s'agit bien de la SILT) (titre de résultat de recherche, page non ouverte)",
+   "url": "https://www.middleeasteye.net/fr/reportages/en-france-la-loi-antiterroriste-stigmatise-la-communaute-musulmane-selon-un-rapport-de"
+  }
+ ],
+ "defenseurs": [],
+ "conseil_constitutionnel": {
+  "decision": null,
+  "resultat": null,
+  "detail": "Non vérifié. Des QPC postérieures existent, dont la n° 2017-695 QPC, contenu non lu.",
+  "url": null
+ },
+ "aujourdhui": null,
+ "senat": null,
+ "scrutins": [
+  {
+   "role": "principal",
+   "numero": 138,
+   "legislature": 15,
+   "date": "2017-10-03",
+   "objet": "l'ensemble du projet de loi renforçant la sécurité intérieure et la lutte contre le terrorisme (première lecture)",
+   "lecture": "1re lecture",
+   "url": "https://www.assemblee-nationale.fr/dyn/15/scrutins/138",
+   "votants": 561,
+   "pour": 415,
+   "contre": 127,
+   "abstention": 19,
+   "groupes": [
+    {
+     "nom": "La France insoumise",
+     "sigle": "LFI",
+     "membres": 17,
+     "pour": 0,
+     "contre": 17,
+     "abstention": 0
+    },
+    {
+     "nom": "Gauche démocrate et républicaine",
+     "sigle": "GDR",
+     "membres": 16,
+     "pour": 0,
+     "contre": 14,
+     "abstention": 0
+    },
+    {
+     "nom": "Nouvelle Gauche",
+     "sigle": "NG",
+     "membres": 31,
+     "pour": 24,
+     "contre": 0,
+     "abstention": 5
+    },
+    {
+     "nom": "La République en Marche",
+     "sigle": "LREM",
+     "membres": 313,
+     "pour": 299,
+     "contre": 0,
+     "abstention": 4
+    },
+    {
+     "nom": "Mouvement démocrate et apparentés",
+     "sigle": "MODEM",
+     "membres": 47,
+     "pour": 47,
+     "contre": 0,
+     "abstention": 0
+    },
+    {
+     "nom": "Les Constructifs : républicains, UDI, indépendants",
+     "sigle": "CONS",
+     "membres": 35,
+     "pour": 34,
+     "contre": 1,
+     "abstention": 0
+    },
+    {
+     "nom": "Les Républicains",
+     "sigle": "LR",
+     "membres": 100,
+     "pour": 5,
+     "contre": 84,
+     "abstention": 9
+    },
+    {
+     "nom": "Députés non inscrits",
+     "sigle": "NI",
+     "membres": 18,
+     "pour": 6,
+     "contre": 11,
+     "abstention": 1
+    }
+   ],
+   "somme_ok": true,
+   "note": ""
+  }
+ ],
+ "remarques_votes": "Les Républicains ont voté contre à une large majorité (84 contre, 5 pour, 9 abstentions) ; Nouvelle Gauche : 24 pour, 5 abstentions.",
+ "sources": [
+  "https://www.assemblee-nationale.fr/dyn/15/scrutins/138",
+  "https://datan.fr/votes/legislature-15/2017/10",
+  "https://www.assemblee-nationale.fr/dyn/15/comptes-rendus/seance/session-ordinaire-de-2017-2018/seance-du-mercredi-11-octobre-2017-annexe.pdf"
+ ],
+ "incertitudes": [
+  "Collecte incomplète : quota WebFetch de la session épuisé (100/h, partagé entre agents). Les champs null ou [] n'ont pas pu être sourcés.",
+  "Vote de la CMP à l'Assemblée le 11 octobre 2017 : aucun scrutin sur ce texte dans la liste datan d'octobre 2017 ni repéré dans l'annexe du JO de la séance ; un vote à main levée est donc déduit, pas lu dans un compte rendu.",
+  "De mémoire, à vérifier avant publication : loi n° 2017-1510 ; Premier ministre Édouard Philippe, ministre Gérard Collomb ; périmètres de protection, fermeture de lieux de culte, mesures individuelles de surveillance, visites et saisies ; pas de saisine a priori du Conseil constitutionnel ; mesures d'abord temporaires, pérennisées par la loi n° 2021-998 du 30 juillet 2021."
+ ]
+}

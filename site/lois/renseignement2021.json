@@ -1,0 +1,132 @@
+{
+ "id": "renseignement2021",
+ "nom_court": "Loi terrorisme et renseignement",
+ "titre_officiel": "loi n° 2021-998 du 30 juillet 2021 relative à la prévention d'actes de terrorisme et au renseignement",
+ "promulgation": "2021-07-30",
+ "surnom": null,
+ "gouvernement": "Jean Castex, Premier ministre ; texte déposé par Gérald Darmanin",
+ "origine": "projet de loi n° 4104, déposé le 28 avril 2021, procédure accélérée",
+ "resume": null,
+ "mesures": [],
+ "libertes": [],
+ "critiques": [],
+ "defenseurs": [],
+ "conseil_constitutionnel": {
+  "decision": "n° 2021-822 DC du 30 juillet 2021",
+  "resultat": "censure partielle",
+  "detail": "Loi déclarée partiellement conforme (dossier du Sénat) ; dispositions censurées non relevées.",
+  "url": "https://www.senat.fr/dossierleg/pjl20-672.html"
+ },
+ "aujourdhui": null,
+ "senat": null,
+ "scrutins": [
+  {
+   "role": "principal",
+   "numero": 3917,
+   "legislature": 15,
+   "date": "2021-07-22",
+   "objet": "L'ensemble du projet de loi relatif à la prévention d'actes de terrorisme et au renseignement (lecture définitive).",
+   "lecture": "lecture définitive",
+   "url": "https://datan.fr/votes/legislature-15/vote_3917",
+   "votants": 131,
+   "pour": 108,
+   "contre": 20,
+   "abstention": 3,
+   "groupes": [
+    {
+     "nom": "La France insoumise",
+     "sigle": "LFI",
+     "membres": 17,
+     "pour": 0,
+     "contre": 11,
+     "abstention": 0
+    },
+    {
+     "nom": "Gauche démocrate et républicaine",
+     "sigle": "GDR",
+     "membres": 16,
+     "pour": 0,
+     "contre": 5,
+     "abstention": 0
+    },
+    {
+     "nom": "Socialistes et apparentés",
+     "sigle": "SOC",
+     "membres": 29,
+     "pour": 0,
+     "contre": 1,
+     "abstention": 0
+    },
+    {
+     "nom": "Libertés et Territoires",
+     "sigle": "LT",
+     "membres": 17,
+     "pour": 1,
+     "contre": 0,
+     "abstention": 1
+    },
+    {
+     "nom": "La République en Marche",
+     "sigle": "LaREM",
+     "membres": 270,
+     "pour": 59,
+     "contre": 0,
+     "abstention": 0
+    },
+    {
+     "nom": "Mouvement Démocrate (MoDem) et Démocrates apparentés",
+     "sigle": "MoDem",
+     "membres": 58,
+     "pour": 15,
+     "contre": 0,
+     "abstention": 0
+    },
+    {
+     "nom": "Agir ensemble",
+     "sigle": "AGIR",
+     "membres": 22,
+     "pour": 5,
+     "contre": 0,
+     "abstention": 0
+    },
+    {
+     "nom": "UDI et Indépendants",
+     "sigle": "UDI-I",
+     "membres": 19,
+     "pour": 4,
+     "contre": 0,
+     "abstention": 0
+    },
+    {
+     "nom": "Les Républicains",
+     "sigle": "LR",
+     "membres": 105,
+     "pour": 23,
+     "contre": 0,
+     "abstention": 0
+    },
+    {
+     "nom": "Députés non inscrits",
+     "sigle": "NI",
+     "membres": 22,
+     "pour": 1,
+     "contre": 3,
+     "abstention": 2
+    }
+   ],
+   "somme_ok": true,
+   "note": "Principal et final à la fois : plus de votants que la 1re lecture (scrutin 3798 : 101 votants, 87 pour, 10 contre, 4 abstentions). Détail lu sur datan.fr (page officielle non lue, quota atteint) ; effectifs des groupes non relevés (null)."
+  }
+ ],
+ "remarques_votes": "En 1re lecture (scrutin 3798, 2 juin 2021), les socialistes étaient partagés : 6 pour, 3 contre, 2 abstentions ; en lecture définitive, le seul votant du groupe a voté contre.",
+ "sources": [
+  "https://datan.fr/votes/legislature-15/vote_3917",
+  "https://datan.fr/votes/legislature-15/vote_3798",
+  "https://www.senat.fr/dossierleg/pjl20-672.html"
+ ],
+ "incertitudes": [
+  "Quota WebFetch de la session épuisé : résumé, mesures, critiques, défenseurs, dispositions censurées, état actuel et chiffres du Sénat non vérifiés, laissés vides.",
+  "Scrutin éventuel sur l'ensemble en nouvelle lecture (13 juillet 2021) non recherché avec succès : il pourrait compter plus de 131 votants.",
+  "À ouvrir : CNIL https://www.cnil.fr/fr/projet-de-loi-relatif-la-prevention-dactes-de-terrorisme-et-au-renseignement-la-cnil-publie-ses-avis ; Quadrature https://www.laquadrature.net/wp-content/uploads/sites/8/2021/07/La-Quadrature-du-Net-Contribution-exterieure-Loi-Terrorisme-Renseignement.pdf ; https://www.vie-publique.fr/loi/279661-loi-30-juillet-2021-prevention-terrorisme-et-renseignement"
+ ]
+}

@@ -1,0 +1,283 @@
+{
+ "id": "separatisme",
+ "nom_court": "Loi « séparatisme »",
+ "titre_officiel": "loi n° 2021-1109 du 24 août 2021 confortant le respect des principes de la République",
+ "promulgation": "2021-08-24",
+ "surnom": "« loi séparatisme », nom d'usage employé par la presse comme par ses opposants",
+ "gouvernement": "Jean Castex, Premier ministre ; Gérald Darmanin, ministre de l'Intérieur, et Marlène Schiappa, ministre déléguée à la Citoyenneté",
+ "origine": "projet de loi du gouvernement (majorité LREM)",
+ "resume": "La loi renforce le contrôle de l'État sur les associations, les cultes, l'instruction en famille et la neutralité des services publics. Elle crée aussi de nouveaux délits, dont la mise en danger par diffusion d'informations personnelles.",
+ "mesures": [
+  "Contrat d'engagement républicain imposé aux associations qui demandent une subvention, avec remboursement en cas de manquement",
+  "Motifs de dissolution des associations élargis, y compris pour des agissements de leurs membres",
+  "Instruction en famille soumise à autorisation préalable, pour quatre motifs seulement",
+  "Contrôle accru des associations cultuelles : déclaration tous les cinq ans et transparence des financements étrangers",
+  "Nouveau délit de diffusion d'informations personnelles exposant une personne à un risque"
+ ],
+ "libertes": [
+  "association",
+  "culte et conscience",
+  "expression",
+  "enseignement",
+  "vie privée et familiale",
+  "non-discrimination"
+ ],
+ "critiques": [
+  {
+   "qui": "Conseil constitutionnel",
+   "quoi": "Il a censuré la suspension en urgence des activités d'une association, contraire à la liberté d'association, et le refus de titre de séjour pour rejet des principes républicains, jugé trop imprécis.",
+   "url": "https://www.vie-publique.fr/loi/277621-loi-separatisme-respect-des-principes-de-la-republique-24-aout-2021"
+  },
+  {
+   "qui": "CNCDH",
+   "quoi": "Elle juge que le projet risque de fragiliser les principes républicains au lieu de les conforter et demande le retrait du contrat d'engagement républicain.",
+   "url": "https://www.politis.fr/articles/2021/02/separatisme-la-cncdh-etrille-le-projet-de-loi-42805"
+  },
+  {
+   "qui": "Défenseure des droits",
+   "quoi": "Dans son avis du 12 janvier 2021, elle relève une logique surtout répressive et juge excessif de rendre une association responsable des actes de ses membres.",
+   "url": "https://www.cnb.avocat.fr/sites/default/files/defenseure_des_droits_-_avis_pjl_principes_de_la_republique.pdf"
+  },
+  {
+   "qui": "Conseil d'experts sur le droit en matière d'ONG (Conférence des OING du Conseil de l'Europe)",
+   "quoi": "Il estime que les motifs de dissolution élargis dépassent les limites de l'article 10 de la CEDH et risquent une application arbitraire. Son avis n'engage pas le Conseil de l'Europe.",
+   "url": "https://rm.coe.int/avis-sur-le-projet-de-loi-confortant-le-respect-des-principes-de-la-re/1680a1f44b"
+  },
+  {
+   "qui": "Amnesty International France",
+   "quoi": "Elle demande l'abandon des articles sur le contrat d'engagement, la dissolution et la diffusion d'informations, et craint un amalgame entre musulmans et terrorisme.",
+   "url": "https://www.amnesty.fr/actualites/nos-preoccupations-concernant-le-projet-de-loi-confortant-le-respect-des-principes-de-la-republique/"
+  }
+ ],
+ "defenseurs": [
+  {
+   "qui": "Nathalie Elimas, secrétaire d'État, au nom du gouvernement",
+   "quoi": "Elle défend un texte équilibré et républicain, qui répond à des groupes minoritaires menaçant le pacte républicain et l'ordre public.",
+   "url": "https://lcp.fr/actualites/principes-de-la-republique-le-texte-definitivement-adopte-74858"
+  }
+ ],
+ "conseil_constitutionnel": {
+  "decision": "n° 2021-823 DC du 13 août 2021",
+  "resultat": "censure partielle",
+  "detail": "Censure de la suspension d'une association en urgence et du refus ou retrait de titre de séjour pour rejet des principes de la République ; deux réserves, sur la restitution des subventions et sur l'instruction en famille.",
+  "url": "https://www.vie-publique.fr/loi/277621-loi-separatisme-respect-des-principes-de-la-republique-24-aout-2021"
+ },
+ "aujourdhui": "Toujours en vigueur. Un rapport du Sénat de mars 2024 juge son application très incomplète (quatre retraits de subventions entre 2021 et 2024). Une proposition de loi contre « l'entrisme islamiste », adoptée par le Sénat le 5 mai 2026, est en première lecture à l'Assemblée, sans vote en séance indiqué au 15 décembre 2026.",
+ "senat": "Texte rejeté en nouvelle lecture le 20 juillet 2021 par l'adoption d'une question préalable : 205 pour la motion, 115 contre (330 votants, scrutin n° 159)",
+ "scrutins": [
+  {
+   "role": "principal",
+   "numero": 3421,
+   "legislature": 15,
+   "date": "2021-02-16",
+   "objet": "Ensemble du projet de loi confortant le respect des principes de la République (première lecture)",
+   "lecture": "1re lecture",
+   "url": "https://www.assemblee-nationale.fr/dyn/15/scrutins/3421",
+   "votants": 563,
+   "pour": 347,
+   "contre": 151,
+   "abstention": 65,
+   "groupes": [
+    {
+     "nom": "La France insoumise",
+     "sigle": "FI",
+     "membres": 17,
+     "pour": 0,
+     "contre": 17,
+     "abstention": 0
+    },
+    {
+     "nom": "Gauche démocrate et républicaine",
+     "sigle": "GDR",
+     "membres": 16,
+     "pour": 1,
+     "contre": 7,
+     "abstention": 8
+    },
+    {
+     "nom": "Socialistes et apparentés",
+     "sigle": "SOC",
+     "membres": 29,
+     "pour": 0,
+     "contre": 1,
+     "abstention": 28
+    },
+    {
+     "nom": "Libertés et Territoires",
+     "sigle": "LT",
+     "membres": 17,
+     "pour": 2,
+     "contre": 12,
+     "abstention": 2
+    },
+    {
+     "nom": "La République en Marche",
+     "sigle": "LREM",
+     "membres": 269,
+     "pour": 252,
+     "contre": 1,
+     "abstention": 10
+    },
+    {
+     "nom": "Mouvement démocrate (MoDem) et démocrates apparentés",
+     "sigle": "DEM",
+     "membres": 58,
+     "pour": 58,
+     "contre": 0,
+     "abstention": 0
+    },
+    {
+     "nom": "Agir ensemble",
+     "sigle": "AE",
+     "membres": 21,
+     "pour": 19,
+     "contre": 0,
+     "abstention": 1
+    },
+    {
+     "nom": "UDI et Indépendants",
+     "sigle": "UDI",
+     "membres": 19,
+     "pour": 14,
+     "contre": 2,
+     "abstention": 3
+    },
+    {
+     "nom": "Les Républicains",
+     "sigle": "LR",
+     "membres": 105,
+     "pour": 0,
+     "contre": 97,
+     "abstention": 5
+    },
+    {
+     "nom": "Non inscrits",
+     "sigle": "NI",
+     "membres": 24,
+     "pour": 1,
+     "contre": 14,
+     "abstention": 8
+    }
+   ],
+   "somme_ok": true,
+   "note": "Vote solennel. Page officielle du scrutin et annexe du compte rendu concordantes."
+  },
+  {
+   "role": "final",
+   "numero": 3945,
+   "legislature": 15,
+   "date": "2021-07-23",
+   "objet": "Ensemble du projet de loi confortant le respect des principes de la République (lecture définitive)",
+   "lecture": "lecture définitive",
+   "url": "https://www.assemblee-nationale.fr/dyn/15/comptes-rendus/seance/session-extraordinaire-de-2020-2021/seance-du-dimanche-25-juillet-2021-annexe.pdf",
+   "votants": 73,
+   "pour": 49,
+   "contre": 19,
+   "abstention": 5,
+   "groupes": [
+    {
+     "nom": "La France insoumise",
+     "sigle": "FI",
+     "membres": 17,
+     "pour": 0,
+     "contre": 6,
+     "abstention": 0
+    },
+    {
+     "nom": "Gauche démocrate et républicaine",
+     "sigle": "GDR",
+     "membres": 16,
+     "pour": 0,
+     "contre": 2,
+     "abstention": 0
+    },
+    {
+     "nom": "Socialistes et apparentés",
+     "sigle": "SOC",
+     "membres": 29,
+     "pour": 0,
+     "contre": 2,
+     "abstention": 0
+    },
+    {
+     "nom": "Libertés et Territoires",
+     "sigle": "LT",
+     "membres": 17,
+     "pour": 0,
+     "contre": 0,
+     "abstention": 2
+    },
+    {
+     "nom": "La République en Marche",
+     "sigle": "LREM",
+     "membres": 270,
+     "pour": 44,
+     "contre": 1,
+     "abstention": 2
+    },
+    {
+     "nom": "Mouvement démocrate (MoDem) et démocrates apparentés",
+     "sigle": "DEM",
+     "membres": 58,
+     "pour": 4,
+     "contre": 0,
+     "abstention": 0
+    },
+    {
+     "nom": "Agir ensemble",
+     "sigle": "AE",
+     "membres": 22,
+     "pour": 1,
+     "contre": 0,
+     "abstention": 0
+    },
+    {
+     "nom": "UDI et Indépendants",
+     "sigle": "UDI",
+     "membres": 19,
+     "pour": 0,
+     "contre": 0,
+     "abstention": 0
+    },
+    {
+     "nom": "Les Républicains",
+     "sigle": "LR",
+     "membres": 105,
+     "pour": 0,
+     "contre": 5,
+     "abstention": 0
+    },
+    {
+     "nom": "Non inscrits",
+     "sigle": "NI",
+     "membres": 22,
+     "pour": 0,
+     "contre": 3,
+     "abstention": 1
+    }
+   ],
+   "somme_ok": true,
+   "note": "Source : annexe officielle, dont l'adresse porte la date du 25 juillet 2021 ; LCP et Vie-publique datent bien le vote du vendredi 23 juillet 2021. Aucun député UDI n'a pris part au vote."
+  }
+ ],
+ "remarques_votes": "Au vote solennel, LR a voté massivement contre (97 sur 105) et les socialistes se sont presque tous abstenus (28 sur 29) ; les deux socialistes présents au vote définitif ont voté contre. Ce vote définitif n'a réuni que 73 votants, un vendredi de juillet.",
+ "sources": [
+  "https://www.vie-publique.fr/loi/277621-loi-separatisme-respect-des-principes-de-la-republique-24-aout-2021",
+  "https://www.assemblee-nationale.fr/dyn/15/scrutins/3421",
+  "https://www.assemblee-nationale.fr/dyn/15/comptes-rendus/seance/session-ordinaire-de-2020-2021/deuxieme-seance-du-mardi-16-fevrier-2021-annexe",
+  "https://www.assemblee-nationale.fr/dyn/15/comptes-rendus/seance/session-extraordinaire-de-2020-2021/seance-du-dimanche-25-juillet-2021-annexe.pdf",
+  "https://lcp.fr/actualites/principes-de-la-republique-le-texte-definitivement-adopte-74858",
+  "https://www.publicsenat.fr/actualites/politique/le-conseil-constitutionnel-a-rendu-sa-decision-sur-la-loi-separatisme-190177",
+  "https://www.politis.fr/articles/2021/02/separatisme-la-cncdh-etrille-le-projet-de-loi-42805",
+  "https://www.cnb.avocat.fr/sites/default/files/defenseure_des_droits_-_avis_pjl_principes_de_la_republique.pdf",
+  "https://rm.coe.int/avis-sur-le-projet-de-loi-confortant-le-respect-des-principes-de-la-re/1680a1f44b",
+  "https://www.amnesty.fr/actualites/nos-preoccupations-concernant-le-projet-de-loi-confortant-le-respect-des-principes-de-la-republique/",
+  "https://www.senat.fr/cra/s20210720/s20210720_5.html",
+  "https://www.publicsenat.fr/actualites/parlementaire/loi-separatisme-cette-loi-na-pas-fait-peur-aux-islamistes-selon-lauteure-dun-rapport-senatorial",
+  "https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N53936"
+ ],
+ "incertitudes": [
+  "Avis de la CNCDH lu à travers l'article de Politis, et non dans le texte de l'avis.",
+  "La page officielle du scrutin 3945 n'a pas été ouverte : les chiffres viennent de l'annexe officielle du compte rendu."
+ ]
+}

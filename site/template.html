@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Lois liberticides et controversées sous Macron</title>
+<meta name="claude:search" content="Top 20 interactif des lois critiquées pour leur effet sur les libertés en France depuis 2017, et 20 autres lois controversées. On choisit une loi pour voir le vote de l'Assemblée nationale en hémicycle, siège par siège, groupe par groupe, avec le parti et son dirigeant à la date du vote. Tableau des votes par parti, classement réglable, critiques, arguments des défenseurs et sources.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;
+ --bg:light-dark(#f6f7f9,#121317);--card:light-dark(#fff,#1a1c21);--ink:light-dark(#16181d,#eceef2);--mut:light-dark(#59606c,#a3aab6);--line:light-dark(#dde1e7,#2d3139);
+ --pro:light-dark(#e23b3c,#eb6263);--contra:light-dark(#257de0,#4c9df2);--abst:light-dark(#888,#a8a8a8);--ring:light-dark(#b9bfc9,#4d535e);--acc:light-dark(#3b3fb6,#9fa2f5);--sel:light-dark(#ecedfa,#262844);
+ --h:"Space Grotesk",system-ui,sans-serif;--b:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 var(--b);overflow-x:clip;padding:28px max(16px,env(safe-area-inset-right,0px)) 64px max(16px,env(safe-area-inset-left,0px))}
+.w{max-width:1200px;margin:auto;display:grid;grid-template-columns:minmax(0,1fr);gap:44px}
+h1,h2,h3,h4{font-family:var(--h);line-height:1.15;margin:0;text-wrap:balance}
+h1{font-size:clamp(1.9rem,4.6vw,2.9rem)}h2{font-size:1.55rem}h3{font-size:1.45rem}h4{font-size:1.05rem}
+p{margin:0;max-width:70ch}a{color:var(--acc)}
+header{display:grid;gap:14px}header p{font-size:1.06rem}
+.mut{color:var(--mut)}.sm{font-size:.875rem}
+section{display:grid;grid-template-columns:minmax(0,1fr);gap:16px}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.app{display:grid;grid-template-columns:minmax(0,320px) minmax(0,1fr);gap:20px;align-items:start}
+.side{display:grid;gap:10px;position:sticky;top:12px;max-height:calc(100vh - 24px);grid-template-rows:auto minmax(0,1fr)}
+.seg{display:flex;gap:4px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:4px}
+.seg button{flex:1;border:0;background:none;border-radius:7px;min-height:38px;font-size:.875rem}
+.seg button[aria-pressed=true]{background:var(--sel);font-weight:600}
+.set{max-width:560px}.set button{font-weight:500;font-size:.95rem;min-height:44px}[data-only][hidden]{display:none}
+.list.y button{grid-template-columns:44px minmax(0,1fr) auto}.list.y .r{font-size:1rem}.top .rk b.y{color:var(--acc);font-size:1.5rem}
+.list{list-style:none;margin:0;padding:0;overflow:auto;background:var(--card);border:1px solid var(--line);border-radius:12px}
+.list li+li{border-top:1px solid var(--line)}
+.list button{width:100%;display:grid;grid-template-columns:30px minmax(0,1fr) auto;gap:8px;align-items:center;text-align:left;border:0;background:none;padding:8px 12px;min-height:48px}
+.list button[aria-current=true]{background:var(--sel)}
+.list .r{font:700 1.15rem var(--h)}.list .n{font-weight:500;line-height:1.25;font-size:.94rem}.list .n small{display:block;color:var(--mut);font-weight:400;font-size:.82rem}
+.list .s small{font:400 .8rem var(--b);color:var(--mut)}.list .s{font:700 1rem var(--h);font-variant-numeric:tabular-nums}
+.law{display:grid;grid-template-columns:minmax(0,1fr);gap:26px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:clamp(16px,2.6vw,28px)}
+.top{display:grid;gap:10px}.top .rk{display:flex;gap:14px;align-items:center}
+.top .rk b{font:700 2.6rem/1 var(--h);color:var(--pro)}
+.why{font-size:1.08rem}
+.tabs{display:flex;flex-wrap:wrap;gap:8px}
+.tabs button{border:1px solid var(--line);background:none;border-radius:9px;padding:7px 12px;min-height:44px;text-align:left;font-size:.92rem}
+.tabs button[aria-pressed=true]{border-color:var(--acc);box-shadow:inset 0 0 0 1px var(--acc)}.tabs small{display:block;color:var(--mut);font-size:.82rem}
+.tot{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:.94rem}.tot span{display:inline-flex;gap:6px;align-items:center}
+.sw{width:11px;height:11px;border-radius:50%;flex:none;display:inline-block}
+.pro{background:var(--pro)}.contra{background:var(--contra)}.abst{background:var(--abst)}.absent{box-shadow:inset 0 0 0 1.5px var(--ring)}
+svg{width:100%;height:auto;display:block;overflow:visible}
+svg text{fill:var(--ink);font-family:var(--b)}
+.seat.pro{fill:var(--pro)}.seat.contra{fill:var(--contra)}.seat.abst{fill:var(--abst)}.seat.absent{fill:none;stroke:var(--ring);stroke-width:1.4;pointer-events:all;box-shadow:none}
+.dim{opacity:.13}.absent.dim{opacity:.4}.hot{stroke:var(--ink);stroke-width:1.6}
+.tri{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.tri div{display:grid;gap:6px;align-content:start}
+.tri h4{display:flex;gap:7px;align-items:center}
+.gr{display:grid;border-top:1px solid var(--line)}
+.g{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1.35fr) minmax(0,1.3fr);gap:6px 18px;padding:11px 0;border-bottom:1px solid var(--line);align-items:center}
+.g b{font-weight:600}.g small{display:block;color:var(--mut);font-size:.85rem;line-height:1.4}
+.bar{display:flex;gap:2px;height:12px;border-radius:4px;overflow:hidden}.bar i{height:100%}.bar .absent{background:var(--line);box-shadow:none}
+.pos{display:flex;gap:6px;align-items:center;font-weight:500;font-size:.92rem;margin-bottom:4px}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px}.two>div{display:grid;gap:10px;align-content:start}
+ul.p{margin:0;padding-left:1.1rem;display:grid;gap:7px}
+.cens{color:var(--pro);font-weight:600}
+.sc{display:grid;gap:8px}.sc div{display:grid;grid-template-columns:minmax(0,190px) minmax(0,1fr) 34px;gap:10px;align-items:center;font-size:.92rem}
+.sc .t{height:10px;border-radius:5px;background:var(--line);overflow:hidden}.sc .t i{display:block;height:100%;background:var(--acc)}
+.nav{display:flex;justify-content:space-between;gap:10px}.nav button{border:1px solid var(--line);background:none;border-radius:9px;min-height:44px;padding:6px 14px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:.9rem}
+.mx th,.mx td{padding:0;border-bottom:1px solid var(--line);text-align:center;height:44px}
+.mx{min-width:760px;background:var(--card)}.mx th:first-child{text-align:left;width:230px;position:sticky;left:0;background:var(--card);z-index:1}
+.mx thead th{font-size:.82rem;font-weight:600;vertical-align:bottom;padding:8px 4px;height:auto}.mx tbody th button{border:0;background:none;text-align:left;font-weight:500;padding:6px 8px;min-height:44px;width:100%}
+.mx tfoot td,.mx tfoot th{font-weight:600;height:40px}.mx tfoot th{padding-left:8px}
+.c{display:inline-grid;place-items:center;width:30px;height:26px;border-radius:6px;font-weight:600;font-size:.82rem;color:#fff}
+.c.absent{color:var(--mut)}.nav button:disabled{opacity:.45;cursor:default}.c.abst{color:#fff;background:light-dark(#6f6f6f,#7c7c7c)}.c.pro{background:#d13334}.c.contra{background:#1f6fcb}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px;display:grid;gap:14px}
+.sl{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px}.sl label{display:grid;gap:4px;font-size:.92rem}.sl input{width:100%;accent-color:var(--acc);min-height:32px}
+.ld{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:22px}.ld ol{list-style:none;margin:6px 0 0;padding:0;font-size:.92rem;display:grid;gap:5px}.ld small{color:var(--mut);display:block}
+.tip{position:fixed;z-index:9;pointer-events:none;background:var(--ink);color:var(--bg);font-size:.85rem;line-height:1.4;padding:7px 10px;border-radius:7px;max-width:260px}
+details summary{cursor:pointer;min-height:36px;font-weight:500}
+@media(max-width:900px){.app{grid-template-columns:minmax(0,1fr)}.side{position:static;max-height:none}.list{max-height:330px}}
+@media(max-width:640px){.two,.tri{grid-template-columns:minmax(0,1fr)}.tri{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.tri p{font-size:.8rem}.tri h4{font-size:.88rem}.g{grid-template-columns:minmax(0,1fr)}.sc div{grid-template-columns:minmax(0,140px) minmax(0,1fr) 30px}.mx th:first-child{width:140px}}
+</style>
+</head>
+<body>
+<div class="w">
+<header>
+ <div class="seg set" id="set" role="group" aria-label="Choisir la liste de lois"><button type="button" data-set="l">20 lois liberticides</button><button type="button" data-set="c">20 lois controversées</button></div>
+ <h1 id="ti"></h1>
+ <p id="lede"></p>
+ <p class="mut sm" id="av"></p>
+</header>
+
+<section aria-label="Les lois">
+ <div class="app">
+  <div class="side">
+   <div class="seg" id="tri" role="group" aria-label="Trier les lois"></div>
+   <ol class="list" id="list"></ol>
+  </div>
+  <article class="law" id="law"></article>
+ </div>
+</section>
+
+<section>
+ <h2>Qui a voté quoi sur ces 20 lois</h2>
+ <p id="mxp"></p>
+ <div class="tot sm"><span><i class="c pro">P</i> majoritairement pour</span><span><i class="c contra">C</i> contre</span><span><i class="c abst">A</i> abstention</span><span><i class="c absent">–</i> pas de vote exprimé ou censure non votée</span><span class="mut">Case vide : pas de groupe ou de parti à cette date</span></div>
+ <div class="scroll"><table class="mx" id="mx"></table></div>
+ <p class="mut sm" id="mxn"></p>
+</section>
+
+<section>
+ <h2>Qui dirigeait les partis</h2>
+ <p>Le dirigeant du jour du vote figure dans chaque fiche, à côté du président du groupe à l'Assemblée. Voici toute la période, d'octobre 2017 à décembre 2026.</p>
+ <div class="ld" id="ld"></div>
+</section>
+
+<section data-only="l">
+ <h2>Comment le classement est fait</h2>
+ <p>Chaque loi reçoit de 0 à 4 points sur cinq critères, soit 20 au maximum. Les trois premiers sont mon appréciation du texte voté, les deux derniers reposent sur des faits vérifiables. À égalité, la loi qui a reçu le plus d'alertes institutionnelles passe devant, puis la plus récente. Change le poids d'un critère et la liste se réordonne.</p>
+ <div class="card"><div class="sl" id="sl"></div><div class="nav"><button id="reset" type="button">Remettre les poids d'origine</button></div></div>
+ <ul class="p sm">
+  <li><b>Personnes touchées</b> : de 1 (une catégorie précise) à 4 (toute la population).</li>
+  <li><b>Force de la contrainte</b> : de 1 (gêne limitée) à 4 (enfermement, expulsion, usage d'une arme).</li>
+  <li><b>Contrôle du juge réduit</b> : de 1 (peu changé) à 4 (l'administration décide seule, ou la preuve est renversée).</li>
+  <li><b>Alertes institutionnelles</b> : un point par institution ayant critiqué, censuré ou encadré le texte, 4 au maximum (Conseil constitutionnel, Défenseur des droits, CNCDH, CNIL, Conseil d'État, Conseil de l'Europe, ONU, Commission européenne). Les ONG ne comptent pas dans la note.</li>
+  <li><b>Effet aujourd'hui</b> : 0 si la mesure centrale n'a jamais été appliquée, 1 si elle est terminée, 2 si elle est suspendue, 3 si elle est en vigueur, 4 si elle a été pérennisée ou élargie depuis.</li>
+ </ul>
+ <h4>Restées à la porte du top 20</h4>
+ <p>Secret des affaires (30 juillet 2018), mesures de sûreté contre les condamnés pour terrorisme (10 août 2020), programmation du ministère de l'Intérieur dite LOPMI (24 janvier 2023), programmation de la justice (20 novembre 2023), régulation de l'espace numérique dite SREN (21 mai 2024) et rétention administrative (27 juillet 2026). La loi de 2017 sur l'usage des armes par la police, souvent citée dans le débat sur le « permis de tuer », date du 28 février 2017 : elle a été votée sous François Hollande.</p>
+</section>
+
+<section data-only="c">
+ <h2>Comment ces 20 lois sont choisies</h2>
+ <p>Il n'y a pas de note ici : dire qu'une loi divise n'est pas dire qu'elle est mauvaise. Le choix est le mien, avec trois règles.</p>
+ <ul class="p">
+  <li>La loi a provoqué un affrontement national visible : grève, pétition, manifestations, saisine du Conseil constitutionnel ou camp politique coupé en deux.</li>
+  <li>L'Assemblée a voté sur l'ensemble du texte par scrutin public, ce qui permet de voir la position de chaque groupe.</li>
+  <li>Elle n'est pas déjà dans le top 20 des lois liberticides, et l'ensemble couvre des sujets variés.</li>
+ </ul>
+ <p>Certaines sont critiquées des deux côtés, pour des raisons opposées. Les fiches le disent.</p>
+ <h4>Non retenues, mais discutées</h4>
+ <p>Loi logement dite ELAN (2018), transformation de la fonction publique (2019), énergies renouvelables (2023), IVG dans la Constitution (2024), mode de scrutin à Paris, Lyon et Marseille (2025), justice criminelle (juillet 2026) et urgence agricole (août 2026).</p>
+</section>
+
+<section>
+ <h2>Sources et limites</h2>
+ <ul class="p">
+  <li>Les votes viennent des scrutins publics de l'Assemblée nationale, lus sur son site ou sur Datan, qui reprend ses données. Pour chaque scrutin, j'ai vérifié que la somme des groupes égale le total officiel. Le lien est dans chaque fiche.</li>
+  <li>Le vote affiché en premier est celui qui a réuni le plus de députés sur l'ensemble du texte. Il s'agit souvent de la première lecture : le contenu a pu changer ensuite. À égalité, c'est le vote final.</li>
+  <li>Les sièges sont répartis de gauche à droite par groupe. La place exacte dans un groupe est schématique, et les « absents » sont calculés : membres du groupe moins votes exprimés.</li>
+  <li>Le vote d'un groupe n'est pas toujours celui du parti : les groupes comprennent des apparentés d'autres formations. Le groupe GDR réunit les communistes et des élus ultramarins, le groupe écologiste compte aussi Génération.s.</li>
+  <li>Le Rassemblement national n'avait pas de groupe avant juin 2022. Ses députés siégeaient avec les non-inscrits.</li>
+  <li id="lim"></li>
+ </ul>
+</section>
+</div>
+<div class="tip" id="tip" hidden></div>
+<script>
+{
+const D=/*DATA*/null;
+const $=i=>document.getElementById(i),h=s=>String(s??'').replace(/« /g,'«\u00a0').replace(/ ([»:;?!%])/g,'\u00a0$1').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const CR=["Personnes touchées","Force de la contrainte","Contrôle du juge réduit","Alertes institutionnelles","Effet aujourd'hui"];
+const K=['pro','contra','abst','absent'],PN={pro:'Pour',contra:'Contre',abst:'Abstention',absent:'Absent ou sans vote'};
+const M=['janvier','février','mars','avril','mai','juin','juillet','août','septembre','octobre','novembre','décembre'];
+const dt=s=>{const[a,m,j]=s.split('-');return `${+j===1?'1er':+j} ${M[m-1]} ${a}`},mo=s=>{const[a,m]=s.split('-');return `${M[m-1]} ${a}`};
+const LEC={'1re lecture':'Première lecture','2e lecture':'Deuxième lecture','CMP':'Texte final (commission mixte)','nouvelle lecture':'Nouvelle lecture','lecture définitive':'Lecture définitive','motion de censure':'Motion de censure'};
+let W=[1,1,1,1,1],sort='rang',cur,vi=0,Z='l',L=[];
+try{const s=JSON.parse(localStorage.getItem('poids'));if(Array.isArray(s)&&s.length===5&&s.every(x=>x>=0&&x<=3))W=s}catch{}
+const T=D.lois,de=l=>l.set||'l',jour=l=>l.scrutins[0].date,cens=l=>l.scrutins[0].lecture==='motion de censure';
+const tot=l=>{const w=W.reduce((a,b)=>a+b,0);return w?l.score.reduce((a,x,i)=>a+x*W[i],0)/w*5:0};
+const rank=()=>{if(Z==='c'){const r=[...L].sort((a,b)=>quand(b).localeCompare(quand(a)));r.forEach((l,i)=>l.r=i+1);return r}const r=[...L].sort((a,b)=>tot(b)-tot(a)||b.score[3]-a.score[3]||jour(b).localeCompare(jour(a)));r.forEach((l,i)=>l.r=i+1);return r};
+const quand=l=>Z==='c'?l.promulgation:jour(l),an=l=>quand(l).slice(0,4),part=l=>{const s=sum(l.scrutins[0]);return cens(l)?s[1]/(s[1]+s[3]):s[1]/(s[0]+s[1]+s[2])};
+const f1=x=>(Math.round(x*10)/10).toString().replace('.',',');
+const sum=s=>K.map((_,k)=>s.groupes.reduce((a,g)=>a+g.v[k],0));
+const maj=(v,ce)=>{const e=v[0]+v[1]+v[2];if(!e)return'absent';if(ce)return v[1]>v[3]?'contra':'absent';const m=Math.max(v[0],v[1],v[2]);const t=[0,1,2].filter(i=>v[i]===m);return t.length>1?'mix':K[t[0]]};
+const name=(p,ce)=>p==='mix'?'Partagé':ce?(p==='contra'?'A voté la censure':"N'a pas voté la censure"):p==='absent'?'Aucun vote exprimé':PN[p];
+
+function ordre(){const r=rank();if(sort==='date')r.sort((a,b)=>quand(a).localeCompare(quand(b)));
+ if(sort==='contre'){r.sort((a,b)=>part(b)-part(a))}
+ return r}
+function list(){const r=ordre(),C=Z==='c';
+ $('tri').innerHTML=(C?[['rang','Récentes'],['date','Anciennes'],['contre','Vote serré']]:[['rang','Classement'],['date','Date'],['contre','Contestées']]).map(([k,n])=>`<button type="button" data-s="${k}" aria-pressed="${sort===k}">${n}</button>`).join('');
+ $('list').className=C?'list y':'list';$('list').innerHTML=r.map(l=>`<li><button type="button" data-l="${l.id}" aria-current="${l.id===cur}"><span class="r">${C?an(l):l.r}</span><span class="n">${h(l.court)}<small>${C?h(l.theme):mo(jour(l))}</small></span><span class="s">${C?Math.round(part(l)*100)+' %<small> contre</small>':sort==='contre'?Math.round(part(l)*100)+' %':f1(tot(l))+'<small>/20</small>'}</span></button></li>`).join('');
+ return r}
+
+const NS='http://www.w3.org/2000/svg';
+function seats(n,rows,cx,cy,R,r0){const ra=Array.from({length:rows},(_,i)=>r0+(R-r0)*i/(rows-1)),S=ra.reduce((a,b)=>a+b),c=ra.map(r=>Math.round(n*r/S));c[rows-1]+=n-c.reduce((a,b)=>a+b);
+ const o=[];ra.forEach((r,i)=>{for(let k=0;k<c[i];k++){const t=c[i]===1?Math.PI/2:Math.PI-Math.PI*k/(c[i]-1);o.push({x:cx+r*Math.cos(t),y:cy-r*Math.sin(t),t,r})}});
+ o.sort((a,b)=>b.t-a.t||a.r-b.r);return{o,d:Math.min((R-r0)/(rows-1)*.42,Math.PI*R/c[rows-1]*.42)}}
+const SH={LFI:'LFI',PCF:'GDR (PCF)',ECO:'Écologistes',PS:'Socialistes',EDS:'Éco. Dém. Sol.',LT:'Lib. et Terr.',MODEM:'MoDem',REN:'LREM',HOR:'Horizons',AGIR:'Agir ens.',UDI:'UDI',LR:'LR',UDR:'UDR',RN:'RN',NI:'Non-inscrits'};
+const sh=(g,s)=>g.f==='REN'?(s.leg===15?'LREM':s.leg===16?'Renaissance':'EPR'):g.f==='LT'?(s.leg===15?'Lib. et Terr.':'LIOT'):g.s==='CONS'?'Constructifs':g.s==='UAI'?'UDI-Agir':SH[g.f];
+function hemi(s,only){const n=s.groupes.reduce((a,g)=>a+g.v.reduce((x,y)=>x+y),0),big=!only,nar=innerWidth<640,cx=450,cy=big?455:450,R=big?385:420,r0=big?160:150,{o,d}=seats(n,big?12:11,cx,cy,R,r0);
+ let i=0,out='';s.groupes.forEach((g,gi)=>{const m=g.v.reduce((a,b)=>a+b),a=i;[1,2,0,3].forEach(k=>{for(let j=0;j<g.v[k];j++){const q=o[i++];out+=`<circle cx="${q.x.toFixed(1)}" cy="${q.y.toFixed(1)}" r="${(k===3?d*.85:d).toFixed(2)}" class="seat ${K[k]}${only&&K[k]!==only?' dim':''}"${big?` data-g="${gi}" data-k="${k}"`:''}/>`}});
+  if(big&&m){const t=(o[a].t+o[i-1].t)/2,c=Math.cos(t),lx=cx+(R+24)*c,ly=cy-(R+24)*Math.sin(t)-(Math.abs(c)<.45?12:0),an=c>.22?'start':c<-.22?'end':'middle';
+   if(nar){if(m>=28&&!(m<60&&Math.abs(c)<.5&&g.f!=='LR'))out+=`<text x="${lx.toFixed(0)}" y="${ly.toFixed(0)}" text-anchor="${an}" font-size="30" font-weight="600">${h(sh(g,s))}</text>`}else if(m>=9)out+=`<text x="${lx.toFixed(0)}" y="${(ly-3).toFixed(0)}" text-anchor="${an}" font-size="16" font-weight="600">${h(sh(g,s))}</text>`+(m>=26||s.leg===17?`<text x="${lx.toFixed(0)}" y="${(ly+14).toFixed(0)}" text-anchor="${an}" font-size="14" style="fill:var(--mut)">${m} sièges</text>`:'')}});
+ const S=sum(s),ce=s.lecture==='motion de censure';
+ out+=big?`<text x="450" y="398" text-anchor="middle" font-size="42" font-weight="700" style="font-family:var(--h)">${ce?S[1]:S[0]+' · '+S[1]+' · '+S[2]}</text>${nar?'':`<text x="450" y="428" text-anchor="middle" font-size="16" style="fill:var(--mut)">${ce?'voix pour la censure, 287 requises':'pour · contre · abstention'}</text>`}`
+  :`<text x="450" y="420" text-anchor="middle" font-size="84" font-weight="700" style="font-family:var(--h)">${S[K.indexOf(only)]}</text>`;
+ return `<svg viewBox="${big?(nar?'-95 -14 1090 484':'-70 -14 1040 484'):'0 20 900 445'}" role="img" aria-label="Hémicycle : ${S[0]} pour, ${S[1]} contre, ${S[2]} abstentions">${out}</svg>`}
+const bar=v=>`<div class="bar" aria-hidden="true">${[1,2,0,3].map(k=>v[k]?`<i class="${K[k]}" style="flex:${v[k]}"></i>`:'').join('')}</div>`;
+const cnt=(v,ce)=>ce?`${v[1]} pour la censure · ${v[3]} non`:[[0,'pour'],[1,'contre'],[2,'abst.'],[3,v[3]>1?'absents':'absent']].filter(([k])=>v[k]).map(([k,n])=>`${v[k]} ${n}`).join(' · ');
+const mes=m=>{const x=m.match(/^(CENSURÉ[^:]*):\s*(.*)$/);return x?`<span class="cens">Censuré :</span> ${h(x[2])}`:h(m.replace(/^EN VIGUEUR\s*:\s*/,'').replace(/^\[[^\]]*\]\s*/,'').replace(/^./,c=>c.toUpperCase()))};
+const crit=c=>`<li><b>${h(c.qui)}</b> : ${h(c.quoi.replace(/^\[[^\]]*\]\s*/,''))} <a href="${h(c.url)}">Source</a></li>`;
+
+function law(){const l=L.find(x=>x.id===cur),s=l.scrutins[vi],ce=s.lecture==='motion de censure',S=sum(s),r=ordre(),ix=r.indexOf(l),C=Z==='c';
+ $('law').innerHTML=`<div class="top"><div class="rk"><b${C?' class="y"':''}>${C?an(l):l.r}</b><h3>${h(l.court)}</h3></div><p class="why">${h(l.pourquoi)}</p>
+ <p class="mut sm">${h(l.titre.replace(/^./,c=>c.toUpperCase()))}. ${h(l.origine.replace(/^./,c=>c.toUpperCase()))}. ${h(l.gouvernement)}.</p></div>
+ <div style="display:grid;gap:12px"><div class="tabs" role="group" aria-label="Choisir le vote">${l.scrutins.map((x,i)=>`<button type="button" data-v="${i}" aria-pressed="${i===vi}">${ce&&i?'Motion du RN':ce?'Motion transpartisane':LEC[x.lecture]||h(x.lecture)}<small>${dt(x.date)}</small></button>`).join('')}</div>
+ <div class="tot">${ce?`<span><i class="sw contra"></i>Pour la censure, donc contre la réforme <b>${S[1]}</b></span><span><i class="sw absent"></i>N'ont pas voté la censure <b>${S[3]}</b></span>`:K.map((k,i)=>`<span><i class="sw ${k}"></i>${i===3?'Absents':PN[k]} <b>${S[i]}</b></span>`).join('')}</div>
+ ${hemi(s)}
+ <p class="mut sm">${ce?"L'Assemblée n'a jamais voté sur la réforme elle-même. Une motion de censure ne compte que les voix pour : ne pas la voter ne veut pas toujours dire soutenir le texte. ":''}${S[0]+S[1]+S[2]<150&&!ce?`Seuls ${S[0]+S[1]+S[2]} députés ont pris part à ce vote. `:''}${l.id==='urgence_sanitaire'?"La loi du 23 mars 2020 a été votée à main levée, sans détail par député. Le vote affiché est celui de sa prolongation, le 8 mai 2020. ":''}<a href="${h(s.url)}">Scrutin n° ${s.n}</a></p></div>
+ ${ce?'':`<div class="tri">${['pro','contra','abst'].map(k=>`<div><h4><i class="sw ${k}"></i>${PN[k]}</h4>${hemi(s,k)}<p class="mut sm">${h(s.groupes.filter(g=>g.v[K.indexOf(k)]).sort((a,b)=>b.v[K.indexOf(k)]-a.v[K.indexOf(k)]).map(g=>sh(g,s)+' '+g.v[K.indexOf(k)]).join(', ')||'Personne')}</p></div>`).join('')}</div>`}
+ <div><h4 style="margin-bottom:10px">Groupes, partis et dirigeants au ${dt(s.date)}</h4><div class="gr">${s.groupes.map(g=>{const p=maj(g.v,ce);return `<div class="g"><div><b>${h(g.nom)}</b>${g.p?`<small>Groupe présidé par ${h(g.p)}</small>`:''}</div><div>${g.l.length?g.l.map(x=>`<b>${h(x.nom)}</b><small>${h(x.parti)}, ${h(x.titre)}</small>`).join(''):`<small>${g.f==='LT'?'Groupe sans parti unique':g.f==='EDS'?'Groupe sans parti, mené par Matthieu Orphelin':g.f==='NI'?'Sans parti commun':''}</small>`}${g.f==='NI'&&s.rn?`<small>Dont députés RN (FN) : ${h(cnt([...s.rn,0],ce)||'aucun vote exprimé')}</small>`:''}</div><div><div class="pos"><i class="sw ${p==='mix'?'abst':p}"></i>${name(p,ce)}</div>${bar(g.v)}<small>${cnt(g.v,ce)}</small></div></div>`}).join('')}</div>
+ ${l.remarque?`<p class="sm" style="margin-top:12px">${h(l.remarque)}</p>`:''}${l.senat?`<p class="sm mut" style="margin-top:8px">Au Sénat : ${h(l.senat)}.</p>`:''}</div>
+ <div class="two"><div><h4>Ce que fait la loi</h4><p>${h(l.resume)}</p><ul class="p">${l.mesures.map(m=>`<li>${mes(m)}</li>`).join('')}</ul><p class="mut sm">${C?'Sujets en débat':'Libertés en jeu'} : ${h((l.libertes||l.sujets).join(', '))}.${l.surnom?` Surnom : ${h(l.surnom)}.`:''}</p></div>
+ <div><h4>Qui la critique</h4><ul class="p">${l.critiques.map(crit).join('')}</ul><h4>Ce que répondent ses défenseurs</h4><ul class="p">${l.defenseurs.map(crit).join('')}</ul></div></div>
+ <div class="two"><div><h4>Conseil constitutionnel&nbsp;: ${h(l.cc.resultat)}</h4><p>${h(l.cc.detail)} ${l.cc.url?`<a href="${h(l.cc.url)}">${l.cc.decision?'Décision '+h(l.cc.decision.split(' (')[0]):'Source'}</a>`:''}</p>${C?'</div><div>':''}<h4>Aujourd'hui</h4><p>${h(l.aujourdhui)}</p></div>
+ ${C?'</div>':`<div><h4>Note : ${f1(tot(l))} sur 20</h4><div class="sc">${CR.map((c,i)=>`<div><span>${c}</span><span class="t"><i style="width:${l.score[i]*25}%"></i></span><b>${l.score[i]}/4</b></div>`).join('')}</div><p class="mut sm">Alertes comptées : ${h(l.alertes.join(', '))}.</p></div></div>`}
+ <div class="nav"><button type="button" data-go="-1"${ix?'':' disabled'}>← ${ix?h(r[ix-1].court):'Début'}</button><button type="button" data-go="1"${r[ix+1]?'':' disabled'}>${r[ix+1]?h(r[ix+1].court):'Fin'} →</button></div>`}
+
+const COL=[['LFI','LFI'],['PCF','PCF'],['ECO','Écolo.'],['PS','PS'],['MODEM','MoDem'],['REN','Renais­sance'],['HOR','Hori­zons'],['UDI','UDI'],['LR','LR'],['UDR','UDR'],['RN','RN']];
+const pv=(l,f)=>{const s=l.scrutins[0],g=s.groupes.find(x=>x.f===f);if(g)return maj(g.v,cens(l));if(f==='RN'&&s.leg===15)return s.rn?maj([...s.rn,0]):null;return null};
+function matrix(){const r=rank(),Q={p:'P',contra:'C',abst:'A',absent:'–',mix:'='};
+ $('mx').innerHTML=`<thead><tr><th scope="col" style="padding-left:8px">Loi</th>${COL.map(c=>`<th scope="col">${c[1]}</th>`).join('')}</tr></thead><tbody>${r.map(l=>`<tr><th scope="row"><button type="button" data-l="${l.id}">${Z==='c'?`${h(l.court)}${/20\d\d/.test(l.court)?'':` <span class="mut">${an(l)}</span>`}`:`${l.r}. ${h(l.court)}`}</button></th>${COL.map(([f,n])=>{const p=pv(l,f);return `<td>${p?`<span class="c ${p==='mix'?'abst':p}" title="${h(n.replace('\u00ad',''))} : ${name(p,cens(l))}">${p==='pro'?'P':Q[p]}</span>`:''}</td>`}).join('')}</tr>`).join('')}</tbody><tfoot>${[['pro','Votes pour'],['contra','Votes contre']].map(([k,n])=>`<tr><th scope="row">${n}</th>${COL.map(([f])=>{const a=r.map(l=>pv(l,f)).filter(Boolean);return `<td>${a.length?a.filter(x=>x===k).length+' / '+a.length:''}</td>`}).join('')}</tr>`).join('')}</tfoot>`}
+const stat=(f,k,sans)=>{const a=L.filter(l=>!sans||!cens(l)).map(l=>pv(l,f)).filter(Boolean);return[a.filter(x=>x===k).length,a.length]};
+
+$('sl').innerHTML=CR.map((c,i)=>`<label for="w${i}">${c}<input type="range" id="w${i}" min="0" max="3" step="1" value="${W[i]}"><span class="mut" id="o${i}"></span></label>`).join('');
+const wl=()=>W.forEach((w,i)=>{$('o'+i).textContent=w?`Compte ${w} fois`:'Ignoré';$('w'+i).value=w});
+const all=()=>{textes();list();law();matrix();wl()};
+function go(id,scroll){const l=T.find(l=>l.id===id);if(!l)return;if(de(l)!==Z)pick(de(l));cur=id;vi=0;list();law();if(scroll)$('law').scrollIntoView({block:'start'})}
+const wide=()=>matchMedia('(min-width:901px)').matches;
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset;
+ if(d.set){if(d.set!==Z){pick(d.set);cur=rank()[0].id;vi=0;all();try{history.replaceState(null,'',Z==='c'?'#controversees':location.pathname+location.search)}catch{}}}
+ else if(d.l){go(d.l,b.closest('table')||!wide());try{history.replaceState(null,'','#'+d.l.replace(/_/g,'-'))}catch{}}
+ else if(d.s){sort=d.s;list();law()}else if(d.v){vi=+d.v;law()}
+ else if(d.go){const r=ordre(),n=r[r.findIndex(l=>l.id===cur)+ +d.go];if(n)go(n.id,true)}
+ else if(b.id==='reset'){W=[1,1,1,1,1];save();all()}});
+const save=()=>{try{localStorage.setItem('poids',JSON.stringify(W))}catch{}};
+$('sl').addEventListener('input',e=>{W[+e.target.id[1]]=+e.target.value;save();all()});
+const tip=$('tip');
+for(const t of['pointermove','pointerdown'])$('law').addEventListener(t,e=>{const c=e.target.closest('[data-g]');if(!c){tip.hidden=true;return}const s=T.find(l=>l.id===cur).scrutins[vi],g=s.groupes[c.dataset.g],ce=s.lecture==='motion de censure',k=+c.dataset.k;
+ tip.innerHTML=`<b>${h(g.nom)}</b><br>${ce?(k===1?'Pour la censure':"N'a pas voté la censure"):PN[K[k]]} : ${g.v[k]} sur ${g.v.reduce((a,b)=>a+b)}${g.l[0]?`<br>${h(g.l.map(x=>x.nom+' ('+x.parti+')').join(', '))}`:''}`;tip.hidden=false;
+ tip.style.left=Math.min(e.clientX+12,innerWidth-tip.offsetWidth-8)+'px';tip.style.top=Math.min(e.clientY+14,innerHeight-tip.offsetHeight-8)+'px'});
+$('law').addEventListener('pointerleave',()=>tip.hidden=true);addEventListener('scroll',()=>tip.hidden=true,{passive:true});
+
+function pick(z){Z=z;L=T.filter(l=>de(l)===z);sort='rang';textes();matrix()}
+function textes(){const C=Z==='c',cs=L.filter(l=>/censure/.test(l.cc.resultat)).length,n=L.length,[rp]=stat('REN','pro',1),[dp]=stat('LR','pro',1),[np]=stat('RN','pro',1),[lc]=stat('LFI','contra'),[nc]=stat('RN','contra',1),[sp]=stat('PS','pro',1);
+ document.querySelectorAll('#set button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.set===Z));document.querySelectorAll('[data-only]').forEach(e=>e.hidden=e.dataset.only!==Z);
+ $('ti').textContent=C?'20 lois controversées sous Macron':'Le top 20 des lois liberticides sous Macron';
+ $('lede').textContent=C?`Impôts, pesticides, école, fin de vie : vingt autres lois qui ont divisé le pays depuis 2017, avec le vote de l'Assemblée nationale siège par siège. Le Conseil constitutionnel en a censuré ${cs} au moins en partie.`:`Vingt lois, vingt votes de l'Assemblée nationale siège par siège. Le Conseil constitutionnel en a censuré ${cs} au moins en partie. Choisis une loi pour voir qui l'a votée et qui dirigeait chaque parti ce jour-là.`;
+ $('av').textContent=C?"« Controversée » ne veut pas dire « liberticide » ni « mauvaise ». Ces lois ne sont ni notées ni classées : elles sont rangées par date, avec les arguments des deux camps. État au 27 décembre 2026.":"« Liberticide » est un jugement, pas une catégorie juridique. Chaque fiche dit donc qui formule la critique et ce que répondent les défenseurs du texte. Le classement est le mien, avec une méthode affichée et réglable plus bas. État au 27 décembre 2026.";
+ $('mxp').textContent=C?`Position majoritaire de chaque parti au vote principal. Le parti présidentiel a voté pour ${rp} fois sur ${n}, Les Républicains ${dp} fois, les socialistes ${sp} fois. Le RN a voté contre ${nc} fois et LFI ${lc} fois.`:`Position majoritaire de chaque parti au vote principal. LFI a voté contre ${lc===n?`les ${n} lois`:`${lc} lois sur ${n}`}, retraites comprises, à travers la motion de censure. Sur les ${n-1} textes réellement soumis au vote, le parti présidentiel a voté pour ${rp} fois, Les Républicains ${dp} fois et le RN ${np} fois.`;
+ $('mxn').textContent=(C?'':"Pour les retraites, « C » signifie que la majorité du groupe a voté la censure du 20 mars 2023. ")+"Avant juin 2022, le RN est compté d'après le vote nominatif de ses députés non inscrits. Un parti divisé n'a qu'une lettre : ouvre la fiche pour voir les voix."}
+$('ld').innerHTML=D.partis.map(p=>`<div><h4>${h(p.nom)}</h4><ol>${p.d.map(x=>`<li>${h(x.nom)}<small>${h(x.titre.replace(/^./,c=>c.toUpperCase()))}, ${x.a?(x.de<'2017-10'?`jusqu'en ${mo(x.a)}`:`${mo(x.de)} à ${mo(x.a)}`):x.de<'2017-10'?'toute la période':`depuis ${mo(x.de)}`}</small></li>`).join('')}</ol></div>`).join('');
+$('lim').textContent="Une partie des avis d'ONG et des arguments des défenseurs vient de résumés ou de titres d'articles, pas toujours du texte complet. Les dates de direction des petits partis reposent parfois sur une seule source.";
+const hash=()=>{const i=decodeURIComponent(location.hash.slice(1)).replace(/-/g,'_');return T.some(l=>l.id===i)?i:i==='controversees'?i:null};
+let nw=innerWidth<640;addEventListener('resize',()=>{if(nw!==(nw=innerWidth<640))law()});
+addEventListener('hashchange',()=>{const i=hash();if(i==='controversees'){pick('c');cur=rank()[0].id;vi=0;all()}else if(i)go(i,true)});
+{const i=hash(),l=T.find(l=>l.id===i);pick(i==='controversees'?'c':l?de(l):'l');cur=l?l.id:rank()[0].id}all();
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,299 @@
+{
+ "id": "jo2024",
+ "nom_court": "Loi JO 2024",
+ "titre_officiel": "loi n° 2023-380 du 19 mai 2023 relative aux jeux Olympiques et Paralympiques de 2024 et portant diverses autres dispositions",
+ "promulgation": "2023-05-19",
+ "surnom": null,
+ "gouvernement": "Élisabeth Borne, Première ministre ; Amélie Oudéa-Castéra, ministre des Sports, et Gérald Darmanin, ministre de l'Intérieur",
+ "origine": "projet de loi du gouvernement",
+ "resume": "La loi adapte le droit à l'organisation des Jeux de 2024, avec des volets santé, antidopage, transports et sécurité. Elle autorise à titre expérimental l'analyse par algorithme des images de vidéosurveillance lors de grands événements.",
+ "mesures": [
+  "Vidéosurveillance algorithmique expérimentale pour repérer des situations prédéfinies, sans reconnaissance faciale",
+  "Scanners corporels à l'entrée des enceintes accueillant de grands événements",
+  "Enquêtes administratives étendues à davantage de personnes accédant aux grands événements",
+  "Tests génétiques autorisés dans la lutte antidopage",
+  "Sanctions renforcées contre l'intrusion dans les enceintes sportives"
+ ],
+ "libertes": [
+  "vie privée",
+  "données personnelles",
+  "manifestation",
+  "aller et venir"
+ ],
+ "critiques": [
+  {
+   "qui": "CNIL",
+   "quoi": "Elle voit dans l'usage des caméras augmentées un « tournant » et a émis des réserves sur le projet.",
+   "url": "https://www.banquedesterritoires.fr/jo-2024-lusage-des-cameras-augmentees-est-un-tournant-selon-la-cnil"
+  },
+  {
+   "qui": "Conseil constitutionnel",
+   "quoi": "Il valide l'essentiel de la loi mais pose des réserves d'interprétation, notamment en matière génétique.",
+   "url": "https://blog.landot-avocats.net/2023/05/18/en-validant-pour-lessentiel-la-loi-relative-aux-jeux-olympiques-et-paralympiques-de-2024-le-conseil-constitutionnel-apporte-dimportantes-reserves-dinterpretation-un-peu-en-matiere-de-genetiq/"
+  },
+  {
+   "qui": "Amnesty International France",
+   "quoi": "L'ONG estime que les Jeux ont servi de tremplin pour banaliser ces technologies et que l'expérimentation risque de devenir la norme, sans vrai débat public.",
+   "url": "https://www.amnesty.fr/actualites/voici-comment-le-gouvernement-a-prolonge-la-videosurveillance-algorithmique/"
+  },
+  {
+   "qui": "La Revue des droits de l'homme",
+   "quoi": "Un article juge que l'expérimentation algorithmique masque une extension sécuritaire plus large.",
+   "url": "https://journals.openedition.org/revdh/18490"
+  }
+ ],
+ "defenseurs": [
+  {
+   "qui": "Gouvernement",
+   "quoi": "Il assure que le dispositif ne recourt pas à la reconnaissance faciale.",
+   "url": "https://iredic.fr/2022/11/28/jeux-olympiques-de-paris-2024-le-gouvernement-rassure-il-ny-aura-pas-de-recours-a-la-reconnaissance-faciale/"
+  }
+ ],
+ "conseil_constitutionnel": {
+  "decision": "n° 2023-850 DC du 17 mai 2023",
+  "resultat": "conforme avec réserves",
+  "detail": "L'essentiel de la loi est validé, avec des réserves d'interprétation, notamment sur les tests génétiques.",
+  "url": "https://www.conseil-constitutionnel.fr/sites/default/files/as/root/bank_mm/decisions/2023850dc/2023850dc.pdf"
+ },
+ "aujourdhui": "La vidéosurveillance algorithmique est toujours autorisée à titre expérimental. Prévue jusqu'en mars 2025, sa prolongation a d'abord été censurée le 24 avril 2025, puis rétablie jusqu'à fin 2027 par la loi JO 2030, validée sur ce point par le Conseil constitutionnel en mars 2026, puis portée à 2030 par la loi Ripost du 18 août 2026, avec une réserve du Conseil constitutionnel.",
+ "senat": null,
+ "scrutins": [
+  {
+   "role": "principal",
+   "numero": 1305,
+   "legislature": 16,
+   "date": "2023-03-28",
+   "objet": "Ensemble du projet de loi relatif aux jeux Olympiques et Paralympiques de 2024 (première lecture)",
+   "lecture": "1re lecture",
+   "url": "https://www.assemblee-nationale.fr/dyn/16/scrutins/1305",
+   "votants": 547,
+   "pour": 400,
+   "contre": 93,
+   "abstention": 54,
+   "groupes": [
+    {
+     "nom": "La France insoumise - NUPES",
+     "sigle": "LFI",
+     "membres": 74,
+     "pour": 0,
+     "contre": 72,
+     "abstention": 0
+    },
+    {
+     "nom": "Gauche démocrate et républicaine - NUPES",
+     "sigle": "GDR",
+     "membres": 22,
+     "pour": 3,
+     "contre": 0,
+     "abstention": 17
+    },
+    {
+     "nom": "Écologiste - NUPES",
+     "sigle": "ECO",
+     "membres": 22,
+     "pour": 0,
+     "contre": 20,
+     "abstention": 0
+    },
+    {
+     "nom": "Socialistes et apparentés",
+     "sigle": "SOC",
+     "membres": 31,
+     "pour": 0,
+     "contre": 0,
+     "abstention": 31
+    },
+    {
+     "nom": "Libertés, Indépendants, Outre-mer et Territoires",
+     "sigle": "LIOT",
+     "membres": 20,
+     "pour": 14,
+     "contre": 0,
+     "abstention": 4
+    },
+    {
+     "nom": "Démocrate (MoDem et Indépendants)",
+     "sigle": "DEM",
+     "membres": 51,
+     "pour": 49,
+     "contre": 0,
+     "abstention": 0
+    },
+    {
+     "nom": "Renaissance",
+     "sigle": "RE",
+     "membres": 170,
+     "pour": 167,
+     "contre": 0,
+     "abstention": 0
+    },
+    {
+     "nom": "Horizons et apparentés",
+     "sigle": "HOR",
+     "membres": 29,
+     "pour": 28,
+     "contre": 0,
+     "abstention": 0
+    },
+    {
+     "nom": "Les Républicains",
+     "sigle": "LR",
+     "membres": 61,
+     "pour": 59,
+     "contre": 0,
+     "abstention": 0
+    },
+    {
+     "nom": "Rassemblement National",
+     "sigle": "RN",
+     "membres": 88,
+     "pour": 77,
+     "contre": 0,
+     "abstention": 2
+    },
+    {
+     "nom": "Députés non inscrits",
+     "sigle": "NI",
+     "membres": 5,
+     "pour": 3,
+     "contre": 1,
+     "abstention": 0
+    }
+   ],
+   "somme_ok": true,
+   "note": "Sommes conformes au total officiel. Le titre complet n'est pas ressorti de la page officielle ; il est recoupé avec l'intitulé Datan du même scrutin."
+  },
+  {
+   "role": "final",
+   "numero": 1409,
+   "legislature": 16,
+   "date": "2023-04-11",
+   "objet": "Projet de loi relatif aux jeux Olympiques et Paralympiques de 2024 et portant diverses autres dispositions (texte de la commission mixte paritaire)",
+   "lecture": "CMP",
+   "url": "https://datan.fr/votes/legislature-16/vote_1409",
+   "votants": 322,
+   "pour": 244,
+   "contre": 57,
+   "abstention": 21,
+   "groupes": [
+    {
+     "nom": "La France insoumise - NUPES",
+     "sigle": "LFI",
+     "membres": 74,
+     "pour": 0,
+     "contre": 47,
+     "abstention": 0
+    },
+    {
+     "nom": "Gauche démocrate et républicaine - NUPES",
+     "sigle": "GDR",
+     "membres": 22,
+     "pour": 0,
+     "contre": 0,
+     "abstention": 3
+    },
+    {
+     "nom": "Écologiste - NUPES",
+     "sigle": "ECO",
+     "membres": 22,
+     "pour": 0,
+     "contre": 9,
+     "abstention": 0
+    },
+    {
+     "nom": "Socialistes et apparentés",
+     "sigle": "SOC",
+     "membres": 31,
+     "pour": 0,
+     "contre": 0,
+     "abstention": 16
+    },
+    {
+     "nom": "Libertés, Indépendants, Outre-mer et Territoires",
+     "sigle": "LIOT",
+     "membres": 20,
+     "pour": 8,
+     "contre": 0,
+     "abstention": 1
+    },
+    {
+     "nom": "Démocrate (MoDem et Indépendants)",
+     "sigle": "DEM",
+     "membres": 51,
+     "pour": 31,
+     "contre": 0,
+     "abstention": 0
+    },
+    {
+     "nom": "Renaissance",
+     "sigle": "RE",
+     "membres": 170,
+     "pour": 98,
+     "contre": 0,
+     "abstention": 0
+    },
+    {
+     "nom": "Horizons et apparentés",
+     "sigle": "HOR",
+     "membres": 29,
+     "pour": 20,
+     "contre": 0,
+     "abstention": 0
+    },
+    {
+     "nom": "Les Républicains",
+     "sigle": "LR",
+     "membres": 61,
+     "pour": 36,
+     "contre": 0,
+     "abstention": 0
+    },
+    {
+     "nom": "Rassemblement National",
+     "sigle": "RN",
+     "membres": 88,
+     "pour": 49,
+     "contre": 0,
+     "abstention": 1
+    },
+    {
+     "nom": "Députés non inscrits",
+     "sigle": "NI",
+     "membres": 6,
+     "pour": 2,
+     "contre": 1,
+     "abstention": 0
+    }
+   ],
+   "somme_ok": true,
+   "note": "Lu sur Datan (page officielle inaccessible lors de la collecte). Effectifs des groupes non disponibles : null. Non-inscrits comptés d'après les votes nominatifs affichés (2 pour, 1 contre)."
+  }
+ ],
+ "remarques_votes": "Les socialistes se sont abstenus aux deux votes ; les communistes et ultramarins de la GDR se sont surtout abstenus (17 abstentions et 3 pour en première lecture), à la différence des insoumis et des écologistes, qui ont voté contre.",
+ "sources": [
+  "https://www.assemblee-nationale.fr/dyn/16/scrutins/1305",
+  "https://datan.fr/votes/legislature-16/vote_1409",
+  "https://www.amnesty.fr/actualites/voici-comment-le-gouvernement-a-prolonge-la-videosurveillance-algorithmique/",
+  "https://next.ink/239545/videosurveillance-algorithmique-la-loi-ripost-etend-encore-la-prolongation-jusquen-2030/"
+ ],
+ "a_verifier": [
+  "gouvernement",
+  "resume",
+  "mesures",
+  "conseil_constitutionnel.detail",
+  "aujourdhui (loi Ripost)"
+ ],
+ "incertitudes": [
+  "Rédigé de mémoire, sans page ouverte à l'appui (budget WebFetch épuisé) : ministres, résumé et liste des mesures (à confirmer sur https://www.vie-publique.fr/loi/287639-jo-de-2024-projet-de-loi-olympique-2022).",
+  "Loi Ripost du 18 août 2026, échéance 2030 et réserve : connues seulement par des titres de résultats de recherche ; la page Next ouverte (mai 2026) décrit un texte encore en discussion.",
+  "Un avis de la CNCDH sur la surveillance de l'espace public (juin 2024) existe mais n'a pas pu être lu.",
+  "Résultat du vote final au Sénat non trouvé."
+ ],
+ "sources_titres_seulement": [
+  "https://blog.landot-avocats.net/2023/05/18/en-validant-pour-lessentiel-la-loi-relative-aux-jeux-olympiques-et-paralympiques-de-2024-le-conseil-constitutionnel-apporte-dimportantes-reserves-dinterpretation-un-peu-en-matiere-de-genetiq/",
+  "https://iredic.fr/2022/11/28/jeux-olympiques-de-paris-2024-le-gouvernement-rassure-il-ny-aura-pas-de-recours-a-la-reconnaissance-faciale/",
+  "https://journals.openedition.org/revdh/18490",
+  "https://www.banquedesterritoires.fr/jo-2024-lusage-des-cameras-augmentees-est-un-tournant-selon-la-cnil",
+  "https://www.conseil-constitutionnel.fr/sites/default/files/as/root/bank_mm/decisions/2023850dc/2023850dc.pdf"
+ ]
+}

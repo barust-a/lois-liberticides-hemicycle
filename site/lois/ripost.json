@@ -1,0 +1,308 @@
+{
+ "id": "ripost",
+ "nom_court": "Loi RIPOST",
+ "titre_officiel": "loi n° 2026-798 du 18 août 2026 visant à offrir des réponses immédiates aux phénomènes troublant l'ordre public, la sécurité et la tranquillité de nos concitoyens",
+ "promulgation": "2026-08-18",
+ "surnom": null,
+ "gouvernement": "Premier ministre : Sébastien Lecornu ; ministre porteur : Laurent Nuñez (Intérieur)",
+ "origine": "Projet de loi du gouvernement, présenté par Laurent Nuñez le 25 mars 2026 et déposé d'abord au Sénat",
+ "resume": "La loi crée ou alourdit des sanctions visant les free parties, les rodéos urbains, les mortiers d'artifice et le protoxyde d'azote. Elle étend aussi les outils de surveillance et de contrôle de la police.",
+ "mesures": [
+  "Free parties non déclarées : jusqu'à 2 ans de prison et 30 000 € d'amende pour les organisateurs, participants sanctionnés, seuil de déclaration abaissé de 500 à 250 personnes",
+  "Vidéosurveillance algorithmique : expérimentation prolongée jusqu'au 31 décembre 2030 et étendue à des bâtiments ou lieux ouverts au public exposés à des risques graves",
+  "Lecture automatique des plaques : données conservées un an et consultables plus largement",
+  "Contrôles d'identité et fouilles sans réquisition du procureur près des frontières, dans les gares et les aéroports",
+  "Fin de l'obligation d'enregistrer les images des cellules de garde à vue ; garde à vue portée à 72 heures pour la délinquance financière organisée"
+ ],
+ "libertes": [
+  "vie privée",
+  "réunion et fête",
+  "aller et venir",
+  "droits de la défense",
+  "sûreté"
+ ],
+ "critiques": [
+  {
+   "qui": "Conseil constitutionnel",
+   "quoi": "Il censure 12 articles en tout ou partie, dont l'anonymisation généralisée des agents, et encadre par une réserve la vidéosurveillance algorithmique.",
+   "url": "https://www.actu-juridique.fr/penal/le-conseil-constitutionnel-na-pas-arrete-la-loi-ripost-il-la-bornee/"
+  },
+  {
+   "qui": "Conseil d'État (cité par Actu-Juridique)",
+   "quoi": "Il avait alerté sur l'accumulation de mesures de police dans le texte.",
+   "url": "https://www.actu-juridique.fr/penal/le-conseil-constitutionnel-na-pas-arrete-la-loi-ripost-il-la-bornee/"
+  },
+  {
+   "qui": "Conseil national des barreaux",
+   "quoi": "Il dénonce un tournant sécuritaire : contrôles possibles de toute personne quel que soit son comportement et condamnations par amende forfaitaire sans juge ni avocat.",
+   "url": "https://cnb.avocat.fr/actualite/pjl-ripost-le-cnb-s-inquiete-d-un-tournant-securitaire-au-detriment-des-droits-fondamentaux"
+  },
+  {
+   "qui": "La Quadrature du Net",
+   "quoi": "Elle dénonce une stratégie des petits pas qui installe durablement la vidéosurveillance algorithmique et la surveillance des déplacements.",
+   "url": "https://www.laquadrature.net/2026/09/09/loi-ripost-adoptee-faisons-le-bilan/"
+  }
+ ],
+ "defenseurs": [
+  {
+   "qui": "Laurent Nuñez, ministre de l'Intérieur",
+   "quoi": "Il défend un texte intransigeant contre la délinquance et le sentiment d'impunité, qui selon lui ne porte pas atteinte aux libertés publiques.",
+   "url": "https://lcp.fr/actualites/protoxyde-d-azote-rodeos-urbains-free-parties-le-parlement-adopte-definitivement-le"
+  }
+ ],
+ "conseil_constitutionnel": {
+  "decision": "n° 2026-915 DC du 14 août 2026",
+  "resultat": "censure partielle",
+  "detail": "Sept articles touchés sur le fond (notamment fermeture des commerces d'explosifs, délit de conduite d'un véhicule puissant, destruction des véhicules de rodéo, pseudonymisation des agents, caméras des agents autoroutiers) et cinq cavaliers législatifs (articles 10, 18, 26, 41 et 65) ; réserves sur cinq articles, dont les drones en urgence et la vidéosurveillance algorithmique.",
+  "url": "https://www.actu-juridique.fr/penal/le-conseil-constitutionnel-na-pas-arrete-la-loi-ripost-il-la-bornee/"
+ },
+ "aujourdhui": "En vigueur depuis sa publication au Journal officiel du 19 août 2026, sans les dispositions censurées. L'interdiction de vente du protoxyde d'azote aux particuliers doit s'appliquer au 1er février 2027.",
+ "senat": "Vote final (juillet 2026) : décompte non trouvé. En 1re lecture, le 26 mai 2026 : 243 pour, 33 contre, 66 abstentions",
+ "scrutins": [
+  {
+   "role": "principal",
+   "numero": 8279,
+   "legislature": 17,
+   "date": "2026-07-15",
+   "objet": "l'ensemble du projet de loi visant à offrir des réponses immédiates aux phénomènes troublant l'ordre public, la sécurité et la tranquillité de nos concitoyens (première lecture)",
+   "lecture": "1re lecture",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/8279",
+   "votants": 556,
+   "pour": 366,
+   "contre": 182,
+   "abstention": 8,
+   "groupes": [
+    {
+     "nom": "La France insoumise - Nouveau Front Populaire",
+     "sigle": "LFI-NFP",
+     "membres": 71,
+     "pour": 0,
+     "contre": 65,
+     "abstention": 0
+    },
+    {
+     "nom": "Gauche Démocrate et Républicaine",
+     "sigle": "GDR",
+     "membres": 17,
+     "pour": 0,
+     "contre": 16,
+     "abstention": 0
+    },
+    {
+     "nom": "Écologiste et Social",
+     "sigle": "ECOS",
+     "membres": 38,
+     "pour": 0,
+     "contre": 36,
+     "abstention": 0
+    },
+    {
+     "nom": "Socialistes et apparentés",
+     "sigle": "SOC",
+     "membres": 68,
+     "pour": 0,
+     "contre": 63,
+     "abstention": 2
+    },
+    {
+     "nom": "Libertés, Indépendants, Outre-mer et Territoires",
+     "sigle": "LIOT",
+     "membres": 23,
+     "pour": 18,
+     "contre": 2,
+     "abstention": 3
+    },
+    {
+     "nom": "Ensemble pour la République",
+     "sigle": "EPR",
+     "membres": 91,
+     "pour": 89,
+     "contre": 0,
+     "abstention": 0
+    },
+    {
+     "nom": "Les Démocrates",
+     "sigle": "DEM",
+     "membres": 37,
+     "pour": 35,
+     "contre": 0,
+     "abstention": 0
+    },
+    {
+     "nom": "Horizons & Indépendants",
+     "sigle": "HOR",
+     "membres": 35,
+     "pour": 33,
+     "contre": 0,
+     "abstention": 0
+    },
+    {
+     "nom": "Droite Républicaine",
+     "sigle": "DR",
+     "membres": 48,
+     "pour": 46,
+     "contre": 0,
+     "abstention": 2
+    },
+    {
+     "nom": "Union des droites pour la République",
+     "sigle": "UDR",
+     "membres": 17,
+     "pour": 17,
+     "contre": 0,
+     "abstention": 0
+    },
+    {
+     "nom": "Rassemblement National",
+     "sigle": "RN",
+     "membres": 122,
+     "pour": 119,
+     "contre": 0,
+     "abstention": 0
+    },
+    {
+     "nom": "Non inscrits",
+     "sigle": "NI",
+     "membres": 10,
+     "pour": 9,
+     "contre": 0,
+     "abstention": 1
+    }
+   ],
+   "somme_ok": true,
+   "note": ""
+  },
+  {
+   "role": "final",
+   "numero": 8433,
+   "legislature": 17,
+   "date": "2026-07-21",
+   "objet": "l'ensemble du projet de loi visant à offrir des réponses immédiates aux phénomènes troublant l'ordre public, la sécurité et la tranquillité de nos concitoyens (texte de la commission mixte paritaire)",
+   "lecture": "CMP",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/8433",
+   "votants": 537,
+   "pour": 351,
+   "contre": 179,
+   "abstention": 7,
+   "groupes": [
+    {
+     "nom": "La France insoumise - Nouveau Front Populaire",
+     "sigle": "LFI-NFP",
+     "membres": 71,
+     "pour": 0,
+     "contre": 71,
+     "abstention": 0
+    },
+    {
+     "nom": "Gauche Démocrate et Républicaine",
+     "sigle": "GDR",
+     "membres": 17,
+     "pour": 0,
+     "contre": 15,
+     "abstention": 0
+    },
+    {
+     "nom": "Écologiste et Social",
+     "sigle": "ECOS",
+     "membres": 38,
+     "pour": 0,
+     "contre": 36,
+     "abstention": 0
+    },
+    {
+     "nom": "Socialistes et apparentés",
+     "sigle": "SOC",
+     "membres": 68,
+     "pour": 0,
+     "contre": 56,
+     "abstention": 1
+    },
+    {
+     "nom": "Libertés, Indépendants, Outre-mer et Territoires",
+     "sigle": "LIOT",
+     "membres": 23,
+     "pour": 18,
+     "contre": 1,
+     "abstention": 4
+    },
+    {
+     "nom": "Ensemble pour la République",
+     "sigle": "EPR",
+     "membres": 91,
+     "pour": 84,
+     "contre": 0,
+     "abstention": 0
+    },
+    {
+     "nom": "Les Démocrates",
+     "sigle": "DEM",
+     "membres": 37,
+     "pour": 33,
+     "contre": 0,
+     "abstention": 0
+    },
+    {
+     "nom": "Horizons & Indépendants",
+     "sigle": "HOR",
+     "membres": 35,
+     "pour": 32,
+     "contre": 0,
+     "abstention": 0
+    },
+    {
+     "nom": "Droite Républicaine",
+     "sigle": "DR",
+     "membres": 48,
+     "pour": 46,
+     "contre": 0,
+     "abstention": 1
+    },
+    {
+     "nom": "Union des droites pour la République",
+     "sigle": "UDR",
+     "membres": 17,
+     "pour": 17,
+     "contre": 0,
+     "abstention": 0
+    },
+    {
+     "nom": "Rassemblement National",
+     "sigle": "RN",
+     "membres": 122,
+     "pour": 114,
+     "contre": 0,
+     "abstention": 0
+    },
+    {
+     "nom": "Non inscrits",
+     "sigle": "NI",
+     "membres": 10,
+     "pour": 7,
+     "contre": 0,
+     "abstention": 1
+    }
+   ],
+   "somme_ok": true,
+   "note": ""
+  }
+ ],
+ "remarques_votes": "Vote par blocs : le camp gouvernemental, la droite et le RN pour, toute la gauche contre. Seul LIOT s'est partagé.",
+ "sources": [
+  "https://www.assemblee-nationale.fr/dyn/17/scrutins/8279",
+  "https://www.assemblee-nationale.fr/dyn/17/scrutins/8433",
+  "https://www.assemblee-nationale.fr/dyn/actualites-accueil-hub/adoption-en-premiere-lecture-du-projet-de-loi-visant-a-offrir-des-reponses-immediates-aux-phenomenes-troublant-l-ordre-public-la-securite-et-la",
+  "https://www.vie-publique.fr/loi/302565-projet-de-loi-ripost-ordre-public-securite-et-tranquillite",
+  "https://www.actu-juridique.fr/penal/le-conseil-constitutionnel-na-pas-arrete-la-loi-ripost-il-la-bornee/",
+  "https://lcp.fr/actualites/protoxyde-d-azote-rodeos-urbains-free-parties-le-parlement-adopte-definitivement-le",
+  "https://cnb.avocat.fr/actualite/pjl-ripost-le-cnb-s-inquiete-d-un-tournant-securitaire-au-detriment-des-droits-fondamentaux",
+  "https://www.laquadrature.net/2026/09/09/loi-ripost-adoptee-faisons-le-bilan/",
+  "https://www.lexisveille.fr/la-loi-ripost-amputee-de-certaines-de-ses-dispositions-est-publiee"
+ ],
+ "incertitudes": [
+  "Vote final du Sénat : décompte non trouvé.",
+  "Le nombre exact de censures sur le fond varie : 7 articles selon Vie publique ; Actu-Juridique annonce sept censures mais en énumère huit et cite six numéros d'articles. La décision elle-même n'a pas été ouverte.",
+  "La Quadrature du Net ne mentionne qu'une censure (caméras des agents autoroutiers), ce qui est incomplet.",
+  "La mise en garde du Conseil d'État est rapportée par Actu-Juridique ; l'avis lui-même n'a pas été lu.",
+  "Aucun avis du Défenseur des droits ou de la CNCDH propre à ce texte n'a été trouvé."
+ ]
+}

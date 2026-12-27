@@ -1,0 +1,188 @@
+{
+ "id": "immigration2024",
+ "nom_court": "Loi immigration",
+ "titre_officiel": "loi n° 2024-42 du 26 janvier 2024 pour contrôler l'immigration, améliorer l'intégration",
+ "promulgation": "2024-01-26",
+ "surnom": "« loi Darmanin », du nom du ministre qui la portait",
+ "gouvernement": "Élisabeth Borne, Première ministre au moment du vote (Gabriel Attal à la promulgation) ; Gérald Darmanin, ministre de l'Intérieur",
+ "origine": "projet de loi du gouvernement",
+ "resume": "La loi facilite l'éloignement des étrangers en situation irrégulière ou représentant une menace pour l'ordre public et réforme le traitement de l'asile. Elle relève aussi les exigences d'intégration pour obtenir un titre de séjour.",
+ "mesures": [
+  "Protections contre l'expulsion et l'obligation de quitter le territoire réduites",
+  "Asile : juge unique de principe à la Cour nationale du droit d'asile",
+  "Engagement à respecter les principes de la République exigé pour un titre de séjour",
+  "Niveau de français relevé pour certains titres de séjour",
+  "Relevé d'empreintes sous contrainte possible pour les étrangers en situation irrégulière"
+ ],
+ "libertes": [
+  "asile",
+  "aller et venir",
+  "vie privée et familiale",
+  "sûreté",
+  "droits sociaux"
+ ],
+ "critiques": [
+  {
+   "qui": "Conseil constitutionnel",
+   "quoi": "Il a censuré 35 articles, en totalité ou en partie.",
+   "url": "https://www.ici.fr/infos/politique/loi-immigration-le-conseil-constitutionnel-censure-largement-le-texte-35-articles-retoques-3971701"
+  },
+  {
+   "qui": "Défenseure des droits",
+   "quoi": "Elle a alerté, pendant l'examen du projet, sur de graves atteintes aux droits des étrangers.",
+   "url": "https://eno.ombudsman.europa.eu/home/news/archives-2023/maincontent/enonews-1124.html"
+  },
+  {
+   "qui": "LDH (Ligue des droits de l'homme)",
+   "quoi": "Elle y voit une rupture politique et un recul inédit des droits humains.",
+   "url": "https://www.ldh49.com/2023/12/loi-immigration-rupture-politique-et-recul-inedit-des-droits-humains.html"
+  }
+ ],
+ "defenseurs": [
+  {
+   "qui": "Gérald Darmanin, ministre de l'Intérieur",
+   "quoi": "Il met en avant des moyens inédits pour expulser les délinquants et une exigence plus forte d'intégration.",
+   "url": "https://x.com/GDarmanin/status/1750554005229498667"
+  }
+ ],
+ "conseil_constitutionnel": {
+  "decision": "n° 2023-863 DC du 25 janvier 2024",
+  "resultat": "censure large",
+  "detail": "35 articles censurés en totalité ou en partie, surtout comme cavaliers législatifs, sans lien suffisant avec le projet initial.",
+  "url": "https://www.conseil-constitutionnel.fr/actualites/communique/decision-n-2023-863-dc-du-25-janvier-2024-communique-de-presse"
+ },
+ "aujourdhui": "Aucune abrogation repérée : la loi s'applique dans sa version promulguée, sans les articles censurés. Les modifications intervenues depuis n'ont pas pu être vérifiées.",
+ "senat": null,
+ "scrutins": [
+  {
+   "role": "principal",
+   "numero": 3213,
+   "legislature": 16,
+   "date": "2023-12-19",
+   "objet": "Ensemble du projet de loi pour contrôler l'immigration, améliorer l'intégration (texte de la commission mixte paritaire)",
+   "lecture": "CMP",
+   "url": "https://www.assemblee-nationale.fr/dyn/16/scrutins/3213",
+   "votants": 573,
+   "pour": 349,
+   "contre": 186,
+   "abstention": 38,
+   "groupes": [
+    {
+     "nom": "La France insoumise - NUPES",
+     "sigle": "LFI",
+     "membres": 75,
+     "pour": 0,
+     "contre": 75,
+     "abstention": 0
+    },
+    {
+     "nom": "Gauche démocrate et républicaine - NUPES",
+     "sigle": "GDR",
+     "membres": 22,
+     "pour": 0,
+     "contre": 21,
+     "abstention": 0
+    },
+    {
+     "nom": "Écologiste - NUPES",
+     "sigle": "ECO",
+     "membres": 23,
+     "pour": 0,
+     "contre": 23,
+     "abstention": 0
+    },
+    {
+     "nom": "Socialistes et apparentés",
+     "sigle": "SOC",
+     "membres": 31,
+     "pour": 0,
+     "contre": 31,
+     "abstention": 0
+    },
+    {
+     "nom": "Libertés, Indépendants, Outre-mer et Territoires",
+     "sigle": "LIOT",
+     "membres": 21,
+     "pour": 8,
+     "contre": 8,
+     "abstention": 5
+    },
+    {
+     "nom": "Démocrate (MoDem et Indépendants)",
+     "sigle": "DEM",
+     "membres": 51,
+     "pour": 30,
+     "contre": 5,
+     "abstention": 15
+    },
+    {
+     "nom": "Renaissance",
+     "sigle": "RE",
+     "membres": 170,
+     "pour": 131,
+     "contre": 20,
+     "abstention": 17
+    },
+    {
+     "nom": "Horizons et apparentés",
+     "sigle": "HOR",
+     "membres": 30,
+     "pour": 28,
+     "contre": 2,
+     "abstention": 0
+    },
+    {
+     "nom": "Les Républicains",
+     "sigle": "LR",
+     "membres": 62,
+     "pour": 62,
+     "contre": 0,
+     "abstention": 0
+    },
+    {
+     "nom": "Rassemblement National",
+     "sigle": "RN",
+     "membres": 88,
+     "pour": 88,
+     "contre": 0,
+     "abstention": 0
+    },
+    {
+     "nom": "Députés non inscrits",
+     "sigle": "NI",
+     "membres": 4,
+     "pour": 2,
+     "contre": 1,
+     "abstention": 1
+    }
+   ],
+   "somme_ok": true,
+   "note": "Vote unique sur l'ensemble : texte de la commission mixte paritaire, donc vote principal et final. Chiffres identiques sur la page officielle et sur Datan."
+  }
+ ],
+ "remarques_votes": "La majorité s'est divisée : 20 députés Renaissance contre et 17 abstentions, 5 contre et 15 abstentions au MoDem. RN et LR ont voté pour à l'unanimité ; LIOT s'est partagé (8 pour, 8 contre, 5 abstentions). Le texte voté comprenait des articles ensuite censurés.",
+ "sources": [
+  "https://www.assemblee-nationale.fr/dyn/16/scrutins/3213",
+  "https://datan.fr/votes/legislature-16/vote_3213"
+ ],
+ "a_verifier": [
+  "gouvernement",
+  "resume",
+  "mesures",
+  "conseil_constitutionnel.detail",
+  "aujourdhui"
+ ],
+ "incertitudes": [
+  "Rédigé de mémoire, sans page ouverte à l'appui (budget WebFetch épuisé) : ministres, résumé, mesures et motif principal des censures (à confirmer sur https://www.vie-publique.fr/loi/287993-loi-immigration-integration-asile-du-26-janvier-2024 et le communiqué du Conseil constitutionnel).",
+  "Critiques et défense : titres de résultats de recherche, pages non ouvertes.",
+  "La CNCDH a rendu un avis sur la loi en septembre 2024, non lu.",
+  "Résultat du vote final au Sénat non trouvé."
+ ],
+ "sources_titres_seulement": [
+  "https://eno.ombudsman.europa.eu/home/news/archives-2023/maincontent/enonews-1124.html",
+  "https://www.conseil-constitutionnel.fr/actualites/communique/decision-n-2023-863-dc-du-25-janvier-2024-communique-de-presse",
+  "https://www.ici.fr/infos/politique/loi-immigration-le-conseil-constitutionnel-censure-largement-le-texte-35-articles-retoques-3971701",
+  "https://www.ldh49.com/2023/12/loi-immigration-rupture-politique-et-recul-inedit-des-droits-humains.html",
+  "https://x.com/GDarmanin/status/1750554005229498667"
+ ]
+}

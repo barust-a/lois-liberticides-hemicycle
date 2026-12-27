@@ -1,0 +1,296 @@
+{
+ "id": "retraites",
+ "nom_court": "Réforme des retraites",
+ "titre_officiel": "loi n° 2023-270 du 14 avril 2023 de financement rectificative de la sécurité sociale pour 2023",
+ "promulgation": "2023-04-14",
+ "surnom": null,
+ "gouvernement": "Élisabeth Borne, Première ministre ; Olivier Dussopt, ministre du Travail",
+ "origine": "projet de loi du gouvernement",
+ "resume": "La loi relève progressivement l'âge légal de départ à la retraite de 62 à 64 ans et accélère l'allongement de la durée de cotisation à 43 ans. Elle a été adoptée sans vote de l'Assemblée sur le texte, par l'article 49, alinéa 3, de la Constitution.",
+ "mesures": [
+  "[Débat démocratique] Article 49.3 : adoption sans vote de l'Assemblée sur le texte, après le rejet de deux motions de censure",
+  "[Débat démocratique] Article 47-1 : réforme passée par une loi de financement rectificative, avec des délais d'examen limités à 20 jours à l'Assemblée, 15 au Sénat et 50 au total",
+  "[Débat démocratique] Article 44.3 : vote bloqué utilisé au Sénat",
+  "[Droits sociaux] Âge légal porté progressivement de 62 à 64 ans",
+  "[Droits sociaux] Durée de cotisation de 43 ans atteinte plus tôt"
+ ],
+ "libertes": [
+  "débat démocratique",
+  "droits sociaux",
+  "manifestation (répression du mouvement social)"
+ ],
+ "critiques": [
+  {
+   "qui": "Conseil constitutionnel",
+   "quoi": "[Débat démocratique] Il relève le caractère « inhabituel » du cumul des procédures employées, mais juge que cela ne suffit pas à rendre la loi contraire à la Constitution.",
+   "url": "https://www.conseil-constitutionnel.fr/sites/default/files/2023-04/2023_849_CP.pdf"
+  },
+  {
+   "qui": "Conseil de l'Europe",
+   "quoi": "[Manifestation] Il s'alarme, le 24 mars 2023, d'un « usage excessif de la force » en France pendant le mouvement ; la critique vise le maintien de l'ordre, pas le contenu de la loi.",
+   "url": "https://www.france24.com/fr/france/20230324-le-conseil-de-l-europe-s-alarme-d-un-usage-excessif-de-la-force-en-france"
+  },
+  {
+   "qui": "Doctrine juridique (Actu-Juridique)",
+   "quoi": "[Débat démocratique] Un commentaire parle d'un contrôle « avorté » du Conseil constitutionnel sur le recours à l'article 47-1.",
+   "url": "https://www.actu-juridique.fr/constitutionnel/retraites-le-controle-avorte-sur-le-fondement-de-larticle-47-1-de-la-constitution/"
+  },
+  {
+   "qui": "Syndicats",
+   "quoi": "[Débat démocratique et droits sociaux] Le recours au 49.3 a relancé leur mobilisation contre la réforme.",
+   "url": "https://www.ouest-france.fr/economie/retraites/comment-le-recours-au-49-3-du-gouvernement-a-relance-la-mobilisation-syndicale-588d07a8-c411-11ed-9add-012db42d5c37"
+  }
+ ],
+ "defenseurs": [
+  {
+   "qui": "Élisabeth Borne, Première ministre",
+   "quoi": "Elle présente la réforme comme un projet de justice, d'équilibre et de progrès pour le système de retraite.",
+   "url": "https://www.info.gouv.fr/discours/discours-de-la-premiere-ministre-elisabeth-borne-pour-nos-retraites-justice-equilibre-progres"
+  }
+ ],
+ "conseil_constitutionnel": {
+  "decision": "n° 2023-849 DC du 14 avril 2023",
+  "resultat": "censure partielle",
+  "detail": "Cavaliers sociaux censurés : articles 2 (index sénior), 3 (contrat de travail sénior), 6 (recouvrement des cotisations) et 27 (information des assurés), et une partie des articles 10 et 17 ; le relèvement de l'âge et le recours à l'article 47-1 sont validés.",
+  "url": "https://www.conseil-constitutionnel.fr/sites/default/files/2023-04/2023_849_CP.pdf"
+ },
+ "aujourdhui": "Partiellement suspendue, pas abrogée. La loi n° 2025-1403 du 30 décembre 2025 (financement de la sécurité sociale pour 2026) suspend jusqu'en janvier 2028 la hausse de l'âge légal et de la durée d'assurance : les générations 1964 à 1968 partent un trimestre plus tôt que prévu (62 ans et 9 mois pour 1964). L'âge de 64 ans reste prévu pour les personnes nées à partir de 1969.",
+ "senat": null,
+ "scrutins": [
+  {
+   "role": "principal",
+   "numero": 1240,
+   "legislature": 16,
+   "date": "2023-03-20",
+   "objet": "Motion de censure déposée par M. Bertrand Pancher et 90 membres de l'Assemblée, en application de l'article 49, alinéa 3, de la Constitution",
+   "lecture": "motion de censure",
+   "url": "https://www.assemblee-nationale.fr/dyn/16/scrutins/1240",
+   "votants": null,
+   "pour": 278,
+   "contre": null,
+   "abstention": null,
+   "groupes": [
+    {
+     "nom": "La France insoumise - NUPES",
+     "sigle": "LFI",
+     "membres": 74,
+     "pour": 74,
+     "contre": null,
+     "abstention": null
+    },
+    {
+     "nom": "Gauche démocrate et républicaine - NUPES",
+     "sigle": "GDR",
+     "membres": 22,
+     "pour": 22,
+     "contre": null,
+     "abstention": null
+    },
+    {
+     "nom": "Écologiste - NUPES",
+     "sigle": "ECO",
+     "membres": 22,
+     "pour": 22,
+     "contre": null,
+     "abstention": null
+    },
+    {
+     "nom": "Socialistes et apparentés",
+     "sigle": "SOC",
+     "membres": 31,
+     "pour": 31,
+     "contre": null,
+     "abstention": null
+    },
+    {
+     "nom": "Libertés, Indépendants, Outre-mer et Territoires",
+     "sigle": "LIOT",
+     "membres": 20,
+     "pour": 18,
+     "contre": null,
+     "abstention": null
+    },
+    {
+     "nom": "Démocrate (MoDem et Indépendants)",
+     "sigle": "DEM",
+     "membres": 51,
+     "pour": 0,
+     "contre": null,
+     "abstention": null
+    },
+    {
+     "nom": "Renaissance",
+     "sigle": "RE",
+     "membres": 170,
+     "pour": 0,
+     "contre": null,
+     "abstention": null
+    },
+    {
+     "nom": "Horizons et apparentés",
+     "sigle": "HOR",
+     "membres": 29,
+     "pour": 0,
+     "contre": null,
+     "abstention": null
+    },
+    {
+     "nom": "Les Républicains",
+     "sigle": "LR",
+     "membres": 61,
+     "pour": 19,
+     "contre": null,
+     "abstention": null
+    },
+    {
+     "nom": "Rassemblement National",
+     "sigle": "RN",
+     "membres": 88,
+     "pour": 88,
+     "contre": null,
+     "abstention": null
+    },
+    {
+     "nom": "Députés non inscrits",
+     "sigle": "NI",
+     "membres": 5,
+     "pour": 4,
+     "contre": null,
+     "abstention": null
+    }
+   ],
+   "somme_ok": true,
+   "note": "Vote sur la motion de censure, pas sur la réforme : « pour » signifie pour le renversement du gouvernement et le rejet du texte. Seuls les votes pour sont enregistrés. 278 voix, il en fallait 287 : motion rejetée, texte considéré comme adopté. Les groupes sans vote affiché sont à 0, ce que confirme la somme (278)."
+  },
+  {
+   "role": "final",
+   "numero": 1241,
+   "legislature": 16,
+   "date": "2023-03-20",
+   "objet": "Motion de censure déposée par Mme Marine Le Pen et 87 membres de l'Assemblée, en application de l'article 49, alinéa 3, de la Constitution",
+   "lecture": "motion de censure",
+   "url": "https://datan.fr/votes/legislature-16/vote_1241",
+   "votants": null,
+   "pour": 94,
+   "contre": null,
+   "abstention": null,
+   "groupes": [
+    {
+     "nom": "La France insoumise - NUPES",
+     "sigle": "LFI",
+     "membres": 74,
+     "pour": 0,
+     "contre": null,
+     "abstention": null
+    },
+    {
+     "nom": "Gauche démocrate et républicaine - NUPES",
+     "sigle": "GDR",
+     "membres": 22,
+     "pour": 0,
+     "contre": null,
+     "abstention": null
+    },
+    {
+     "nom": "Écologiste - NUPES",
+     "sigle": "ECO",
+     "membres": 22,
+     "pour": 0,
+     "contre": null,
+     "abstention": null
+    },
+    {
+     "nom": "Socialistes et apparentés",
+     "sigle": "SOC",
+     "membres": 31,
+     "pour": 1,
+     "contre": null,
+     "abstention": null
+    },
+    {
+     "nom": "Libertés, Indépendants, Outre-mer et Territoires",
+     "sigle": "LIOT",
+     "membres": 20,
+     "pour": 0,
+     "contre": null,
+     "abstention": null
+    },
+    {
+     "nom": "Démocrate (MoDem et Indépendants)",
+     "sigle": "DEM",
+     "membres": 51,
+     "pour": 0,
+     "contre": null,
+     "abstention": null
+    },
+    {
+     "nom": "Renaissance",
+     "sigle": "RE",
+     "membres": 170,
+     "pour": 0,
+     "contre": null,
+     "abstention": null
+    },
+    {
+     "nom": "Horizons et apparentés",
+     "sigle": "HOR",
+     "membres": 29,
+     "pour": 0,
+     "contre": null,
+     "abstention": null
+    },
+    {
+     "nom": "Les Républicains",
+     "sigle": "LR",
+     "membres": 61,
+     "pour": 3,
+     "contre": null,
+     "abstention": null
+    },
+    {
+     "nom": "Rassemblement National",
+     "sigle": "RN",
+     "membres": 88,
+     "pour": 88,
+     "contre": null,
+     "abstention": null
+    },
+    {
+     "nom": "Députés non inscrits",
+     "sigle": "NI",
+     "membres": 5,
+     "pour": 2,
+     "contre": null,
+     "abstention": null
+    }
+   ],
+   "somme_ok": true,
+   "note": "Seuls les votes pour la censure sont enregistrés. Détail lu sur Datan ; les effectifs des groupes sont ceux de la page officielle du scrutin n° 1240, tenu le même jour."
+  }
+ ],
+ "remarques_votes": "19 députés LR sur 61 ont voté la motion transpartisane, à 9 voix de la majorité requise ; les groupes Renaissance, MoDem et Horizons n'ont apporté aucune voix.",
+ "sources": [
+  "https://www.assemblee-nationale.fr/dyn/16/scrutins/1240",
+  "https://datan.fr/votes/legislature-16/vote_1241",
+  "https://www.conseil-constitutionnel.fr/sites/default/files/2023-04/2023_849_CP.pdf",
+  "https://www.vie-publique.fr/loi/300445-loi-de-financement-de-la-securite-sociale-2026-retraites-lfss"
+ ],
+ "a_verifier": [
+  "gouvernement",
+  "resume (âge, durée)",
+  "mesures : 44.3 au Sénat, 64 ans, 43 ans"
+ ],
+ "incertitudes": [
+  "Rédigé de mémoire, sans page ouverte à l'appui (budget WebFetch épuisé) : noms des ministres, passage de 62 à 64 ans, durée de 43 ans, vote bloqué (44.3) au Sénat.",
+  "La page officielle désigne Bertrand Pancher (président du groupe LIOT) comme premier signataire de la motion transpartisane ; le rôle de Charles de Courson n'a pas été vérifié.",
+  "Aucune critique de l'ONU ni du Comité européen des droits sociaux sur la réforme elle-même n'a été trouvée.",
+  "Statut après décembre 2025 : aucune modification postérieure repérée (loi de financement pour 2027 non vérifiée).",
+  "Résultat du vote final au Sénat non trouvé dans une source ouverte."
+ ],
+ "sources_titres_seulement": [
+  "https://www.actu-juridique.fr/constitutionnel/retraites-le-controle-avorte-sur-le-fondement-de-larticle-47-1-de-la-constitution/",
+  "https://www.france24.com/fr/france/20230324-le-conseil-de-l-europe-s-alarme-d-un-usage-excessif-de-la-force-en-france",
+  "https://www.info.gouv.fr/discours/discours-de-la-premiere-ministre-elisabeth-borne-pour-nos-retraites-justice-equilibre-progres",
+  "https://www.ouest-france.fr/economie/retraites/comment-le-recours-au-49-3-du-gouvernement-a-relance-la-mobilisation-syndicale-588d07a8-c411-11ed-9add-012db42d5c37"
+ ]
+}

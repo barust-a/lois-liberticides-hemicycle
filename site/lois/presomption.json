@@ -1,0 +1,206 @@
+{
+ "id": "presomption",
+ "nom_court": "Présomption d'usage légitime de l'arme",
+ "titre_officiel": "loi n° 2026-1237 du 23 décembre 2026 visant à reconnaître une présomption de légitime défense pour les forces de l'ordre dans l'exercice de leurs fonctions",
+ "promulgation": "2026-12-23",
+ "surnom": "« Permis de tuer », employé par des opposants : la sénatrice communiste Évelyne Corbière Naminzo, Politis, Solidaires ; la CNCDH craint aussi que le texte soit compris ainsi",
+ "gouvernement": "Premier ministre : Sébastien Lecornu ; ministre qui a soutenu et réécrit le texte : Laurent Nuñez (Intérieur)",
+ "origine": "Proposition de loi du député Éric Pauget (Les Républicains, groupe Droite Républicaine), déposée le 3 décembre 2024, réécrite par un amendement du gouvernement",
+ "resume": "Le texte présume que les policiers et gendarmes qui font usage de leur arme ont agi dans le cadre légal, sauf preuve contraire. Il ne change pas les conditions d'usage des armes : il change la règle de preuve.",
+ "mesures": [
+  "Présomption que le tir était légal, absolument nécessaire et strictement proportionné",
+  "C'est à celui qui conteste le tir d'apporter des éléments contraires ; le Conseil constitutionnel précise que de simples éléments de fait laissant supposer une illégalité suffisent",
+  "Présomption limitée par le Conseil aux armes de service utilisées dans l'exercice des fonctions",
+  "Cas de tir pour empêcher la réitération de meurtres repris à part, sans exigence d'uniforme ni d'insignes"
+ ],
+ "libertes": [
+  "droit à la vie",
+  "recours effectif",
+  "procès équitable",
+  "égalité devant la justice"
+ ],
+ "critiques": [
+  {
+   "qui": "CNCDH",
+   "quoi": "Elle a demandé aux députés de rejeter le texte, qui protège selon elle les agents en raison de leur statut et ne respecte pas les standards de la Cour européenne des droits de l'homme.",
+   "url": "https://www.cncdh.fr/sites/default/files/2026-06/2026.06.29-CNCDH%20-%20Lettre%20PPL%20pr%C3%A9omption%20de%20l%C3%A9gitime%20d%C3%A9fense%20pour%20les%20forces%20de%20l%27ordre_1.pdf"
+  },
+  {
+   "qui": "Défenseure des droits",
+   "quoi": "Son avis du 26 juin 2026 alerte sur un contrôle judiciaire affaibli et un accès au juge plus difficile.",
+   "url": "https://www.vie-publique.fr/loi/303979-loi-presomption-legitime-defense-police-forces-de-lordre"
+  },
+  {
+   "qui": "Commissaire aux droits de l'homme du Conseil de l'Europe",
+   "quoi": "Michael O'Flaherty craint un affaiblissement de l'examen de la nécessité de chaque tir et un signal d'assouplissement envoyé aux agents.",
+   "url": "https://rm.coe.int/lettre-au-lettre-president-du-senat-et-a-la-presidente-de-l-assemblee-/48802eec19"
+  },
+  {
+   "qui": "Amnesty International France, avec la LDH, le SAF, le Syndicat de la magistrature et des syndicats",
+   "quoi": "Ils estiment que la présomption fait peser la preuve sur la victime et affaiblit l'enquête dès les premières heures.",
+   "url": "https://www.amnesty.fr/wp-content/uploads/2026/12/Loi-presomption-legitime-defense-Observations-exterieures.pdf"
+  },
+  {
+   "qui": "Index (ONG d'enquête)",
+   "quoi": "Elle estime que la présomption fragilise les premiers actes d'enquête, notamment la garde à vue du tireur.",
+   "url": "https://index.ngo/veille/permis-de-tuer-le-conseil-constitutionnel-valide-la-presomption-de-legalite-des-tirs-policiers"
+  }
+ ],
+ "defenseurs": [
+  {
+   "qui": "Laurent Nuñez, ministre de l'Intérieur",
+   "quoi": "Il assure que le texte n'organise aucune irresponsabilité pénale et qu'un procureur peut renverser la présomption dès la première minute.",
+   "url": "https://lcp.fr/actualites/l-assemblee-approuve-la-presomption-d-usage-legitime-de-l-arme-pour-les-forces-de-l"
+  },
+  {
+   "qui": "Partisans du texte (droite, bloc central, RN)",
+   "quoi": "Ils veulent que les agents ne soient pas automatiquement traités en suspects après un tir.",
+   "url": "https://lcp.fr/actualites/l-assemblee-approuve-la-presomption-d-usage-legitime-de-l-arme-pour-les-forces-de-l"
+  }
+ ],
+ "conseil_constitutionnel": {
+  "decision": "n° 2026-916 DC du 17 décembre 2026",
+  "resultat": "conforme avec réserves",
+  "detail": "Aucune censure, deux réserves : la présomption ne vaut que pour l'arme de service dans l'exercice des fonctions, et des éléments de fait laissant supposer une illégalité suffisent à la renverser.",
+  "url": "https://blog.landot-avocats.net/2026/12/18/presomption-dusage-legal-des-armes-le-conseil-constitutionnel-valide-la-regle-de-preuve-mais-desarme-la-presomption/"
+ },
+ "aujourdhui": "Promulguée le 23 décembre 2026 et publiée au Journal officiel du 24. À ne pas confondre avec la loi du 28 février 2017 (présidence Hollande), qui fixe les cas où policiers et gendarmes peuvent tirer et que ce texte complète.",
+ "senat": "Adopté définitivement le 20 novembre 2026 : 205 pour, 110 contre (texte identique à celui de l'Assemblée)",
+ "scrutins": [
+  {
+   "role": "principal",
+   "numero": 7987,
+   "legislature": 17,
+   "date": "2026-07-07",
+   "objet": "l'ensemble de la proposition de loi visant à reconnaître une présomption de légitime défense pour les forces de l'ordre (première lecture)",
+   "lecture": "1re lecture",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/7987",
+   "votants": 517,
+   "pour": 313,
+   "contre": 199,
+   "abstention": 5,
+   "groupes": [
+    {
+     "nom": "La France insoumise - Nouveau Front Populaire",
+     "sigle": "LFI-NFP",
+     "membres": 71,
+     "pour": 0,
+     "contre": 69,
+     "abstention": 0
+    },
+    {
+     "nom": "Gauche Démocrate et Républicaine",
+     "sigle": "GDR",
+     "membres": 17,
+     "pour": 0,
+     "contre": 17,
+     "abstention": 0
+    },
+    {
+     "nom": "Écologiste et Social",
+     "sigle": "ECOS",
+     "membres": 38,
+     "pour": 0,
+     "contre": 29,
+     "abstention": 0
+    },
+    {
+     "nom": "Socialistes et apparentés",
+     "sigle": "SOC",
+     "membres": 68,
+     "pour": 0,
+     "contre": 62,
+     "abstention": 0
+    },
+    {
+     "nom": "Libertés, Indépendants, Outre-mer et Territoires",
+     "sigle": "LIOT",
+     "membres": 23,
+     "pour": 9,
+     "contre": 8,
+     "abstention": 0
+    },
+    {
+     "nom": "Ensemble pour la République",
+     "sigle": "EPR",
+     "membres": 91,
+     "pour": 55,
+     "contre": 12,
+     "abstention": 0
+    },
+    {
+     "nom": "Les Démocrates",
+     "sigle": "DEM",
+     "membres": 37,
+     "pour": 28,
+     "contre": 1,
+     "abstention": 5
+    },
+    {
+     "nom": "Horizons & Indépendants",
+     "sigle": "HOR",
+     "membres": 35,
+     "pour": 31,
+     "contre": 0,
+     "abstention": 0
+    },
+    {
+     "nom": "Droite Républicaine",
+     "sigle": "DR",
+     "membres": 48,
+     "pour": 48,
+     "contre": 0,
+     "abstention": 0
+    },
+    {
+     "nom": "Union des droites pour la République",
+     "sigle": "UDR",
+     "membres": 17,
+     "pour": 14,
+     "contre": 0,
+     "abstention": 0
+    },
+    {
+     "nom": "Rassemblement National",
+     "sigle": "RN",
+     "membres": 122,
+     "pour": 122,
+     "contre": 0,
+     "abstention": 0
+    },
+    {
+     "nom": "Non inscrits",
+     "sigle": "NI",
+     "membres": 10,
+     "pour": 6,
+     "contre": 1,
+     "abstention": 0
+    }
+   ],
+   "somme_ok": true,
+   "note": "Seul vote de l'Assemblée sur l'ensemble : le Sénat a ensuite adopté le même texte. Le n° 7988, cité par LCP et d'autres, est une motion de rejet sur le projet de loi RIPOST votée le même jour."
+  }
+ ],
+ "remarques_votes": "Le camp gouvernemental n'a pas voté d'un bloc : 12 députés EPR et 1 Démocrate contre, 5 Démocrates abstenus. LIOT s'est coupé en deux (9 pour, 8 contre). Au Sénat, le groupe macroniste RDPI s'est abstenu.",
+ "sources": [
+  "https://www.assemblee-nationale.fr/dyn/17/scrutins/7987",
+  "https://www.assemblee-nationale.fr/dyn/17/scrutins/7988",
+  "https://lcp.fr/actualites/l-assemblee-approuve-la-presomption-d-usage-legitime-de-l-arme-pour-les-forces-de-l",
+  "https://lcp.fr/actualites/la-presomption-d-usage-legal-des-armes-par-les-forces-de-l-ordre-validee-par-le-conseil",
+  "https://www.publicsenat.fr/actualites/politique/la-proposition-de-loi-instaurant-une-presomption-de-legitime-defense-pour-les-forces-de-lordre-definitivement-adoptee-par-le-parlement-apres-le-vote-du-senat",
+  "https://blog.landot-avocats.net/2026/12/18/presomption-dusage-legal-des-armes-le-conseil-constitutionnel-valide-la-regle-de-preuve-mais-desarme-la-presomption/",
+  "https://www.cncdh.fr/sites/default/files/2026-06/2026.06.29-CNCDH%20-%20Lettre%20PPL%20pr%C3%A9omption%20de%20l%C3%A9gitime%20d%C3%A9fense%20pour%20les%20forces%20de%20l%27ordre_1.pdf",
+  "https://rm.coe.int/lettre-au-lettre-president-du-senat-et-a-la-presidente-de-l-assemblee-/48802eec19",
+  "https://www.amnesty.fr/wp-content/uploads/2026/12/Loi-presomption-legitime-defense-Observations-exterieures.pdf",
+  "https://www.amnesty.fr/reperes/loi-presomption-de-legitime-defense-des-policiers-les-intox/",
+  "https://index.ngo/veille/permis-de-tuer-le-conseil-constitutionnel-valide-la-presomption-de-legalite-des-tirs-policiers",
+  "https://www.senat.fr/dossier-legislatif/ppl25-866.html",
+  "https://kohenavocats.com/tir-policier-contester-article-l435-1-qpc/",
+  "https://www.vie-publique.fr/loi/20990-securite-publique-policiers-usage-des-armes-feu-anonymat"
+ ],
+ "incertitudes": [
+  "Promulgation : absente du dossier du Sénat (mis à jour le 23 décembre 2026) et des articles des 17 et 18 décembre ; Légifrance n'a pas pu être consulté directement. À revérifier avant publication.",
+  "Sénat : nombre total d'abstentions non trouvé.",
+  "Aucune source ouverte n'atteste que la loi de 2017 soit surnommée « permis de tuer ». Vie publique indique qu'elle a été portée par Bruno Le Roux (Intérieur) et Jean-Jacques Urvoas (Justice) ; le nom « loi Cazeneuve » vient du ministre Nuñez, cité par Public Sénat."
+ ]
+}

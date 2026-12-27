@@ -1,0 +1,123 @@
+{
+ "id": "avia",
+ "nom_court": "Loi Avia",
+ "titre_officiel": "loi du 24 juin 2020 visant à lutter contre les contenus haineux sur internet",
+ "promulgation": "2020-06-24",
+ "surnom": null,
+ "gouvernement": null,
+ "origine": "proposition de loi",
+ "resume": null,
+ "mesures": [],
+ "libertes": [],
+ "critiques": [],
+ "defenseurs": [],
+ "conseil_constitutionnel": {
+  "decision": "décision du 18 juin 2020 (n° 2020-801 DC, numéro de mémoire)",
+  "resultat": "censure large",
+  "detail": "Mesures phares censurées ; loi réduite « au strict minimum » selon le titre de la Gazette du Palais. Établi sur titres de recherche, pages non ouvertes.",
+  "url": "https://www.gazette-du-palais.fr/actualites-juridiques/jur-contenus-haineux-sur-internet-le-conseil-constitutionnel-reduit-la-loi-avia-au-strict-minimum/"
+ },
+ "aujourdhui": null,
+ "senat": null,
+ "scrutins": [
+  {
+   "role": "principal",
+   "numero": 2742,
+   "legislature": 15,
+   "date": "2020-05-13",
+   "objet": "l'ensemble de la proposition de loi visant à lutter contre les contenus haineux sur internet (lecture définitive)",
+   "lecture": "lecture définitive",
+   "url": "https://www.assemblee-nationale.fr/dyn/15/scrutins/2742",
+   "votants": 552,
+   "pour": 355,
+   "contre": 150,
+   "abstention": 47,
+   "groupes": [
+    {
+     "nom": "La France insoumise",
+     "sigle": "LFI",
+     "membres": 17,
+     "pour": 0,
+     "contre": 17,
+     "abstention": 0
+    },
+    {
+     "nom": "Gauche démocrate et républicaine",
+     "sigle": "GDR",
+     "membres": 16,
+     "pour": 0,
+     "contre": 0,
+     "abstention": 0
+    },
+    {
+     "nom": "Socialistes et apparentés",
+     "sigle": "SOC",
+     "membres": 30,
+     "pour": 1,
+     "contre": 1,
+     "abstention": 27
+    },
+    {
+     "nom": "Libertés et Territoires",
+     "sigle": "LT",
+     "membres": 20,
+     "pour": 1,
+     "contre": 18,
+     "abstention": 0
+    },
+    {
+     "nom": "La République en Marche",
+     "sigle": "LaREM",
+     "membres": 295,
+     "pour": 286,
+     "contre": 1,
+     "abstention": 7
+    },
+    {
+     "nom": "Mouvement Démocrate et apparentés",
+     "sigle": "MoDem",
+     "membres": 46,
+     "pour": 43,
+     "contre": 1,
+     "abstention": 0
+    },
+    {
+     "nom": "UDI, Agir et Indépendants",
+     "sigle": "UAI",
+     "membres": 27,
+     "pour": 23,
+     "contre": 1,
+     "abstention": 3
+    },
+    {
+     "nom": "Les Républicains",
+     "sigle": "LR",
+     "membres": 104,
+     "pour": 0,
+     "contre": 98,
+     "abstention": 4
+    },
+    {
+     "nom": "Députés non inscrits",
+     "sigle": "NI",
+     "membres": 22,
+     "pour": 1,
+     "contre": 13,
+     "abstention": 6
+    }
+   ],
+   "somme_ok": true,
+   "note": "Principal et final à la fois. GDR : aucun vote indiqué sur la page ; les autres groupes donnent déjà le total officiel, donc 0/0/0. Effectif LaREM : 295 sur la page, 296 dans le PDF de l'Assemblée."
+  }
+ ],
+ "remarques_votes": "Le groupe GDR n'a aucun vote enregistré ; les socialistes se sont surtout abstenus (27 sur 30).",
+ "sources": [
+  "https://www.assemblee-nationale.fr/dyn/15/scrutins/2742",
+  "https://www2.assemblee-nationale.fr/static/15/scrutins/scrutin_ppl_haine_internet_ld.pdf"
+ ],
+ "incertitudes": [
+  "Quota WebFetch de la session épuisé : numéro de loi (2020-766, de mémoire), résumé, mesures, critiques, défenseurs, gouvernement, état actuel et vote du Sénat non vérifiés, laissés vides.",
+  "Scrutin de 1re lecture (juillet 2019) non lu : il n'est pas établi qu'il compte moins de votants que les 552 du scrutin 2742.",
+  "À ouvrir : CNCDH https://www.cncdh.fr/sites/default/files/2021-04/final_avis_relatif_a_la_ppl_lutte_contre_la_haine_en_ligne.pdf ; LDH https://www.ldh-france.org/wp-content/uploads/2020/04/HL189-Dossier-6.-La-loi-Avia-risqu%C3%A9e-pour-la-libert%C3%A9-dexpression.pdf ; Quadrature https://www.laquadrature.net/wp-content/uploads/sites/8/2019/06/lqdn_analyse_ppl_avia.pdf ; https://www.vie-publique.fr/loi/268070-loi-avia-lutte-contre-les-contenus-haineux-sur-internet"
+ ]
+}

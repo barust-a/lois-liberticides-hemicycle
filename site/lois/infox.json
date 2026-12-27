@@ -1,0 +1,135 @@
+{
+ "id": "infox",
+ "nom_court": "Loi « fake news »",
+ "titre_officiel": "loi n° 2018-1202 du 22 décembre 2018 relative à la lutte contre la manipulation de l'information",
+ "promulgation": "2018-12-22",
+ "surnom": "loi « fake news » (presse, vie-publique)",
+ "gouvernement": null,
+ "origine": "proposition de loi (auteurs non vérifiés)",
+ "resume": null,
+ "mesures": [],
+ "libertes": [
+  "expression"
+ ],
+ "critiques": [
+  {
+   "qui": "Sénat (majorité opposée au texte)",
+   "quoi": "Texte jugé dangereux pour la liberté d'expression (titre de résultat de recherche, page non ouverte)",
+   "url": "https://www.publicsenat.fr/actualites/politique/fake-news-le-senat-determine-a-rejeter-le-texte-dangereux-pour-la-liberte-d"
+  }
+ ],
+ "defenseurs": [],
+ "conseil_constitutionnel": {
+  "decision": "n° 2018-773 DC du 20 décembre 2018",
+  "resultat": "conforme avec réserves",
+  "detail": "Loi validée sous réserves selon la presse juridique ; contenu des réserves non lu.",
+  "url": "https://www.lemondedudroit.fr/pi-tic/299-medias/61599-lutte-contre-les-fake-news-en-periode-electorale-validation-sous-reserves-par-le-conseil-constitutionnel.html"
+ },
+ "aujourdhui": null,
+ "senat": "Le Sénat a rejeté les deux propositions de loi sans en discuter le contenu (titre de résultat de recherche, page non ouverte) ; chiffres et vote de nouvelle lecture non trouvés.",
+ "scrutins": [
+  {
+   "role": "principal",
+   "numero": 1431,
+   "legislature": 15,
+   "date": "2018-11-20",
+   "objet": "l'ensemble de la proposition de loi relative à la lutte contre la manipulation de l'information (lecture définitive)",
+   "lecture": "lecture définitive",
+   "url": "https://www.assemblee-nationale.fr/dyn/15/comptes-rendus/seance/session-ordinaire-de-2018-2019/premiere-seance-du-mardi-20-novembre-2018-annexe.pdf",
+   "votants": 302,
+   "pour": 183,
+   "contre": 111,
+   "abstention": 8,
+   "groupes": [
+    {
+     "nom": "La France insoumise",
+     "sigle": "LFI",
+     "membres": 17,
+     "pour": 0,
+     "contre": 9,
+     "abstention": 0
+    },
+    {
+     "nom": "Gauche démocrate et républicaine",
+     "sigle": "GDR",
+     "membres": 16,
+     "pour": 0,
+     "contre": 9,
+     "abstention": 0
+    },
+    {
+     "nom": "Socialistes et apparentés",
+     "sigle": "SOC",
+     "membres": 29,
+     "pour": 0,
+     "contre": 14,
+     "abstention": 0
+    },
+    {
+     "nom": "Libertés et territoires",
+     "sigle": "LT",
+     "membres": 16,
+     "pour": 1,
+     "contre": 10,
+     "abstention": 0
+    },
+    {
+     "nom": "La République en Marche",
+     "sigle": "LREM",
+     "membres": 308,
+     "pour": 160,
+     "contre": 0,
+     "abstention": 3
+    },
+    {
+     "nom": "Mouvement démocrate et apparentés",
+     "sigle": "MODEM",
+     "membres": 46,
+     "pour": 22,
+     "contre": 0,
+     "abstention": 0
+    },
+    {
+     "nom": "UDI, Agir et indépendants",
+     "sigle": "UAI",
+     "membres": 28,
+     "pour": 0,
+     "contre": 7,
+     "abstention": 5
+    },
+    {
+     "nom": "Les Républicains",
+     "sigle": "LR",
+     "membres": 104,
+     "pour": 0,
+     "contre": 56,
+     "abstention": 0
+    },
+    {
+     "nom": "Députés non inscrits",
+     "sigle": "NI",
+     "membres": 12,
+     "pour": 0,
+     "contre": 6,
+     "abstention": 0
+    }
+   ],
+   "somme_ok": true,
+   "note": ""
+  }
+ ],
+ "remarques_votes": "Le même jour, la proposition de loi organique jumelle (scrutin n° 1432) est adoptée avec bien plus de votants : 565 votants, 347 pour, 204 contre, 14 abstentions. La loi ordinaire n'en réunit que 302.",
+ "sources": [
+  "https://www.assemblee-nationale.fr/dyn/15/comptes-rendus/seance/session-ordinaire-de-2018-2019/premiere-seance-du-mardi-20-novembre-2018-annexe.pdf",
+  "https://datan.fr/votes/legislature-15/vote_1432",
+  "https://datan.fr/votes/legislature-15/vote_998",
+  "https://datan.fr/votes/legislature-15/2018/07",
+  "https://datan.fr/votes/legislature-15/2018/10"
+ ],
+ "incertitudes": [
+  "Collecte incomplète : quota WebFetch de la session épuisé (100/h, partagé entre agents). Les champs null ou [] n'ont pas pu être sourcés.",
+  "Le scrutin n° 1431 est aussi le vote définitif. La 1re lecture (n° 998, 3 juillet 2018) n'a que 77 votants ; ceux de la nouvelle lecture (n° 1214, 9 octobre 2018) n'ont pas été lus.",
+  "Attribution du n° 2018-773 DC à la loi ordinaire et du n° 2018-774 DC à la loi organique : à confirmer.",
+  "De mémoire, à vérifier avant publication : Premier ministre Édouard Philippe, ministres de la Culture Françoise Nyssen puis Franck Riester ; référé contre les fausses informations en période électorale, transparence des plateformes, pouvoirs du CSA."
+ ]
+}

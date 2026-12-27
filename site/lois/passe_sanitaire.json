@@ -1,0 +1,181 @@
+{
+ "id": "passe_sanitaire",
+ "nom_court": "Passe sanitaire étendu",
+ "titre_officiel": "loi n° 2021-1040 du 5 août 2021 relative à la gestion de la crise sanitaire",
+ "promulgation": "2021-08-05",
+ "surnom": null,
+ "gouvernement": "Jean Castex, Premier ministre ; Olivier Véran, ministre des Solidarités et de la Santé",
+ "origine": "projet de loi du gouvernement (majorité LREM)",
+ "resume": "La loi étend le passe sanitaire (vaccination, test négatif ou rétablissement) à de nombreux lieux de la vie courante, dont les cafés, les restaurants et les transports de longue distance. Elle impose aussi la vaccination contre la covid-19 aux personnels de santé et du médico-social.",
+ "mesures": [
+  "Passe exigé dans les bars et restaurants (terrasses comprises), les transports publics de longue distance, les visites à l'hôpital et en Ehpad, et certains grands centres commerciaux sur décision du préfet",
+  "Passe étendu aux 12-17 ans à partir du 30 septembre 2021",
+  "Contrôle du passe confié aux exploitants, qui risquent la fermeture, puis un an de prison et 9 000 € d'amende en cas de récidive",
+  "Vaccination obligatoire des soignants, avec suspension sans salaire en cas de refus",
+  "Isolement obligatoire de dix jours des personnes positives, voté mais censuré par le Conseil constitutionnel"
+ ],
+ "libertes": [
+  "aller et venir",
+  "vie privée",
+  "données de santé",
+  "droit au travail",
+  "égalité et non-discrimination",
+  "réunion"
+ ],
+ "critiques": [
+  {
+   "qui": "Conseil constitutionnel",
+   "quoi": "Il a censuré l'isolement automatique des personnes positives, privation de liberté qui exige une décision individuelle, et la rupture anticipée des CDD et contrats d'intérim faute de passe.",
+   "url": "https://www.vie-publique.fr/loi/280798-loi-5-aout-2021-vaccination-obligatoire-pass-sanitaire-crise-covid-19"
+  },
+  {
+   "qui": "Défenseure des droits",
+   "quoi": "Dans son avis n° 21-11 du 20 juillet 2021, elle liste dix alertes : procédure accélérée, contrôles confiés à des acteurs privés, risques de discrimination pour les jeunes et les précaires.",
+   "url": "https://cms.law/en/fra/legal-updates/extension-du-pass-sanitaire-les-10-points-d-alerte-de-la-defenseure-des-droits"
+  },
+  {
+   "qui": "CNIL",
+   "quoi": "Sans contester le principe, elle alerte le 21 juillet 2021 sur la banalisation du passe et demande une mesure nécessaire, ciblée, limitée dans le temps et évaluée.",
+   "url": "https://cnil.fr/fr/les-mises-en-garde-de-la-cnil-sur-lextension-du-passe-sanitaire"
+  },
+  {
+   "qui": "Ligue des droits de l'Homme (LDH)",
+   "quoi": "Elle dénonce un « coup de force » et une atteinte sérieuse aux libertés individuelles, qui pèserait surtout sur les plus fragiles.",
+   "url": "https://www.ldh-france.org/wp-content/uploads/2021/07/CP-LDH-Passe-sanitaire-22-07-21-1.pdf"
+  }
+ ],
+ "defenseurs": [
+  {
+   "qui": "Groupes LREM et MoDem (Caroline Abadie, Jean-Louis Bourlanges)",
+   "quoi": "Ils soutiennent le texte comme un outil nécessaire pour contenir le variant Delta.",
+   "url": "https://lcp.fr/actualites/le-projet-de-loi-relatif-a-la-crise-sanitaire-definitivement-adopte-par-le-parlement"
+  }
+ ],
+ "conseil_constitutionnel": {
+  "decision": "n° 2021-824 DC du 5 août 2021",
+  "resultat": "censure partielle",
+  "detail": "Censure de l'isolement obligatoire de dix jours et de la rupture anticipée des CDD et contrats d'intérim ; réserves d'interprétation, notamment des contrôles du passe sans discrimination.",
+  "url": "https://www.vie-publique.fr/loi/280798-loi-5-aout-2021-vaccination-obligatoire-pass-sanitaire-crise-covid-19"
+ },
+ "aujourdhui": "Le passe n'est plus appliqué : remplacé par le passe vaccinal dans la plupart des lieux le 24 janvier 2022, il est resté exigé dans les établissements de santé et les Ehpad après le 14 mars 2022, puis le régime qui le permettait a été abrogé au 1er août 2022 par la loi du 30 juillet 2022. L'obligation vaccinale des soignants (article 12) est suspendue depuis le décret n° 2023-368 du 13 mai 2023, sans être abrogée par ce décret.",
+ "senat": "Conclusions de la CMP adoptées le 25 juillet 2021 : 195 pour, 129 contre (341 votants, scrutin n° 170)",
+ "scrutins": [
+  {
+   "role": "principal",
+   "numero": 3949,
+   "legislature": 15,
+   "date": "2021-07-25",
+   "objet": "Ensemble du projet de loi relatif à la gestion de la crise sanitaire (texte de la commission mixte paritaire)",
+   "lecture": "CMP",
+   "url": "https://datan.fr/votes/legislature-15/vote_3949",
+   "votants": 230,
+   "pour": 156,
+   "contre": 60,
+   "abstention": 14,
+   "groupes": [
+    {
+     "nom": "La France insoumise",
+     "sigle": "FI",
+     "membres": 17,
+     "pour": 0,
+     "contre": 11,
+     "abstention": 0
+    },
+    {
+     "nom": "Gauche démocrate et républicaine",
+     "sigle": "GDR",
+     "membres": 16,
+     "pour": 0,
+     "contre": 11,
+     "abstention": 0
+    },
+    {
+     "nom": "Socialistes et apparentés",
+     "sigle": "SOC",
+     "membres": 29,
+     "pour": 0,
+     "contre": 4,
+     "abstention": 1
+    },
+    {
+     "nom": "Libertés et Territoires",
+     "sigle": "LT",
+     "membres": 17,
+     "pour": 0,
+     "contre": 3,
+     "abstention": 1
+    },
+    {
+     "nom": "La République en Marche",
+     "sigle": "LREM",
+     "membres": 270,
+     "pour": 100,
+     "contre": 0,
+     "abstention": 0
+    },
+    {
+     "nom": "Mouvement démocrate (MoDem) et démocrates apparentés",
+     "sigle": "DEM",
+     "membres": 58,
+     "pour": 35,
+     "contre": 1,
+     "abstention": 1
+    },
+    {
+     "nom": "Agir ensemble",
+     "sigle": "AE",
+     "membres": 22,
+     "pour": 9,
+     "contre": 0,
+     "abstention": 0
+    },
+    {
+     "nom": "UDI et Indépendants",
+     "sigle": "UDI",
+     "membres": 19,
+     "pour": 6,
+     "contre": 3,
+     "abstention": 5
+    },
+    {
+     "nom": "Les Républicains",
+     "sigle": "LR",
+     "membres": 105,
+     "pour": 6,
+     "contre": 17,
+     "abstention": 5
+    },
+    {
+     "nom": "Non inscrits",
+     "sigle": "NI",
+     "membres": 22,
+     "pour": 0,
+     "contre": 10,
+     "abstention": 1
+    }
+   ],
+   "somme_ok": true,
+   "note": "Ce scrutin est à la fois celui qui a réuni le plus de votants et le vote définitif. Votes lus sur Datan, non-inscrits comptés à partir de la liste nominative de la même page. La page officielle du scrutin n'a pas pu être lue. Datan ne donne pas les effectifs : ils viennent de l'annexe officielle de la séance du 23 juillet 2021."
+  }
+ ],
+ "remarques_votes": "La droite s'est divisée : LR a voté surtout contre (17 contre, 6 pour, 5 abstentions) et l'UDI s'est partagée (6 pour, 3 contre, 5 abstentions). Seuls 230 députés ont pris part au vote, un dimanche soir de juillet.",
+ "sources": [
+  "https://www.vie-publique.fr/loi/280798-loi-5-aout-2021-vaccination-obligatoire-pass-sanitaire-crise-covid-19",
+  "https://lcp.fr/actualites/le-projet-de-loi-relatif-a-la-crise-sanitaire-definitivement-adopte-par-le-parlement",
+  "https://datan.fr/votes/legislature-15/vote_3949",
+  "https://www.assemblee-nationale.fr/dyn/15/comptes-rendus/seance/session-extraordinaire-de-2020-2021/seance-du-dimanche-25-juillet-2021-annexe.pdf",
+  "https://www.senat.fr/cra/s20210725/s20210725.pdf",
+  "https://cms.law/en/fra/legal-updates/extension-du-pass-sanitaire-les-10-points-d-alerte-de-la-defenseure-des-droits",
+  "https://cnil.fr/fr/les-mises-en-garde-de-la-cnil-sur-lextension-du-passe-sanitaire",
+  "https://www.ldh-france.org/wp-content/uploads/2021/07/CP-LDH-Passe-sanitaire-22-07-21-1.pdf",
+  "https://www.vie-publique.fr/loi/285591-projet-de-loi-2022-passe-sanitaire-aux-frontieres-covid-19",
+  "https://www.vie-publique.fr/en-bref/283412-covid-19-suspension-du-passe-vaccinal-partir-du-14-mars-2022",
+  "https://www.banquedesterritoires.fr/retour-des-personnels-non-vaccines-le-decret-est-paru"
+ ],
+ "incertitudes": [
+  "Page officielle du scrutin n° 3949 non lue (accès limité) : votes issus de Datan, totaux concordants avec LCP.",
+  "Effectifs des groupes au 23 juillet 2021, et non au 25 juillet.",
+  "Première lecture (vote de la nuit du 22 au 23 juillet 2021) non reprise : elle n'est ni le vote définitif ni, d'après les totaux de presse, celui qui a réuni le plus de votants ; ses chiffres n'ont pas été vérifiés.",
+  "Aucune abrogation ultérieure de l'obligation vaccinale des soignants n'a été recherchée au-delà du décret de 2023."
+ ]
+}
