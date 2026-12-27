@@ -25,7 +25,7 @@ Le script écrit la page `site/public/index.html`, à ouvrir dans un navigateur,
 
 - `site/` : code, textes et votes du site
 - `donnees/` : données des 40 lois en JSON, générées par `site/build.py`
-- `maquette/` : prochaine version du design
+- `maquette/` : design du site, sur ordinateur et sur téléphone ; `site/build.py` en tire la page
 - `archive/` : page d'origine du 23 décembre 2026
 - `CLAUDE.md` : décisions de design, règles de contenu et suite prévue
 

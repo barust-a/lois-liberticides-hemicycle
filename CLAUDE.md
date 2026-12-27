@@ -17,6 +17,8 @@ Site qui montre, loi par loi, le vote de l'Assemblée nationale siège par sièg
 
 La maquette sur le canevas fait foi : `maquette/` en est une copie du 27 décembre 2026. La relire sur le canevas avant de la modifier.
 
+Le site est construit à partir de cette copie : `build.py` prend la mise en page et le code de `maquette/Main.dc.html` et n'en remplace que les données. Pour reporter un changement de design, recopier les fichiers du canevas dans `maquette/`, puis lancer `python3 site/build.py`. `MobileListe` et `MobileFiche` ne sont que des aperçus de `Main` en largeur de téléphone (moins de 700 px).
+
 ## Les deux listes
 
 - **Liberticides** : 20 lois classées, notées sur 20 (cinq critères de 0 à 4, poids réglables).
@@ -31,7 +33,9 @@ Les fichiers de `donnees/` et `site/public/index.html` sont générés : ne pas 
 - `edito.py` : textes et notes des liberticides ; il l'emporte sur `lois/<id>.json`, qui contient les votes et les faits.
 - `controverses.py` : textes des controversées ; leurs votes sont dans `votes_controverses.txt`, une ligne par scrutin.
 - `_partis.json` : dirigeants des partis et présidents de groupe ; `rn15.json` : votes des députés RN non inscrits (15e législature).
-- `template.html` : mise en page et code de la page.
+- `template.html` : squelette de la page (titre, description).
+- `moteur.js` : affiche la maquette sans l'outil de design. Il ne connaît que `sc-for`, `sc-if`, `{{chemin}}`, `ref` et les événements `on…`.
+- `site.js` : ce que le site ajoute à la maquette, une adresse par loi (`#id-de-la-loi`), `#controversees` et le bouton retour du téléphone.
 
 `build.py` s'arrête si la somme des groupes ne correspond pas au total officiel d'un scrutin. Il ne reporte rien dans `maquette/`.
 
@@ -58,5 +62,4 @@ Code sous MIT (`LICENSE`), textes et données sous CC BY 4.0 (détail dans `READ
 
 ## À faire
 
-1. Reporter la maquette sur le site en ligne.
-2. Vérifier l'état d'urgence sanitaire (scrutin n° 2740) : les groupes totalisent 578 députés au lieu de 577 au maximum.
+1. Vérifier l'état d'urgence sanitaire (scrutin n° 2740) : les groupes totalisent 578 députés au lieu de 577 au maximum.

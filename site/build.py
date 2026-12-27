@@ -1,9 +1,12 @@
 """Construit public/index.html et ../donnees/*.json à partir des sources de ce dossier.
 
 Lancer : python3 site/build.py
+La mise en page et son code viennent de ../maquette/Main.dc.html, dont seules les données sont remplacées.
 S'arrête si, pour un scrutin, la somme des groupes diffère du total officiel.
 """
 import json
+import re
+from html.parser import HTMLParser
 from pathlib import Path
 from edito import E
 from controverses import C
@@ -19,7 +22,6 @@ def at(lst,d):
 FAM={'LFI':'LFI','FI':'LFI','LFI-NFP':'LFI','GDR':'PCF','ECO':'ECO','ECOS':'ECO','NG':'PS','SOC':'PS','LREM':'REN','LaREM':'REN','RE':'REN','EPR':'REN','MODEM':'MODEM','MoDem':'MODEM','DEM':'MODEM','HOR':'HOR','CONS':'UDI','UAI':'UDI','UDI':'UDI','UDI-I':'UDI','AE':'AGIR','AGIR':'AGIR','LR':'LR','DR':'LR','UDR':'UDR','RN':'RN','LT':'LT','LIOT':'LT','NI':'NI','EDS':'EDS'}
 KEYS={'LFI':['LFI'],'PCF':['PCF'],'ECO':['EELV'],'PS':['PS'],'REN':['LREM'],'MODEM':['MODEM'],'HOR':['HORIZONS'],'LR':['LR'],'UDR':['UDR'],'RN':['RN'],'AGIR':['AGIR']}
 G15={'LFI':'FI','PCF':'GDR','REN':'LAREM','LR':'LR','AGIR':'AGIR-E'}
-def cap(s): return s[0].upper()+s[1:]
 def leaders(fam,sigle,leg,d):
     ks=KEYS.get(fam,[])
     if fam=='UDI': ks=['UDI'] if sigle.startswith('UDI') else (['UDI','AGIR'] if d>='2017-11-26' else ['UDI'])
@@ -106,9 +108,35 @@ for k,lab in [('LFI','La France insoumise'),('PCF','Parti communiste'),('EELV','
     if k=='LFI': x=[dict(nom='Jean-Luc Mélenchon',titre='chef de file, sans titre officiel',de='2016-02-10',a=None)]+[l for l in x if 'fait' not in l['titre']]
     if k=='UDR': x=[dict(nom='Éric Ciotti',titre='président',de='2024-08-31',a=None)]
     partis.append(dict(nom=lab,d=x))
-data=json.dumps(dict(lois=laws,partis=partis),ensure_ascii=False,separators=(',',':')).replace('</','<\\/')
-t=(ICI/'template.html').read_text(encoding='utf-8')
-out=t.replace('/*DATA*/null',data); assert out!=t
+class Modele(HTMLParser):
+    """Transforme le HTML de la maquette en arbre pour moteur.js (HTMLParser met les noms en minuscules)."""
+    def __init__(self):
+        super().__init__(); self.pile=[dict(b='',a={},c=[])]
+    def handle_starttag(self,b,attrs):
+        n=dict(b=b,a={'viewBox' if k=='viewbox' else k:v or '' for k,v in attrs if not k.startswith('hint-')},c=[])
+        self.pile[-1]['c'].append(n)
+        if b not in('input','br','img'): self.pile.append(n)
+    def handle_endtag(self,b):
+        n=self.pile.pop(); assert n['b']==b,(n['b'],b,self.getpos())
+    def handle_data(self,s):
+        if s.strip() or '\n' not in s: self.pile[-1]['c'].append(s)
+def modele(html):
+    m=Modele(); m.feed(html); m.close(); assert len(m.pile)==1,m.pile[-1]['b']
+    return m.pile[0]['c']
+def js(x): return json.dumps(x,ensure_ascii=False,separators=(',',':')).replace('</','<\\/')
+def entre(t,debut,fin):
+    a=t.index(debut)+len(debut); return t[a:t.index(fin,a)]
+def lire_texte(chemin): return (ICI/chemin).read_text(encoding='utf-8')
+maquette=lire_texte('../maquette/Main.dc.html')
+corps=entre(maquette,'<x-dc>','</x-dc>'); tete=entre(corps,'<helmet>','</helmet>')
+corps=corps.replace('<helmet>'+tete+'</helmet>','')
+code=re.search(r'<script type="text/x-dc"[^>]*>(.*?)</script>',maquette,re.S)[1]
+avant,apres=code.split('/*DATA*/'); _,fin=json.JSONDecoder().raw_decode(apres)
+code=avant+js(dict(lois=laws,partis=partis))+apres[fin:]
+out=lire_texte('template.html')
+for marque,contenu in {'<!--TETE-->':tete.strip(),'/*MOTEUR*/':lire_texte('moteur.js')+'const MODELE = '+js(modele(corps))+';','/*MAQUETTE*/':code.strip(),'/*SITE*/':lire_texte('site.js').strip()}.items():
+    assert out.count(marque)==1,marque
+    out=out.replace(marque,contenu)
 (ICI/'public').mkdir(exist_ok=True)
 (ICI/'public/index.html').write_text(out,encoding='utf-8')
 def ecrire(nom,contenu): (DONNEES/nom).write_text(json.dumps(contenu,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
