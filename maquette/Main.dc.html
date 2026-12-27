@@ -348,7 +348,13 @@ button,input{font:inherit;color:inherit}button{cursor:pointer}button:disabled{op
 </sc-for>
 </div>
 </div>
-<p aria-live="polite" style="margin: 0; background: #F0F4FC; border-radius: 18px; padding: 12px 18px; min-height: 48px; box-sizing: border-box; font-size: 15px">{{seatText}}</p>
+<div aria-live="polite" style="background: #F0F4FC; border-radius: 18px; padding: 14px 18px; min-height: 128px; box-sizing: border-box; display: flex; flex-direction: column; gap: 8px; font-size: 15px; line-height: 1.35">
+<span style="font-weight: 700; font-size: 17px">{{seat.t}}</span>
+<div style="display: flex; flex-wrap: wrap; gap: 6px">
+<sc-for list="{{seat.c}}" as="c" hint-placeholder-count="3"><span style="background: {{c.bg}}; box-shadow: inset 0 0 0 1.5px {{c.bd}}; color: #1F2A44; border-radius: 16px; padding: 5px 13px; font-weight: 500"><span style="font-weight: 700">{{c.n}}</span> {{c.t}}</span></sc-for>
+</div>
+<sc-if value="{{seat.d}}" hint-placeholder-val="{{ true }}"><span style="color: #4B5773">{{seat.d}}</span></sc-if>
+</div>
 <div style="display: flex; flex-direction: column; gap: 6px">
 <h3 style="margin: 0; font-size: 19px; font-weight: 700">Groupes, partis et dirigeants au {{voteDate}}</h3>
 <div style="display: flex; flex-direction: column">
@@ -706,6 +712,14 @@ class Component extends DCLogic {
       s.approx ? "L'effectif des groupes est celui du scrutin le plus proche dans le temps, les absents sont donc approchés." : ''
     ].filter(Boolean).join(' ');
 
+    /* encadré du survol : mêmes couleurs que les sièges */
+    const chip = (k, n, t) => ({ n, t, bg: ['#82A8F0', '#F2969E', '#FFFFFF', '#AEBAD2'][k], bd: ['#82A8F0', '#F2969E', '#5F6E93', '#AEBAD2'][k] });
+    const lab = (k, n) => ce ? (k === 1 ? 'pour la censure' : 'sans voter la censure') : ['pour', 'contre', n > 1 ? 'abstentions' : 'abstention', n > 1 ? 'absents' : 'absent'][k];
+    const chips = v => [0, 1, 2, 3].filter(k => v[k]).map(k => chip(k, v[k], lab(k, v[k])));
+    const seat = G ? { t: fr(G.nom), c: chips(G.v), d: G.l.map(x => x.nom + ' (' + x.parti + ')').join(', ') }
+      : hk !== null ? { t: ce ? (hk === 1 ? 'Pour la censure' : "N'ont pas voté la censure") : PN[hk], c: s.groupes.filter(g => g.v[hk]).sort((a, b) => b.v[hk] - a.v[hk]).map(g => chip(hk, g.v[hk], sh(g, s))), d: S[hk] ? '' : 'Personne.' }
+      : { t: "Toute l'Assemblée", c: chips(S), d: 'Survole un siège ou un groupe pour le repérer. Clique sur un total pour isoler ces voix.' };
+
     /* tableau */
     const stat = (f, k, sans) => { const a = rk.filter(x => !sans || !cens(x)).map(x => pv(x, f)).filter(x => x !== null); return [a.filter(x => x === k).length, a.length]; };
     const [rp] = stat('REN', 0, 1), [lc] = stat('LFI', 1), [np, nt] = stat('RN', 0, 1), [dp] = stat('LR', 0, 1);
@@ -762,7 +776,7 @@ class Component extends DCLogic {
       b0: dots(st, 0, () => true), b1: dots(st, 1, () => true), b2: dots(st, 2, () => true), b3: dots(st, 3, () => true),
       h0: dots(st, 0, active ? keep : none), h1: dots(st, 1, active ? keep : none), h2: dots(st, 2, active ? keep : none), h3: dots(st, 3, active ? keep : none),
       midN: ce ? S[1] : nv, midT: ce ? 'voix pour la censure, 287 requises' : 'députés ont voté', glabels,
-      seatText: G ? G.nom + '\u00a0: ' + cnt(G.v, ce) + '.' + (G.l[0] ? ' ' + G.l.map(x => x.nom + ' (' + x.parti + ')').join(', ') + '.' : '') : hk !== null ? up(ce ? (hk === 1 ? 'pour la censure' : "n'ont pas voté la censure") : PN[hk].toLowerCase()) + '\u00a0: ' + (s.groupes.filter(g => g.v[hk]).sort((a, b) => b.v[hk] - a.v[hk]).map(g => sh(g, s) + ' ' + g.v[hk]).join(', ') || 'personne') + '.' : 'Survole un siège ou un groupe pour le repérer. Clique sur un total pour isoler ces voix.',
+      seat,
       groups: s.groupes.map((g, gi) => ({
         court: sh(g, s), pt: ce && maj(g.v, ce) === 1 ? 'Censure' : ce ? 'Non votée' : CS[maj(g.v, ce)].t === '–' ? 'Pas de vote' : CS[maj(g.v, ce)].t, ps: CS[ce && maj(g.v, ce) === 3 ? 4 : maj(g.v, ce)].s + ';text-align:center;white-space:nowrap;flex:none;',
         ml: [...g.l.map(x => x.nom + ' (' + x.parti + ')'), ...(g.f === 'NI' && s.rn ? ['dont députés RN (FN)\u00a0: ' + (cnt([...s.rn, 0], ce) || 'aucun vote exprimé')] : [])].join(', '),
