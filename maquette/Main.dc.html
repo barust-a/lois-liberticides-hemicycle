@@ -126,9 +126,8 @@ details[open] .chev{transform:rotate(180deg)}
 <button type="button" onClick="{{t.pick}}" aria-pressed="{{t.on}}" style="min-height: 64px; display: grid; grid-template-columns: 16px minmax(0, 1fr); gap: 0 9px; align-items: center; text-align: left; border: 2px solid {{t.mbd}}; border-radius: 18px; padding: 7px 8px 8px 12px; background: {{t.mbg}}; line-height: 1.2"><span aria-hidden="true" style="width: 16px; height: 16px; box-sizing: border-box; border-radius: 50%; background: {{t.mdot}}; border: {{t.mring}}"></span><span style="font-family: 'Bricolage Grotesque', 'Trebuchet MS', sans-serif; font-weight: 700; font-size: 24px">{{t.n}}</span><span style="grid-column: 2; font-size: 14px; font-weight: 500">{{t.m}}</span></button>
 </sc-for>
 </div>
-<p aria-live="polite" style="margin: 0; font-size: 15px; color: #3D4966">{{mSeat}}</p>
 <div style="display: flex; flex-direction: column; gap: 6px">
-<svg viewBox="52 56 796 406" role="img" aria-label="{{hemiLabel}}" style="display: block; width: 100%; height: auto">
+<svg viewBox="52 56 796 406" role="img" aria-label="{{hemiLabel}}" onClick="{{onSeatM}}" style="display: block; width: 100%; height: auto; cursor: pointer; -webkit-tap-highlight-color: transparent">
 <g opacity="{{baseO}}">
 <path d="{{b3}}" fill="#C9D1E1"></path>
 <path d="{{b2}}" fill="#FFFFFF" stroke="#5F6E93" stroke-width="3"></path>
@@ -143,7 +142,14 @@ details[open] .chev{transform:rotate(180deg)}
 <text x="450" y="450" text-anchor="middle" font-size="31" fill="#55617D">{{mMid}}</text>
 </svg>
 <div style="display: flex; justify-content: space-between; font-size: 14px; font-weight: 600; color: #3D4966"><span>Gauche</span><span>Droite</span></div>
-<p style="margin: 4px 0 0; font-size: 14px; color: #55617D; text-wrap: pretty">La couleur dit le vote. La place dit où siège le groupe, de la gauche à la droite de l'Assemblée.</p>
+<div aria-live="polite" style="scroll-margin: 16px; margin-top: 6px; background: #F0F4FC; border-radius: 18px; padding: 14px 16px; min-height: {{seatH}}; box-sizing: border-box; display: flex; flex-direction: column; gap: 9px; font-size: 15px; line-height: 1.35">
+<span style="font-weight: 700; font-size: 17px; line-height: 1.25">{{seat.t}}</span>
+<div style="display: flex; flex-wrap: wrap; gap: 6px">
+<sc-for list="{{seat.c}}" as="c" hint-placeholder-count="3"><span style="background: {{c.mbg}}; box-shadow: inset 0 0 0 1.5px {{c.mbd}}; color: {{c.mfg}}; border-radius: 16px; padding: 5px 12px; font-weight: 500"><span style="font-weight: 700">{{c.n}}</span> {{c.t}}</span></sc-for>
+</div>
+<sc-if value="{{seat.m}}" hint-placeholder-val="{{ true }}"><span style="color: #4B5773">{{seat.m}}</span></sc-if>
+</div>
+<p style="margin: 6px 0 0; font-size: 14px; color: #55617D; text-wrap: pretty">La couleur dit le vote. La place dit où siège le groupe, de la gauche à la droite de l'Assemblée.</p>
 </div>
 </div>
 <sc-if value="{{L.remarque}}" hint-placeholder-val="{{ true }}"><p style="margin: 0; background: #E3ECFB; border-radius: 22px; padding: 16px 18px; font-size: 15px"><strong>À retenir.</strong> {{L.remarque}}</p></sc-if>
@@ -669,6 +675,17 @@ class Component extends DCLogic {
     const g = best ? best.g : null;
     if (g !== this.state.g) this.setState({ g });
   };
+  /* téléphone : toucher un groupe l'isole, le toucher encore ou toucher à côté remet tout */
+  onSeatM = e => {
+    const b = e.currentTarget.getBoundingClientRect();
+    const x = (e.clientX - b.left) / b.width * 796 + 52, y = (e.clientY - b.top) / b.height * 406 + 56;
+    let best = null, m = 1600;
+    seatsOf(this.law().scrutins[this.state.vi]).o.forEach(q => { const d = (q.x - x) ** 2 + (q.y - y) ** 2; if (d < m) { m = d; best = q; } });
+    const g = best && best.g !== this.state.g ? best.g : null, box = e.currentTarget.ownerDocument.querySelector('[aria-live]');
+    this.setState({ g, k: null });
+    /* l'encadré est sous l'hémicycle : le faire monter s'il dépasse de l'écran */
+    if (g !== null && box) setTimeout(() => box.scrollIntoView({ block: 'nearest', behavior: 'smooth' }), 60);
+  };
   offSeat = () => { if (this.state.g !== null) this.setState({ g: null }); };
   law() { return D.lois.find(l => l.id === this.state.cur) || (this.state.set === 'c' ? LC : rank(this.state.W))[0]; }
 
@@ -723,12 +740,13 @@ class Component extends DCLogic {
     ].filter(Boolean).join(' ');
 
     /* encadré du survol : mêmes couleurs que les sièges */
-    const chip = (k, n, t) => ({ n, t, bg: ['#82A8F0', '#F2969E', '#FFFFFF', '#AEBAD2'][k], bd: ['#82A8F0', '#F2969E', '#5F6E93', '#AEBAD2'][k] });
+    const chip = (k, n, t) => ({ n, t, bg: ['#82A8F0', '#F2969E', '#FFFFFF', '#AEBAD2'][k], bd: ['#82A8F0', '#F2969E', '#5F6E93', '#AEBAD2'][k], mbg: [VERT, ORANGE, '#FFFFFF', '#DCE3EF'][k], mbd: [VERT, ORANGE, '#5F6E93', '#DCE3EF'][k], mfg: k === 0 ? '#FFFFFF' : NUIT });
     const lab = (k, n) => ce ? (k === 1 ? 'pour la censure' : 'sans voter la censure') : ['pour', 'contre', n > 1 ? 'abstentions' : 'abstention', n > 1 ? 'absents' : 'absent'][k];
     const chips = v => [0, 1, 2, 3].filter(k => v[k]).map(k => chip(k, v[k], lab(k, v[k])));
     const seat = G ? { t: fr(G.nom), c: chips(G.v), d: G.l.map(x => x.nom + ' (' + x.parti + ')').join(', ') }
       : hk !== null ? { t: ce ? (hk === 1 ? 'Pour la censure' : "N'ont pas voté la censure") : PN[hk], c: s.groupes.filter(g => g.v[hk]).sort((a, b) => b.v[hk] - a.v[hk]).map(g => chip(hk, g.v[hk], sh(g, s))), d: S[hk] ? '' : 'Personne.' }
       : { t: "Toute l'Assemblée", c: chips(S), d: 'Survole un siège ou un groupe pour le repérer. Clique sur un total pour isoler ces voix.' };
+    seat.m = G || hk !== null ? seat.d : (ce ? "Voter la censure, c'était s'opposer à la réforme. " : '') + 'Touche un groupe dans l\'hémicycle, ou un total au-dessus.';
 
     /* téléphone : les groupes rangés par vote, dans l'ordre des sièges */
     const scrNom = (x, i) => ce ? (i ? 'Motion du RN' : 'Motion transpartisane') : LEC[x.lecture] || x.lecture;
@@ -753,7 +771,7 @@ class Component extends DCLogic {
     const tabs = [['vote', 'Le vote', 'Vote'], ['loi', 'Ce que fait la loi', 'La loi'], ['debat', 'Critiques et réponses', 'Débat'], ['note', 'La note', 'Note']].filter(x => !co || x[0] !== 'note').map(([id, t, m]) => ({ t, m, on: tab === id, bg: tab === id ? '#2F55A4' : 'transparent', fg: tab === id ? '#FFFFFF' : '#1F2A44', mbg: tab === id ? NUIT : 'transparent', mfg: tab === id ? '#FFFFFF' : NUIT, pick: () => this.setState({ tab: id }) }));
 
     return {
-      ficheRef: this.ficheRef, onSeat: this.onSeat, offSeat: this.offSeat,
+      ficheRef: this.ficheRef, onSeat: this.onSeat, onSeatM: this.onSeatM, offSeat: this.offSeat,
       years, nCens, isL: !co, isCo: co,
       sets: [['l', '20 lois liberticides', 'Classées et notées sur 20', 'Liberticides'], ['c', '20 lois controversées', 'Rangées par date, sans note', 'Controversées']].map(([v, t, d, m]) => { const on = set === v, c = v === 'c'; return { t, d, m, mbg: on ? NUIT : 'transparent', mfg: on ? '#FFFFFF' : NUIT, on, bg: on ? (c ? '#CFE0FC' : '#FCD9DC') : '#FFFFFF', bd: on ? (c ? '#4A74C9' : '#C4505D') : '#DCE5F5', ring: on ? (c ? '#2F55A4' : '#B23A48') : '#8E9BBA', dot: on ? (c ? '#2F55A4' : '#B23A48') : '#FFFFFF', pick: () => this.pickSet(v) }; }),
       T: co ? {
@@ -769,9 +787,8 @@ class Component extends DCLogic {
       },
       q, onQ: e => setQ(e.target.value), noList: !list.length, hasList: !!list.length, list,
       H: co ? { w: '42px', pl: '8px', r: 'Année', loi: 'son thème et la répartition des voix', val: 'Voix contre', sous: 'en % des votants' } : { w: '', pl: '14px', r: '', loi: 'et la répartition des voix', val: sort === 'contre' ? 'Voix contre' : 'Gravité', sous: sort === 'contre' ? 'en % des votants, puis date du vote' : 'note sur 20, puis date du vote' },
-      mob, desk: !mob, mListe: vue === 'liste', mFiche: vue === 'fiche', mBack: this.liste, mTabN: co ? 3 : 4, mChoix: l.scrutins.length > 1, mRes: ce ? 'Censure rejetée' : S[0] > S[1] ? 'Texte adopté' : 'Texte rejeté', mQuand: scrNom(s, vi) + ', ' + dt(s.date), mCamps,
+      mob, desk: !mob, mListe: vue === 'liste', mFiche: vue === 'fiche', mBack: this.liste, mTabN: co ? 3 : 4, mChoix: l.scrutins.length > 1, mRes: ce ? 'Censure rejetée' : S[0] > S[1] ? 'Texte adopté' : 'Texte rejeté', mQuand: scrNom(s, vi) + ', ' + dt(s.date), mCamps, seatH: '176px',
       mCount: list.length + (list.length > 1 ? ' lois' : ' loi'), mNext: !near(1).off, mMid: ce ? 'voix pour la censure' : 'députés ont voté',
-      mSeat: hk !== null ? up(ce ? (hk === 1 ? 'pour la censure' : "n'ont pas voté la censure") : PN[hk].toLowerCase()) + '\u00a0: ' + (s.groupes.filter(g => g.v[hk]).sort((a, b) => b.v[hk] - a.v[hk]).map(g => sh(g, s) + ' ' + g.v[hk]).join(', ') || 'personne') + '.' : ce ? "Voter la censure, c'était s'opposer à la réforme." : "Touche un total pour voir ces voix dans l'hémicycle.",
       mQuick: ['', ...(co ? ['agriculture', 'travail', 'éducation', 'logement', 'climat'] : ['vie privée', 'manifestation', 'expression', 'aller et venir', 'asile'])].map(t => ({ t: t || 'Toutes', on: q === t, bg: choix(q === t).mbg, fg: choix(q === t).mfg, bd: choix(q === t).mbd, pick: () => setQ(t) })),
       quick: (co ? ['agriculture', 'travail', 'éducation', 'logement', 'climat'] : ['vie privée', 'manifestation', 'expression', 'aller et venir', 'asile']).map(t => ({ t, ...pill(q === t), pick: () => setQ(q === t ? '' : t) })),
       sorts: (co ? [['date', 'Plus anciennes'], ['contre', 'Vote serré']] : [['date', 'Date'], ['contre', 'Contestées']]).map(([id, t]) => ({ t, ...pill(sort === id), pick: () => this.setState({ sort: sort === id ? 'rang' : id }) })),
@@ -792,7 +809,7 @@ class Component extends DCLogic {
         alertes: (l.alertes || []).join(', ')
       },
       scr: l.scrutins.map((x, i) => ({ t: scrNom(x, i), d: dt(x.date), ...pill(i === vi), ...choix(i === vi), pick: () => this.setState({ vi: i, g: null, k: null }) })),
-      totals: TT.map(([k, t]) => ({ n: S[k], t, on: hk === k, bg: TB[k], bd: hk === k ? TS[k] : TD[k], mbg: ['#DDF0E6', '#FDEBD8', '#FFFFFF', '#EEF1F8'][k], mbd: hk === k ? NUIT : ['#DDF0E6', '#FDEBD8', '#C5CEE1', '#EEF1F8'][k], m: ce ? (k === 1 ? 'pour la censure' : 'sans la voter') : t, mdot: [VERT, ORANGE, '#FFFFFF', '#C9D1E1'][k], mring: k === 2 ? '2px solid #5F6E93' : '0 solid transparent', pick: () => this.setState({ k: hk === k ? null : k }) })),
+      totals: TT.map(([k, t]) => ({ n: S[k], t, on: hk === k, bg: TB[k], bd: hk === k ? TS[k] : TD[k], mbg: ['#DDF0E6', '#FDEBD8', '#FFFFFF', '#EEF1F8'][k], mbd: hk === k ? NUIT : ['#DDF0E6', '#FDEBD8', '#C5CEE1', '#EEF1F8'][k], m: ce ? (k === 1 ? 'pour la censure' : 'sans la voter') : t, mdot: [VERT, ORANGE, '#FFFFFF', '#C9D1E1'][k], mring: k === 2 ? '2px solid #5F6E93' : '0 solid transparent', pick: () => this.setState({ k: hk === k ? null : k, g: null }) })),
       hemiLabel: 'Hémicycle\u00a0: ' + (ce ? S[1] + ' voix pour la censure' : S[0] + ' pour, ' + S[1] + ' contre, ' + S[2] + ' abstentions, ' + S[3] + ' absents'),
       baseO: active ? .22 : 1,
       b0: dots(st, 0, () => true), b1: dots(st, 1, () => true), b2: dots(st, 2, () => true), b3: dots(st, 3, () => true),
