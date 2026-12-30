@@ -290,13 +290,13 @@ details[open] .chev{transform:rotate(180deg)}
 <button type="button" class="hv" onClick="{{l.open}}" aria-current="{{l.on}}" style="display: grid; grid-template-columns: {{l.w}} minmax(0, 1fr) auto; gap: 10px; align-items: center; text-align: left; border: 0; border-radius: 18px; padding: 9px 12px 9px {{l.pl}}; min-height: 58px; background-color: {{l.bg}}">
 <sc-if value="{{l.r}}" hint-placeholder-val="{{ false }}"><span style="font-family: 'Bricolage Grotesque', 'Trebuchet MS', sans-serif; font-weight: 700; font-size: 16px; text-align: center">{{l.r}}</span></sc-if>
 <span style="display: flex; flex-direction: column; gap: 5px; min-width: 0"><span style="font-weight: 600; font-size: 15px; line-height: 1.25">{{l.court}}</span><sc-if value="{{l.theme}}" hint-placeholder-val="{{ false }}"><span style="font-size: 13px; line-height: 1.2; color: #55617D; margin-top: -3px">{{l.theme}}</span></sc-if>
-<span aria-hidden="true" style="display: flex; height: 6px; max-width: 170px; border-radius: 3px; overflow: hidden"><span style="flex: {{l.c}} 0 0; background: #F2969E; box-shadow: inset -2px 0 0 #FFFFFF"></span><span style="flex: {{l.a}} 0 0; background: #CBD4E6; box-shadow: inset -2px 0 0 #FFFFFF"></span><span style="flex: {{l.p}} 0 0; background: #82A8F0; box-shadow: inset -2px 0 0 #FFFFFF"></span></span></span>
+<span aria-hidden="true" style="display: flex; height: 10px; margin-top: 2px; border-radius: 5px; overflow: hidden"><sc-for list="{{l.mb}}" as="b" hint-placeholder-count="3"><span style="flex: {{b.n}} 0 0; background: {{b.c}}; box-shadow: {{b.o}}"></span></sc-for></span></span>
 <span style="display: flex; flex-direction: column; align-items: flex-end; line-height: 1.25"><span style="font-weight: 700; font-variant-numeric: tabular-nums">{{l.val}}</span><span style="font-size: 13px; color: #55617D">{{l.when}}</span></span>
 </button>
 </sc-for>
 <sc-if value="{{noList}}" hint-placeholder-val="{{ false }}"><p style="margin: 0; padding: 18px">Aucune loi ne correspond. Essaie un autre mot, par exemple « {{T.ex}} ».</p></sc-if>
 </div>
-<p style="margin: 0; font-size: 14px; color: #55617D">La petite barre montre les voix : contre en rose, abstention en gris, pour en bleu.</p>
+<p style="margin: 0; font-size: 14px; color: #55617D">La petite barre est l'hémicycle déplié, de la gauche à la droite : contre en rose, abstention en blanc, pour en bleu, absents en gris.</p>
 </div>
 
 <article id="fiche" ref="{{ficheRef}}" class="pad" style="flex: 999 1 560px; min-width: 0; box-sizing: border-box; background: #FFFFFF; border-radius: 32px; padding: 32px; display: flex; flex-direction: column; gap: 24px">
@@ -635,7 +635,7 @@ const seatsOf = s => {
   return (seatCache[s.n] = { o, spans, d: Math.min((R1 - R0) / (ROWS - 1) * .42, Math.PI * R1 / c[ROWS - 1] * .42) });
 };
 const dots = (st, k, keep) => st.o.filter(q => q.k === k && keep(q)).map(q => { const r = +(k === 3 ? st.d * .55 : k === 2 ? st.d * .88 : st.d).toFixed(2); return 'M' + (q.x - r).toFixed(1) + ' ' + q.y.toFixed(1) + 'a' + r + ' ' + r + ' 0 1 0 ' + 2 * r + ' 0a' + r + ' ' + r + ' 0 1 0 ' + -2 * r + ' 0'; }).join('');
-/* barre d'aperçu du téléphone : l'hémicycle déplié, siège par siège, de la gauche à la droite */
+/* barre d'aperçu de la liste : l'hémicycle déplié, siège par siège, de la gauche à la droite */
 const barre = s => {
   const r = [];
   s.groupes.forEach(g => [1, 2, 0, 3].forEach(k => { const n = g.v[k], z = r[r.length - 1]; if (n) z && z.k === k ? z.n += n : r.push({ k, n }); }));
@@ -718,7 +718,7 @@ class Component extends DCLogic {
     if (sort === 'contre') li = [...li].sort((a, b) => co ? gap(a) - gap(b) : contest(b) - contest(a));
     const list = li.map(x => {
       const t = sum(x.scrutins[0]), d = jour(x).split('-');
-      return { mb: barre(x.scrutins[0]), msub: co ? an(x) + ', ' + x.theme.toLowerCase() : up(mo(jour(x))), mval: co ? '' : f1(score(x, W)) + '/20', mv: cens(x) ? [{ c: ROUGE, t: t[1] + ' pour la censure' }] : [{ c: BLEU, t: t[0] + ' pour' }, { c: ROUGE, t: t[1] + ' contre' }], w: co ? '42px' : '', pl: co ? '8px' : '14px', theme: co ? x.theme : '', r: co ? an(x) : '', court: fr(x.court), c: t[1], a: cens(x) ? t[3] : t[2], p: t[0], val: co ? Math.round(contest(x) * 100) + '\u00a0%' : sort === 'contre' ? Math.round(contest(x) * 100) + '\u00a0% contre' : f1(score(x, W)) + '/20', when: co ? 'contre' : MC[d[1] - 1] + ' ' + d[0], on: x.id === l.id, bg: x.id === l.id ? '#DCE8FD' : '#FFFFFF', open: () => this.open(x.id) };
+      return { mb: barre(x.scrutins[0]), msub: co ? an(x) + ', ' + x.theme.toLowerCase() : up(mo(jour(x))), mval: co ? '' : f1(score(x, W)) + '/20', mv: cens(x) ? [{ c: ROUGE, t: t[1] + ' pour la censure' }] : [{ c: BLEU, t: t[0] + ' pour' }, { c: ROUGE, t: t[1] + ' contre' }], w: co ? '42px' : '', pl: co ? '8px' : '14px', theme: co ? x.theme : '', r: co ? an(x) : '', court: fr(x.court), val: co ? Math.round(contest(x) * 100) + '\u00a0%' : sort === 'contre' ? Math.round(contest(x) * 100) + '\u00a0% contre' : f1(score(x, W)) + '/20', when: co ? 'contre' : MC[d[1] - 1] + ' ' + d[0], on: x.id === l.id, bg: x.id === l.id ? '#DCE8FD' : '#FFFFFF', open: () => this.open(x.id) };
     });
     const pill = on => ({ on, bg: on ? '#DCE8FD' : '#FFFFFF', bd: on ? '#4A74C9' : '#C5D3EC' });
     const setQ = v => this.setState({ q: v });

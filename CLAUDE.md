@@ -42,10 +42,10 @@ Les fichiers de `donnees/` et `site/public/index.html` sont générés : ne pas 
 ## Décisions de design déjà prises
 
 - Nuances pastel de bleu, blanc et rouge, formes arrondies, texte foncé lisible.
-- Votes, sur ordinateur : contre en rose, pour en bleu, abstention en blanc (gris dans les barres), absents en gris clair. La page d'origine utilisait l'inverse pour « pour » et « contre ».
+- Votes, sur ordinateur : contre en rose, pour en bleu, abstention en blanc (gris dans les barres du tableau des groupes), absents en gris clair. La page d'origine utilisait l'inverse pour « pour » et « contre ».
 - Votes, sur téléphone : les mêmes couleurs que sur ordinateur, pour en bleu et contre en rose (alex, 30 décembre 2026 : le vert et l'orange, essayés la veille, étaient moins bien). Pour ne pas confondre avec la gauche et la droite, le bleu et le rose n'y servent qu'au vote : un choix actif est en bleu nuit, le reste est neutre. « Gauche » et « Droite » sont écrits sous l'hémicycle, et les groupes sont rangés par vote.
 - Sur téléphone, toucher un groupe dans l'hémicycle fait comme le survol sur ordinateur : le groupe est isolé et un encadré dessous donne ses voix et son dirigeant. Le toucher encore, ou toucher à côté, remet toute l'Assemblée.
-- Sur téléphone, la barre d'aperçu de chaque loi est l'hémicycle déplié : mêmes couleurs, siège par siège, de la gauche à la droite, abstentions et absents compris (alex, 30 décembre 2026).
+- Dans la liste, sur téléphone et sur ordinateur, la barre d'aperçu de chaque loi est l'hémicycle déplié : mêmes couleurs, siège par siège, de la gauche à la droite, abstentions et absents compris (alex, 30 décembre 2026).
 - Sur téléphone, ce qui s'ouvre doit se voir : une carte par loi avec un bouton « Voir le vote », un chevron sur les sections repliées.
 - Deux gros boutons sous l'en-tête choisissent la liste. Ils changent la liste, la fiche, le tableau et la méthode. Jamais les 40 lois mélangées dans une même liste.
 - La frise du haut est un simple coup d'œil, pas une zone d'information : liberticides en rose au-dessus des années, controversées en bleu en dessous, par année de promulgation.
