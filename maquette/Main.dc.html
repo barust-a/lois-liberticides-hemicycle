@@ -58,7 +58,7 @@ details[open] .chev{transform:rotate(180deg)}
 <sc-for list="{{list}}" as="l" hint-placeholder-count="20">
 <button type="button" class="carte" onClick="{{l.open}}" style="width: 100%; display: flex; flex-direction: column; gap: 10px; text-align: left; border: 1.5px solid #C5D3EC; border-radius: 24px; background-color: #FFFFFF; padding: 16px 16px 14px 18px">
 <span style="display: flex; justify-content: space-between; align-items: flex-start; gap: 12px"><span style="display: flex; flex-direction: column; gap: 2px; min-width: 0"><span style="font-weight: 600; font-size: 17px; line-height: 1.25">{{l.court}}</span><span style="font-size: 14px; line-height: 1.3; color: #55617D">{{l.msub}}</span></span><sc-if value="{{l.mval}}" hint-placeholder-val="{{ true }}"><span style="flex: none; font-weight: 700; font-size: 18px; line-height: 1.2; font-variant-numeric: tabular-nums">{{l.mval}}</span></sc-if></span>
-<span aria-hidden="true" style="align-self: stretch; display: flex; height: 8px; border-radius: 4px; overflow: hidden"><span style="flex: {{l.p}} 0 0; background: #82A8F0; box-shadow: inset -2px 0 0 #FFFFFF"></span><span style="flex: {{l.a}} 0 0; background: #C9D1E1; box-shadow: inset -2px 0 0 #FFFFFF"></span><span style="flex: {{l.c}} 0 0; background: #F2969E"></span></span>
+<span aria-hidden="true" style="align-self: stretch; display: flex; height: 10px; border-radius: 5px; overflow: hidden"><sc-for list="{{l.mb}}" as="b" hint-placeholder-count="3"><span style="flex: {{b.n}} 0 0; background: {{b.c}}; box-shadow: {{b.o}}"></span></sc-for></span>
 <span style="display: flex; justify-content: space-between; align-items: center; gap: 10px"><span style="display: flex; flex-wrap: wrap; gap: 2px 14px; font-size: 14px; line-height: 1.3; color: #3D4966"><sc-for list="{{l.mv}}" as="v" hint-placeholder-count="2"><span style="display: inline-flex; gap: 6px; align-items: center"><span aria-hidden="true" style="width: 10px; height: 10px; border-radius: 50%; background: {{v.c}}"></span>{{v.t}}</span></sc-for></span>
 <span style="flex: none; display: inline-flex; gap: 9px; align-items: center; border-radius: 19px; background: #1F2A44; color: #FFFFFF; padding: 9px 15px 9px 16px; font-size: 15px; line-height: 20px; font-weight: 600">Voir le vote<svg viewBox="0 0 10 16" width="8" height="13" aria-hidden="true"><path d="M2 2l6 6-6 6" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></span>
 </button>
@@ -635,6 +635,12 @@ const seatsOf = s => {
   return (seatCache[s.n] = { o, spans, d: Math.min((R1 - R0) / (ROWS - 1) * .42, Math.PI * R1 / c[ROWS - 1] * .42) });
 };
 const dots = (st, k, keep) => st.o.filter(q => q.k === k && keep(q)).map(q => { const r = +(k === 3 ? st.d * .55 : k === 2 ? st.d * .88 : st.d).toFixed(2); return 'M' + (q.x - r).toFixed(1) + ' ' + q.y.toFixed(1) + 'a' + r + ' ' + r + ' 0 1 0 ' + 2 * r + ' 0a' + r + ' ' + r + ' 0 1 0 ' + -2 * r + ' 0'; }).join('');
+/* barre d'aperçu du téléphone : l'hémicycle déplié, siège par siège, de la gauche à la droite */
+const barre = s => {
+  const r = [];
+  s.groupes.forEach(g => [1, 2, 0, 3].forEach(k => { const n = g.v[k], z = r[r.length - 1]; if (n) z && z.k === k ? z.n += n : r.push({ k, n }); }));
+  return r.map(({ k, n }) => ({ n, c: [BLEU, ROUGE, '#FFFFFF', '#CBD4E6'][k], o: k === 2 ? 'inset 0 1px 0 #7F8DAF, inset 0 -1px 0 #7F8DAF' : 'none' }));
+};
 const CELL = 'display:inline-block;min-width:56px;padding:5px 6px;border-radius:14px;font-weight:600;font-size:13px;box-sizing:border-box;';
 const CS = [
   { t: 'Pour', s: CELL + 'background:#C6DAFC;color:#1D3A78' },
@@ -712,7 +718,7 @@ class Component extends DCLogic {
     if (sort === 'contre') li = [...li].sort((a, b) => co ? gap(a) - gap(b) : contest(b) - contest(a));
     const list = li.map(x => {
       const t = sum(x.scrutins[0]), d = jour(x).split('-');
-      return { msub: co ? an(x) + ', ' + x.theme.toLowerCase() : up(mo(jour(x))), mval: co ? '' : f1(score(x, W)) + '/20', mv: cens(x) ? [{ c: ROUGE, t: t[1] + ' pour la censure' }] : [{ c: BLEU, t: t[0] + ' pour' }, { c: ROUGE, t: t[1] + ' contre' }], w: co ? '42px' : '', pl: co ? '8px' : '14px', theme: co ? x.theme : '', r: co ? an(x) : '', court: fr(x.court), c: t[1], a: cens(x) ? t[3] : t[2], p: t[0], val: co ? Math.round(contest(x) * 100) + '\u00a0%' : sort === 'contre' ? Math.round(contest(x) * 100) + '\u00a0% contre' : f1(score(x, W)) + '/20', when: co ? 'contre' : MC[d[1] - 1] + ' ' + d[0], on: x.id === l.id, bg: x.id === l.id ? '#DCE8FD' : '#FFFFFF', open: () => this.open(x.id) };
+      return { mb: barre(x.scrutins[0]), msub: co ? an(x) + ', ' + x.theme.toLowerCase() : up(mo(jour(x))), mval: co ? '' : f1(score(x, W)) + '/20', mv: cens(x) ? [{ c: ROUGE, t: t[1] + ' pour la censure' }] : [{ c: BLEU, t: t[0] + ' pour' }, { c: ROUGE, t: t[1] + ' contre' }], w: co ? '42px' : '', pl: co ? '8px' : '14px', theme: co ? x.theme : '', r: co ? an(x) : '', court: fr(x.court), c: t[1], a: cens(x) ? t[3] : t[2], p: t[0], val: co ? Math.round(contest(x) * 100) + '\u00a0%' : sort === 'contre' ? Math.round(contest(x) * 100) + '\u00a0% contre' : f1(score(x, W)) + '/20', when: co ? 'contre' : MC[d[1] - 1] + ' ' + d[0], on: x.id === l.id, bg: x.id === l.id ? '#DCE8FD' : '#FFFFFF', open: () => this.open(x.id) };
     });
     const pill = on => ({ on, bg: on ? '#DCE8FD' : '#FFFFFF', bd: on ? '#4A74C9' : '#C5D3EC' });
     const setQ = v => this.setState({ q: v });
