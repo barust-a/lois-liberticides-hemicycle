@@ -58,7 +58,7 @@ details[open] .chev{transform:rotate(180deg)}
 <sc-for list="{{list}}" as="l" hint-placeholder-count="20">
 <button type="button" class="carte" onClick="{{l.open}}" style="width: 100%; display: flex; flex-direction: column; gap: 10px; text-align: left; border: 1.5px solid #C5D3EC; border-radius: 24px; background-color: #FFFFFF; padding: 16px 16px 14px 18px">
 <span style="display: flex; justify-content: space-between; align-items: flex-start; gap: 12px"><span style="display: flex; flex-direction: column; gap: 2px; min-width: 0"><span style="font-weight: 600; font-size: 17px; line-height: 1.25">{{l.court}}</span><span style="font-size: 14px; line-height: 1.3; color: #55617D">{{l.msub}}</span></span><sc-if value="{{l.mval}}" hint-placeholder-val="{{ true }}"><span style="flex: none; font-weight: 700; font-size: 18px; line-height: 1.2; font-variant-numeric: tabular-nums">{{l.mval}}</span></sc-if></span>
-<span aria-hidden="true" style="align-self: stretch; display: flex; height: 8px; border-radius: 4px; overflow: hidden"><span style="flex: {{l.p}} 0 0; background: #1B7F53; box-shadow: inset -2px 0 0 #FFFFFF"></span><span style="flex: {{l.a}} 0 0; background: #C9D1E1; box-shadow: inset -2px 0 0 #FFFFFF"></span><span style="flex: {{l.c}} 0 0; background: #F0994A"></span></span>
+<span aria-hidden="true" style="align-self: stretch; display: flex; height: 8px; border-radius: 4px; overflow: hidden"><span style="flex: {{l.p}} 0 0; background: #82A8F0; box-shadow: inset -2px 0 0 #FFFFFF"></span><span style="flex: {{l.a}} 0 0; background: #C9D1E1; box-shadow: inset -2px 0 0 #FFFFFF"></span><span style="flex: {{l.c}} 0 0; background: #F2969E"></span></span>
 <span style="display: flex; justify-content: space-between; align-items: center; gap: 10px"><span style="display: flex; flex-wrap: wrap; gap: 2px 14px; font-size: 14px; line-height: 1.3; color: #3D4966"><sc-for list="{{l.mv}}" as="v" hint-placeholder-count="2"><span style="display: inline-flex; gap: 6px; align-items: center"><span aria-hidden="true" style="width: 10px; height: 10px; border-radius: 50%; background: {{v.c}}"></span>{{v.t}}</span></sc-for></span>
 <span style="flex: none; display: inline-flex; gap: 9px; align-items: center; border-radius: 19px; background: #1F2A44; color: #FFFFFF; padding: 9px 15px 9px 16px; font-size: 15px; line-height: 20px; font-weight: 600">Voir le vote<svg viewBox="0 0 10 16" width="8" height="13" aria-hidden="true"><path d="M2 2l6 6-6 6" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></span>
 </button>
@@ -131,13 +131,13 @@ details[open] .chev{transform:rotate(180deg)}
 <g opacity="{{baseO}}">
 <path d="{{b3}}" fill="#C9D1E1"></path>
 <path d="{{b2}}" fill="#FFFFFF" stroke="#5F6E93" stroke-width="3"></path>
-<path d="{{b1}}" fill="#F0994A"></path>
-<path d="{{b0}}" fill="#1B7F53"></path>
+<path d="{{b1}}" fill="#F2969E"></path>
+<path d="{{b0}}" fill="#82A8F0"></path>
 </g>
 <path d="{{h3}}" fill="#8E9BBA"></path>
 <path d="{{h2}}" fill="#FFFFFF" stroke="#3D4966" stroke-width="3.5"></path>
-<path d="{{h1}}" fill="#F0994A"></path>
-<path d="{{h0}}" fill="#1B7F53"></path>
+<path d="{{h1}}" fill="#F2969E"></path>
+<path d="{{h0}}" fill="#82A8F0"></path>
 <text x="450" y="410" text-anchor="middle" font-size="86" font-weight="700" fill="#1F2A44" font-family="'Bricolage Grotesque', 'Trebuchet MS', sans-serif">{{midN}}</text>
 <text x="450" y="450" text-anchor="middle" font-size="31" fill="#55617D">{{mMid}}</text>
 </svg>
@@ -163,7 +163,7 @@ details[open] .chev{transform:rotate(180deg)}
 <div style="display: flex; flex-direction: column; gap: 5px; padding: 14px 0; border-top: {{g.bt}}; line-height: 1.35">
 <span style="font-weight: 700">{{g.court}}</span>
 <sc-if value="{{g.ml}}" hint-placeholder-val="{{ true }}"><span style="font-size: 14px; color: #4B5773">{{g.ml}}</span></sc-if>
-<span aria-hidden="true" style="display: flex; height: 8px; margin-top: 3px; border-radius: 4px; overflow: hidden"><span style="flex: {{g.p}} 0 0; background: #1B7F53; box-shadow: inset -2px 0 0 #FFFFFF"></span><span style="flex: {{g.a}} 0 0; background: #8E9BBA; box-shadow: inset -2px 0 0 #FFFFFF"></span><span style="flex: {{g.x}} 0 0; background: #E1E7F3; box-shadow: inset -2px 0 0 #FFFFFF"></span><span style="flex: {{g.c}} 0 0; background: #F0994A"></span></span>
+<span aria-hidden="true" style="display: flex; height: 8px; margin-top: 3px; border-radius: 4px; overflow: hidden"><span style="flex: {{g.p}} 0 0; background: #82A8F0; box-shadow: inset -2px 0 0 #FFFFFF"></span><span style="flex: {{g.a}} 0 0; background: #8E9BBA; box-shadow: inset -2px 0 0 #FFFFFF"></span><span style="flex: {{g.x}} 0 0; background: #E1E7F3; box-shadow: inset -2px 0 0 #FFFFFF"></span><span style="flex: {{g.c}} 0 0; background: #F2969E"></span></span>
 <span style="font-size: 14px; color: #3D4966">{{g.cnt}}</span>
 </div>
 </sc-for>
@@ -594,8 +594,8 @@ const dt = s => { const [a, m, j] = s.split('-'); return (+j === 1 ? '1er' : +j)
 const mo = s => { const [a, m] = s.split('-'); return MO[m - 1] + ' ' + a; };
 const f1 = x => (Math.round(x * 10) / 10).toString().replace('.', ',');
 const jour = l => l.scrutins[0].date;
-/* téléphone : le vert et l'orange ne servent qu'au vote, le bleu nuit aux choix */
-const NUIT = '#1F2A44', VERT = '#1B7F53', ORANGE = '#F0994A';
+/* téléphone : le bleu et le rouge ne servent qu'au vote, le bleu nuit aux choix */
+const NUIT = '#1F2A44', BLEU = '#82A8F0', ROUGE = '#F2969E';
 const choix = on => ({ mbg: on ? NUIT : '#FFFFFF', mfg: on ? '#FFFFFF' : NUIT, mbd: on ? NUIT : '#C5D3EC' });
 const isC = s => s.lecture === 'motion de censure';
 const cens = l => isC(l.scrutins[0]);
@@ -712,7 +712,7 @@ class Component extends DCLogic {
     if (sort === 'contre') li = [...li].sort((a, b) => co ? gap(a) - gap(b) : contest(b) - contest(a));
     const list = li.map(x => {
       const t = sum(x.scrutins[0]), d = jour(x).split('-');
-      return { msub: co ? an(x) + ', ' + x.theme.toLowerCase() : up(mo(jour(x))), mval: co ? '' : f1(score(x, W)) + '/20', mv: cens(x) ? [{ c: ORANGE, t: t[1] + ' pour la censure' }] : [{ c: VERT, t: t[0] + ' pour' }, { c: ORANGE, t: t[1] + ' contre' }], w: co ? '42px' : '', pl: co ? '8px' : '14px', theme: co ? x.theme : '', r: co ? an(x) : '', court: fr(x.court), c: t[1], a: cens(x) ? t[3] : t[2], p: t[0], val: co ? Math.round(contest(x) * 100) + '\u00a0%' : sort === 'contre' ? Math.round(contest(x) * 100) + '\u00a0% contre' : f1(score(x, W)) + '/20', when: co ? 'contre' : MC[d[1] - 1] + ' ' + d[0], on: x.id === l.id, bg: x.id === l.id ? '#DCE8FD' : '#FFFFFF', open: () => this.open(x.id) };
+      return { msub: co ? an(x) + ', ' + x.theme.toLowerCase() : up(mo(jour(x))), mval: co ? '' : f1(score(x, W)) + '/20', mv: cens(x) ? [{ c: ROUGE, t: t[1] + ' pour la censure' }] : [{ c: BLEU, t: t[0] + ' pour' }, { c: ROUGE, t: t[1] + ' contre' }], w: co ? '42px' : '', pl: co ? '8px' : '14px', theme: co ? x.theme : '', r: co ? an(x) : '', court: fr(x.court), c: t[1], a: cens(x) ? t[3] : t[2], p: t[0], val: co ? Math.round(contest(x) * 100) + '\u00a0%' : sort === 'contre' ? Math.round(contest(x) * 100) + '\u00a0% contre' : f1(score(x, W)) + '/20', when: co ? 'contre' : MC[d[1] - 1] + ' ' + d[0], on: x.id === l.id, bg: x.id === l.id ? '#DCE8FD' : '#FFFFFF', open: () => this.open(x.id) };
     });
     const pill = on => ({ on, bg: on ? '#DCE8FD' : '#FFFFFF', bd: on ? '#4A74C9' : '#C5D3EC' });
     const setQ = v => this.setState({ q: v });
@@ -740,7 +740,7 @@ class Component extends DCLogic {
     ].filter(Boolean).join(' ');
 
     /* encadré du survol : mêmes couleurs que les sièges */
-    const chip = (k, n, t) => ({ n, t, bg: ['#82A8F0', '#F2969E', '#FFFFFF', '#AEBAD2'][k], bd: ['#82A8F0', '#F2969E', '#5F6E93', '#AEBAD2'][k], mbg: [VERT, ORANGE, '#FFFFFF', '#DCE3EF'][k], mbd: [VERT, ORANGE, '#5F6E93', '#DCE3EF'][k], mfg: k === 0 ? '#FFFFFF' : NUIT });
+    const chip = (k, n, t) => ({ n, t, bg: ['#82A8F0', '#F2969E', '#FFFFFF', '#AEBAD2'][k], bd: ['#82A8F0', '#F2969E', '#5F6E93', '#AEBAD2'][k], mbg: [BLEU, ROUGE, '#FFFFFF', '#DCE3EF'][k], mbd: [BLEU, ROUGE, '#5F6E93', '#DCE3EF'][k], mfg: NUIT });
     const lab = (k, n) => ce ? (k === 1 ? 'pour la censure' : 'sans voter la censure') : ['pour', 'contre', n > 1 ? 'abstentions' : 'abstention', n > 1 ? 'absents' : 'absent'][k];
     const chips = v => [0, 1, 2, 3].filter(k => v[k]).map(k => chip(k, v[k], lab(k, v[k])));
     const seat = G ? { t: fr(G.nom), c: chips(G.v), d: G.l.map(x => x.nom + ' (' + x.parti + ')').join(', ') }
@@ -750,8 +750,8 @@ class Component extends DCLogic {
 
     /* téléphone : les groupes rangés par vote, dans l'ordre des sièges */
     const scrNom = (x, i) => ce ? (i ? 'Motion du RN' : 'Motion transpartisane') : LEC[x.lecture] || x.lecture;
-    const CAMPS = ce ? [[1, 'Ont voté la censure', ORANGE, NUIT], [3, "N'ont pas voté la censure", '#E3E8F2', NUIT]]
-      : [[0, 'Ont voté pour', VERT, '#FFFFFF'], [1, 'Ont voté contre', ORANGE, NUIT], [2, 'Se sont abstenus', '#E3E8F2', NUIT], [4, 'Partagés', '#E3E8F2', NUIT], [3, 'Aucun vote exprimé', '#E3E8F2', NUIT]];
+    const CAMPS = ce ? [[1, 'Ont voté la censure', ROUGE, NUIT], [3, "N'ont pas voté la censure", '#E3E8F2', NUIT]]
+      : [[0, 'Ont voté pour', BLEU, NUIT], [1, 'Ont voté contre', ROUGE, NUIT], [2, 'Se sont abstenus', '#E3E8F2', NUIT], [4, 'Partagés', '#E3E8F2', NUIT], [3, 'Aucun vote exprimé', '#E3E8F2', NUIT]];
     const mCamps = CAMPS.map(([k, t, bg, fg]) => ({ t, bg, fg, gs: s.groupes.filter(g => maj(g.v, ce) === k) })).filter(x => x.gs.length).map(x => ({
       t: x.t, bg: x.bg, fg: x.fg, n: x.gs.length + (x.gs.length > 1 ? ' groupes' : ' groupe'),
       g: x.gs.map((g, i) => ({
@@ -809,7 +809,7 @@ class Component extends DCLogic {
         alertes: (l.alertes || []).join(', ')
       },
       scr: l.scrutins.map((x, i) => ({ t: scrNom(x, i), d: dt(x.date), ...pill(i === vi), ...choix(i === vi), pick: () => this.setState({ vi: i, g: null, k: null }) })),
-      totals: TT.map(([k, t]) => ({ n: S[k], t, on: hk === k, bg: TB[k], bd: hk === k ? TS[k] : TD[k], mbg: ['#DDF0E6', '#FDEBD8', '#FFFFFF', '#EEF1F8'][k], mbd: hk === k ? NUIT : ['#DDF0E6', '#FDEBD8', '#C5CEE1', '#EEF1F8'][k], m: ce ? (k === 1 ? 'pour la censure' : 'sans la voter') : t, mdot: [VERT, ORANGE, '#FFFFFF', '#C9D1E1'][k], mring: k === 2 ? '2px solid #5F6E93' : '0 solid transparent', pick: () => this.setState({ k: hk === k ? null : k, g: null }) })),
+      totals: TT.map(([k, t]) => ({ n: S[k], t, on: hk === k, bg: TB[k], bd: hk === k ? TS[k] : TD[k], mbg: ['#DCE8FD', '#FDE3E5', '#FFFFFF', '#EEF1F8'][k], mbd: hk === k ? NUIT : ['#DCE8FD', '#FDE3E5', '#C5CEE1', '#EEF1F8'][k], m: ce ? (k === 1 ? 'pour la censure' : 'sans la voter') : t, mdot: [BLEU, ROUGE, '#FFFFFF', '#C9D1E1'][k], mring: k === 2 ? '2px solid #5F6E93' : '0 solid transparent', pick: () => this.setState({ k: hk === k ? null : k, g: null }) })),
       hemiLabel: 'Hémicycle\u00a0: ' + (ce ? S[1] + ' voix pour la censure' : S[0] + ' pour, ' + S[1] + ' contre, ' + S[2] + ' abstentions, ' + S[3] + ' absents'),
       baseO: active ? .22 : 1,
       b0: dots(st, 0, () => true), b1: dots(st, 1, () => true), b2: dots(st, 2, () => true), b3: dots(st, 3, () => true),
