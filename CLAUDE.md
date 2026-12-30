@@ -48,7 +48,7 @@ Les fichiers de `donnees/` et `site/public/index.html` sont générés : ne pas 
 - Dans la liste, sur téléphone et sur ordinateur, la barre d'aperçu de chaque loi est l'hémicycle déplié : mêmes couleurs, siège par siège, de la gauche à la droite, abstentions et absents compris (alex, 30 décembre 2026).
 - Sur téléphone, ce qui s'ouvre doit se voir : une carte par loi avec un bouton « Voir le vote », un chevron sur les sections repliées.
 - Deux gros boutons sous l'en-tête choisissent la liste. Ils changent la liste, la fiche, le tableau et la méthode. Jamais les 40 lois mélangées dans une même liste.
-- La frise du haut est un simple coup d'œil, pas une zone d'information : liberticides en rose au-dessus des années, controversées en bleu en dessous, par année de promulgation.
+- En haut de la version ordinateur, « 40 lois » et un petit nuage de points (un point par loi, une colonne par année de promulgation) donnent la quantité en un coup d'œil. Une seule couleur, sans légende, sans années écrites, sans clic (alex, 30 décembre 2026 : l'ancienne frise faisait du bruit).
 - Les filtres s'annoncent comme des filtres : « Filtrer par liberté menacée », puis « Trier la liste par ».
 - Pas de réglage des poids du classement : le site doit rester simple.
 - Pas de bouton « Classement » : c'est l'ordre par défaut, un deuxième clic sur « Date » ou « Contestées » y revient.
