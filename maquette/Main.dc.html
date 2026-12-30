@@ -217,29 +217,9 @@ details[open] .chev{transform:rotate(180deg)}
 <sc-if value="{{desk}}" hint-placeholder-val="{{ true }}">
 <div style="max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; gap: 56px">
 
-<header style="display: flex; flex-direction: column; gap: 16px">
-<div style="display: flex; flex-wrap: wrap; gap: 14px">
-<div class="pad" style="flex: 6 1 380px; min-width: 0; box-sizing: border-box; background: #CFE0FC; border-radius: 32px; padding: 30px 34px; display: flex; flex-direction: column; justify-content: space-between; gap: 28px">
-<h1 style="margin: 0; font-family: 'Bricolage Grotesque', 'Trebuchet MS', sans-serif; font-weight: 700; font-size: clamp(32px, 3vw, 38px); line-height: 1.04; letter-spacing: -0.02em; text-wrap: balance">Lois liberticides et controversées sous Macron</h1>
-<p style="margin: 0; font-size: 17px; text-wrap: pretty">Quarante lois, et le vote de l'Assemblée nationale siège par siège. Choisis une loi pour voir qui l'a votée et qui dirigeait chaque parti ce jour-là.</p>
-</div>
-<div class="pad" style="flex: 3 1 230px; min-width: 0; box-sizing: border-box; background: #FFFFFF; border-radius: 32px; padding: 28px; display: flex; flex-direction: column; justify-content: space-between; gap: 20px">
-<div style="display: flex; flex-direction: column; gap: 6px">
-<span style="font-family: 'Bricolage Grotesque', 'Trebuchet MS', sans-serif; font-weight: 700; font-size: 44px; line-height: 1; letter-spacing: -0.02em; white-space: nowrap">40 lois</span>
-<span style="font-weight: 600">promulguées de 2017 à 2026</span>
-</div>
-<div aria-hidden="true" style="display: grid; grid-template-columns: repeat(10, minmax(0, 1fr)); align-items: end; max-width: 220px">
-<sc-for list="{{years}}" as="y" hint-placeholder-count="10"><span style="display: flex; flex-direction: column; gap: 3px"><sc-for list="{{y.d}}" as="b" hint-placeholder-count="3"><span style="width: 9px; height: 9px; border-radius: 50%; background: #82A8F0"></span></sc-for></span></sc-for>
-</div>
-</div>
-<div class="pad" style="flex: 3 1 230px; min-width: 0; box-sizing: border-box; background: #FCD9DC; border-radius: 32px; padding: 28px; display: flex; flex-direction: column; justify-content: space-between; gap: 24px">
-<div style="display: flex; flex-direction: column; gap: 6px">
-<span style="font-family: 'Bricolage Grotesque', 'Trebuchet MS', sans-serif; font-weight: 700; font-size: 44px; line-height: 1; letter-spacing: -0.02em; white-space: nowrap">{{nCens}} sur 40</span>
-<span style="font-weight: 600">censurées au moins en partie par le Conseil constitutionnel</span>
-</div>
-<p style="margin: 0; font-size: 15px; text-wrap: pretty">Chaque fiche dit qui critique la loi, ce que répondent ses défenseurs, et donne les sources. État au 27 décembre 2026.</p>
-</div>
-</div>
+<header class="pad" style="background: #CFE0FC; border-radius: 32px; padding: 30px 36px; display: flex; flex-direction: column; gap: 12px">
+<h1 style="margin: 0; font-family: 'Bricolage Grotesque', 'Trebuchet MS', sans-serif; font-weight: 700; font-size: clamp(32px, 3vw, 40px); line-height: 1.04; letter-spacing: -0.02em; text-wrap: balance">Lois liberticides et controversées sous Macron</h1>
+<p style="margin: 0; max-width: 680px; font-size: 18px; text-wrap: pretty">Choisis une des 40 lois pour voir le vote de l'Assemblée nationale, siège par siège, ce qu'on lui reproche et ce que répondent ses défenseurs.</p>
 </header>
 
 <main style="display: flex; flex-direction: column; gap: 64px">
@@ -550,7 +530,7 @@ details[open] .chev{transform:rotate(180deg)}
 <p style="margin: 0"><strong>Les sièges.</strong> Ils sont répartis de gauche à droite par groupe. La place exacte dans un groupe est schématique, et les « absents » sont calculés : membres du groupe moins votes exprimés.</p>
 <p style="margin: 0"><strong>Groupe et parti.</strong> Le vote d'un groupe n'est pas toujours celui du parti : les groupes comprennent des apparentés d'autres formations. Le groupe GDR réunit les communistes et des élus ultramarins, le groupe écologiste compte aussi Génération.s.</p>
 <p style="margin: 0"><strong>Le RN avant 2022.</strong> Le Rassemblement national n'avait pas de groupe avant juin 2022. Ses députés siégeaient avec les non-inscrits.</p>
-<p style="margin: 0"><strong>Ce qui reste fragile.</strong> Une partie des avis d'ONG et des arguments des défenseurs vient de résumés ou de titres d'articles, pas toujours du texte complet. Les dates de direction des petits partis reposent parfois sur une seule source.</p>
+<p style="margin: 0"><strong>Ce qui reste fragile.</strong> Une partie des avis d'ONG et des arguments des défenseurs vient de résumés ou de titres d'articles, pas toujours du texte complet. Les dates de direction des petits partis reposent parfois sur une seule source. État au 27 décembre 2026.</p>
 </div>
 </section>
 </main>
@@ -690,9 +670,7 @@ class Component extends DCLogic {
     const l = this.law(); if (!l) return {};
     const s = l.scrutins[vi] || l.scrutins[0], ce = isC(s), S = sum(s), st = seatsOf(s), here = pos[l.id];
 
-    /* coup d'œil de l'en-tête : un point par loi, une colonne par année */
     const an = x => x.promulgation.slice(0, 4);
-    const years = Array.from({ length: 10 }, (_, i) => ({ d: [...LL, ...LC].filter(x => an(x) === String(2017 + i)).map(x => ({ id: x.id })) }));
 
     /* liste */
     const contest = x => { const t = sum(x.scrutins[0]); return cens(x) ? t[1] / (t[1] + t[3]) : t[1] / (t[0] + t[1] + t[2]); };
@@ -755,7 +733,6 @@ class Component extends DCLogic {
     const stat = (f, k, sans) => { const a = rk.filter(x => !sans || !cens(x)).map(x => pv(x, f)).filter(x => x !== null); return [a.filter(x => x === k).length, a.length]; };
     const [rp] = stat('REN', 0, 1), [lc] = stat('LFI', 1), [np, nt] = stat('RN', 0, 1), [dp] = stat('LR', 0, 1);
     const [psP] = stat('PS', 0), [rnC, rnN] = stat('RN', 1);
-    const nCens = D.lois.filter(x => ccKind(x.cc.resultat) === 0).length;
     const foot = (t, k) => { const r = { t }; COL.forEach((f, i) => { const [a, b] = stat(f, k); r['c' + i] = b ? a + ' / ' + b : ''; }); return r; };
 
     const near = d => { const x = rk[here - 1 + d]; return x ? { t: fr(x.court), off: false, go: () => this.open(x.id, true) } : { t: d < 0 ? 'Début' : 'Fin', off: true, go: () => {} }; };
@@ -763,7 +740,7 @@ class Component extends DCLogic {
 
     return {
       ficheRef: this.ficheRef, onSeat: this.onSeat, onSeatM: this.onSeatM, offSeat: this.offSeat,
-      years, nCens, isL: !co, isCo: co,
+      isL: !co, isCo: co,
       sets: [['l', '20 lois liberticides', 'Classées et notées sur 20', 'Liberticides'], ['c', '20 lois controversées', 'Rangées par date, sans note', 'Controversées']].map(([v, t, d, m]) => { const on = set === v, c = v === 'c'; return { t, d, m, mbg: on ? NUIT : 'transparent', mfg: on ? '#FFFFFF' : NUIT, on, bg: on ? (c ? '#CFE0FC' : '#FCD9DC') : '#FFFFFF', bd: on ? (c ? '#4A74C9' : '#C4505D') : '#DCE5F5', ring: on ? (c ? '#2F55A4' : '#B23A48') : '#8E9BBA', dot: on ? (c ? '#2F55A4' : '#B23A48') : '#FFFFFF', pick: () => this.pickSet(v) }; }),
       T: co ? {
         nav: 'Le choix des lois', aria: 'Les 20 lois controversées', mIntro: fr('« Controversée » ne veut dire ni « liberticide » ni « mauvaise » : ce sont des lois qui ont divisé le pays.'), mCol: 'Les plus récentes en premier', mMethode: 'Comment ces lois sont choisies', mBack: 'Lois controversées', intro: fr("« Controversée » ne veut dire ni « liberticide » ni « mauvaise ». Ce sont vingt autres lois qui ont divisé le pays depuis 2017, avec les arguments des deux camps."),
